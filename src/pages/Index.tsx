@@ -1,12 +1,760 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  BadgeCheck,
+  Check,
+  ChevronDown,
+  CircleDot,
+  FlaskConical,
+  Leaf,
+  Lock,
+  MoveRight,
+  Package,
+  RotateCcw,
+  ShieldCheck,
+  Sparkles,
+  X,
+  Zap,
+} from "lucide-react";
+
+const navLinks = [
+  { label: "Benefits", href: "#benefits" },
+  { label: "Reviews", href: "#reviews" },
+  { label: "Ingredients", href: "#ingredients" },
+  { label: "Compare", href: "#compare" },
+];
+
+const benefits = [
+  {
+    icon: Leaf,
+    title: "Supports Bladder Flush",
+    description: "Helps your body gently clear what it doesn't need with targeted urinary tract support.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Gentle on Your Gut",
+    description: "A soothing daily ritual without the harshness, heaviness, or unnecessary extras.",
+  },
+  {
+    icon: Zap,
+    title: "Fast-Acting Formula",
+    description: "Designed for women who want calming support now, not weeks from now.",
+  },
+  {
+    icon: FlaskConical,
+    title: "3rd-Party Lab Tested",
+    description: "Purity-verified and carefully screened so every scoop feels considered and clean.",
+  },
+];
+
+const testimonials = [
+  {
+    customer: "[CUSTOMER A — Stock portrait photos]",
+    name: "Alicia, 31",
+    quote: "I keep it on my counter and reach for it the second I feel off. It works fast and feels incredibly clean.",
+  },
+  {
+    customer: "[CUSTOMER B — Stock portrait photos]",
+    name: "Morgan, 42",
+    quote: "No pills, no weird aftertaste, no stomach drama. Just relief that actually fits my routine.",
+  },
+  {
+    customer: "[CUSTOMER C — Stock portrait photos]",
+    name: "Priya, 36",
+    quote: "This is the first urinary tract supplement that feels premium, gentle, and dependable all at once.",
+  },
+];
+
+const features = [
+  "Pure D-Mannose",
+  "Easy-dissolve powder",
+  "Vegan & non-GMO",
+  "Sugar-free",
+  "30-day supply",
+  "No pills",
+  "Clinically studied",
+  "Eco packaging",
+];
+
+const compareRows = [
+  {
+    brand: "D-Mannose Powder",
+    purity: "Ultra-pure",
+    noFillers: true,
+    labTested: true,
+    vegan: true,
+    fastDissolve: true,
+    featured: true,
+  },
+  {
+    brand: "Generic Capsule Brand",
+    purity: "Blended",
+    noFillers: false,
+    labTested: true,
+    vegan: false,
+    fastDissolve: false,
+  },
+  {
+    brand: "Budget Blend",
+    purity: "Unknown",
+    noFillers: false,
+    labTested: false,
+    vegan: true,
+    fastDissolve: false,
+  },
+];
+
+const reviewCards = [
+  {
+    name: "Jenna M.",
+    date: "March 2, 2026",
+    text: "I noticed a difference within two days. The powder dissolves instantly and actually makes me feel in control again.",
+  },
+  {
+    name: "Rachel T.",
+    date: "February 18, 2026",
+    text: "Beautiful packaging, but more importantly it works. I love that there are no fillers or giant capsules.",
+  },
+  {
+    name: "Camila R.",
+    date: "January 27, 2026",
+    text: "I subscribed after one jar. It is now a permanent part of my travel and morning routine.",
+  },
+];
+
+const faqs = [
+  {
+    question: "How much should I take?",
+    answer: "Mix one teaspoon into water once daily, or follow your practitioner’s guidance for short-term support.",
+  },
+  {
+    question: "How soon will I feel relief?",
+    answer: "Many women report feeling a difference within 24–48 hours, though individual timing can vary.",
+  },
+  {
+    question: "Is it safe to use long-term?",
+    answer: "D-Mannose is commonly used as part of a consistent routine, but long-term use should always align with your healthcare professional’s advice.",
+  },
+  {
+    question: "Can I take it while pregnant?",
+    answer: "If you are pregnant or trying to conceive, check with your physician before adding any supplement to your routine.",
+  },
+  {
+    question: "Does it have any taste?",
+    answer: "It has a very light, naturally sweet taste that disappears easily when mixed into water.",
+  },
+];
+
+const pressLogos = ["Mindbodygreen", "Healthline", "Well + Good", "Forbes Health", "Byrdie"];
+const trustBullets = ["100% pure D-mannose", "Zero fillers or binders", "Fast dissolve for easy daily use"];
+const trustStrip = [
+  { icon: Lock, label: "Secure" },
+  { icon: Package, label: "Ships 24hrs" },
+  { icon: RotateCcw, label: "Free returns" },
+  { icon: BadgeCheck, label: "30-day guarantee" },
+];
+
+const primaryButton =
+  "inline-flex items-center justify-center gap-2 rounded-sm bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-all duration-300 hover:-translate-y-[1px] hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background";
+const secondaryButton =
+  "inline-flex items-center justify-center gap-2 rounded-sm border border-border/80 bg-transparent px-6 py-3 text-sm font-medium text-foreground transition-all duration-300 hover:-translate-y-[1px] hover:border-rose-dark hover:bg-rose/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background";
+
+function Reveal({ children, className = "", delay = 0, immediate = false }: { children: ReactNode; className?: string; delay?: number; immediate?: boolean }) {
+  const ref = useRef<HTMLDivElement | null>(null);
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reducedMotion) {
+      setVisible(true);
+      return;
+    }
+
+    let timer: number | undefined;
+
+    if (immediate) {
+      timer = window.setTimeout(() => setVisible(true), delay);
+      return () => window.clearTimeout(timer);
+    }
+
+    const node = ref.current;
+    if (!node) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        timer = window.setTimeout(() => setVisible(true), delay);
+        observer.unobserve(entry.target);
+      },
+      { threshold: 0.1 },
+    );
+
+    observer.observe(node);
+
+    return () => {
+      observer.disconnect();
+      if (timer) window.clearTimeout(timer);
+    };
+  }, [delay, immediate]);
+
+  return (
+    <div
+      ref={ref}
+      className={`motion-reduce:translate-y-0 motion-reduce:opacity-100 transition-all duration-700 ease-out ${visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"} ${className}`}
+    >
+      {children}
+    </div>
+  );
+}
+
+function BotanicalDivider() {
+  return <div className="botanical-divider mx-auto max-w-40 text-sm">✦</div>;
+}
+
+function SectionHeading({ eyebrow, title, description, align = "center" }: { eyebrow: string; title: string; description: string; align?: "left" | "center" }) {
+  const alignment = align === "left" ? "items-start text-left" : "items-center text-center";
+  const dividerClass = align === "left" ? "mr-auto ml-0 max-w-40" : "mx-auto max-w-40";
+  const descriptionClass = align === "left" ? "max-w-xl" : "mx-auto max-w-2xl";
+
+  return (
+    <div className={`mx-auto flex max-w-3xl flex-col gap-4 ${alignment}`}>
+      <span className="fine-label">{eyebrow}</span>
+      <div className={`botanical-divider text-sm text-accent ${dividerClass}`}>✦</div>
+      <div className="space-y-3">
+        <h2 className="text-4xl leading-none text-foreground sm:text-5xl">{title}</h2>
+        <p className={`text-base text-muted-foreground sm:text-lg ${descriptionClass}`}>{description}</p>
+      </div>
+    </div>
+  );
+}
+
+function PlaceholderMedia({ label, className = "", tone = "warm" }: { label: string; className?: string; tone?: "warm" | "card" | "sage" | "plum" }) {
+  const toneClass = {
+    warm: "bg-surface-warm",
+    card: "bg-card",
+    sage: "bg-surface-sage",
+    plum: "bg-primary/95 text-primary-foreground",
+  }[tone];
+
+  return (
+    <div className={`relative overflow-hidden rounded-lg border border-border/60 ${toneClass} ${className}`}>
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,hsl(var(--background)/0.55),transparent_65%)]" />
+      <div className="relative flex h-full items-center justify-center p-6 text-center">
+        <p className="max-w-xs text-xs uppercase tracking-[0.24em] text-muted-foreground md:text-sm">{label}</p>
+      </div>
+    </div>
+  );
+}
+
+function StarRow({ className = "" }: { className?: string }) {
+  return (
+    <div className={`flex items-center gap-3 ${className}`}>
+      <span className="text-sm tracking-[0.2em] text-terracotta">★★★★★</span>
+      <span className="text-sm text-muted-foreground">4.9 out of 5 — 2,847 reviews</span>
+    </div>
+  );
+}
+
+function FeatureCheck({ value }: { value: boolean }) {
+  return value ? <Check className="mx-auto h-4 w-4 text-sage-dark" /> : <X className="mx-auto h-4 w-4 text-rose-dark" />;
+}
+
+function FAQItem({ item, isOpen, onToggle }: { item: (typeof faqs)[number]; isOpen: boolean; onToggle: () => void }) {
+  return (
+    <div className="overflow-hidden rounded-lg border border-border/60 bg-card/90">
+      <button
+        type="button"
+        onClick={onToggle}
+        className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
+        aria-expanded={isOpen}
+      >
+        <span className="text-lg text-foreground">{item.question}</span>
+        <ChevronDown className={`h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`} />
+      </button>
+      <div className={`grid transition-all duration-300 ease-out ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}>
+        <div className="overflow-hidden">
+          <p className="px-5 pb-5 text-sm text-muted-foreground sm:text-base">{item.answer}</p>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 const Index = () => {
+  const [scrolled, setScrolled] = useState(false);
+  const [openFaq, setOpenFaq] = useState<number | null>(0);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
+    <div id="top" className="min-h-screen bg-background text-foreground">
+      <header
+        className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
+          scrolled ? "border-b border-border/60 bg-background/85 backdrop-blur-xl" : "bg-background/60 backdrop-blur-md"
+        }`}
+      >
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+          <a href="#top" className="text-2xl leading-none text-foreground sm:text-3xl">
+            D-Mannose <span className="italic text-rose">Powder</span>
+          </a>
+          <nav className="hidden items-center gap-8 md:flex">
+            {navLinks.map((link) => (
+              <a key={link.href} href={link.href} className="text-sm text-foreground/80 transition hover:text-foreground">
+                {link.label}
+              </a>
+            ))}
+          </nav>
+          <a href="#offer" className={`${primaryButton} px-4 py-2.5`}>
+            Shop Now <MoveRight className="h-4 w-4" />
+          </a>
+        </div>
+      </header>
+
+      <main>
+        <section className="section-padding overflow-hidden pt-32 md:pt-36">
+          <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
+            <div className="space-y-6">
+              <Reveal immediate delay={0}>
+                <div className="inline-flex items-center gap-3 rounded-full border border-sage/30 bg-sage/15 px-4 py-2 text-sm text-sage-dark">
+                  <CircleDot className="h-3.5 w-3.5 fill-current" />
+                  Loved by 50,000+ women
+                </div>
+              </Reveal>
+              <Reveal immediate delay={80}>
+                <StarRow />
+              </Reveal>
+              <Reveal immediate delay={160}>
+                <div className="space-y-5">
+                  <h1 className="max-w-xl text-5xl leading-[0.92] sm:text-6xl lg:text-7xl">
+                    Pure Relief,
+                    <br />
+                    <span className="italic text-rose">Naturally Sourced.</span>
+                  </h1>
+                  <p className="max-w-xl text-base text-muted-foreground sm:text-lg">
+                    D-Mannose Powder — the gentle, plant-based support your urinary tract deserves. No antibiotics. No fillers. Just nature doing what it does best.
+                  </p>
+                </div>
+              </Reveal>
+              <Reveal immediate delay={240}>
+                <div className="flex flex-col gap-3 sm:flex-row">
+                  <a href="#offer" className={primaryButton}>
+                    Shop Now — Feel Better Fast <MoveRight className="h-4 w-4" />
+                  </a>
+                  <a href="#reviews" className={secondaryButton}>
+                    Read Reviews
+                  </a>
+                </div>
+              </Reveal>
+              <Reveal immediate delay={320}>
+                <div className="flex items-center gap-3 text-sm text-sage-dark">
+                  <Check className="h-4 w-4" />
+                  <span>100% Pure. No Fillers. 30-Day Money-Back Guarantee.</span>
+                </div>
+              </Reveal>
+            </div>
+
+            <Reveal immediate delay={120} className="relative lg:pl-8">
+              <div className="relative">
+                <PlaceholderMedia
+                  label="[IMAGE 1 — Model Shot: chest-up, warm window light, linen top]"
+                  tone="warm"
+                  className="h-[28rem] w-full rounded-[1.5rem] sm:h-[36rem]"
+                />
+                <div className="surface-card absolute -bottom-6 left-4 max-w-[15rem] p-5 sm:left-6">
+                  <p className="fine-label">Fast relief in</p>
+                  <p className="mt-2 text-4xl leading-none text-foreground">24–48hrs</p>
+                  <p className="mt-3 flex items-center gap-2 text-sm text-sage-dark">
+                    <Check className="h-4 w-4" />
+                    Clinically studied
+                  </p>
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
+        <section className="bg-primary py-5 text-primary-foreground">
+          <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+            <p className="fine-label text-primary-foreground/70">As Featured In</p>
+            <div className="flex flex-wrap gap-x-6 gap-y-2 text-lg italic text-primary-foreground/55 sm:text-xl">
+              {pressLogos.map((logo) => (
+                <span key={logo}>{logo}</span>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="benefits" className="section-padding bg-surface-alt">
+          <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+            <Reveal>
+              <SectionHeading
+                eyebrow="Benefits"
+                title="Why D-Mannose?"
+                description="A refined daily ritual made for women who want fast comfort, clean ingredients, and no compromises."
+              />
+            </Reveal>
+
+            <div className="grid gap-5 md:grid-cols-2">
+              {benefits.map((benefit, index) => {
+                const Icon = benefit.icon;
+                return (
+                  <Reveal key={benefit.title} delay={index * 70}>
+                    <article className="hover-lift h-full rounded-lg border border-border/60 bg-card p-6">
+                      <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-rose/20 text-rose-dark">
+                        <Icon className="h-5 w-5" />
+                      </div>
+                      <h3 className="text-3xl leading-none text-foreground">{benefit.title}</h3>
+                      <p className="mt-3 max-w-md text-sm text-muted-foreground sm:text-base">{benefit.description}</p>
+                    </article>
+                  </Reveal>
+                );
+              })}
+            </div>
+
+            <div className="grid gap-5 lg:grid-cols-2">
+              <Reveal>
+                <div className="rounded-lg border border-border/60 bg-surface-warm p-5">
+                  <span className="fine-label text-terracotta">Before</span>
+                  <PlaceholderMedia
+                    label="[IMAGE 7A — Before: tired woman, cool tones]"
+                    tone="warm"
+                    className="mt-4 aspect-[4/3]"
+                  />
+                  <p className="mt-4 text-sm text-muted-foreground">That dragging, uneasy feeling that throws your whole day off balance.</p>
+                </div>
+              </Reveal>
+              <Reveal delay={70}>
+                <div className="rounded-lg border border-border/60 bg-surface-sage p-5">
+                  <span className="fine-label text-sage-dark">After</span>
+                  <PlaceholderMedia
+                    label="[IMAGE 7B — After: bright kitchen, golden light]"
+                    tone="sage"
+                    className="mt-4 aspect-[4/3]"
+                  />
+                  <p className="mt-4 text-sm text-muted-foreground">Clear-headed, comfortable, and back to the routine that feels like you.</p>
+                </div>
+              </Reveal>
+            </div>
+
+            <Reveal>
+              <div className="grid overflow-hidden rounded-[1.25rem] border border-border/60 bg-primary text-primary-foreground lg:grid-cols-[0.95fr_1.05fr]">
+                <PlaceholderMedia
+                  label="[IMAGE 2 — Dissolving powder GIF/video loop]"
+                  tone="plum"
+                  className="min-h-[18rem] rounded-none border-0"
+                />
+                <div className="flex flex-col justify-center gap-4 p-8 md:p-10">
+                  <span className="fine-label text-primary-foreground/65">Simple ritual</span>
+                  <h3 className="text-4xl leading-none sm:text-5xl">One teaspoon. Total clarity.</h3>
+                  <p className="max-w-xl text-primary-foreground/78">
+                    Stir into water and carry on. The texture dissolves fast, the routine feels effortless, and the support lands where it matters.
+                  </p>
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
+        <section className="section-padding">
+          <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+            <Reveal>
+              <SectionHeading
+                eyebrow="Social proof"
+                title="Real women. Real relief."
+                description="Thousands of women trust this formula when they want something gentle, fast, and easy to keep consistent."
+              />
+            </Reveal>
+
+            <div className="grid gap-5 lg:grid-cols-3">
+              {testimonials.map((testimonial, index) => (
+                <Reveal key={testimonial.name} delay={index * 70}>
+                  <article className="hover-lift h-full rounded-lg border border-border/60 bg-card p-6">
+                    <div className="mb-5 flex items-center gap-4">
+                      <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border border-rose/60 bg-surface-warm text-[0.56rem] uppercase tracking-[0.16em] text-muted-foreground">
+                        <span className="px-2 text-center">{testimonial.customer}</span>
+                      </div>
+                      <div>
+                        <p className="text-sm tracking-[0.2em] text-terracotta">★★★★★</p>
+                        <p className="mt-1 text-xs text-sage-dark">✓ Verified Purchase</p>
+                      </div>
+                    </div>
+                    <p className="relative pl-6 text-lg italic text-foreground">
+                      <span className="absolute left-0 top-0 text-4xl leading-none text-rose">“</span>
+                      {testimonial.quote}
+                    </p>
+                    <p className="mt-5 text-sm text-muted-foreground">{testimonial.name}</p>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="ingredients" className="section-padding bg-surface-alt">
+          <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+            <Reveal>
+              <SectionHeading
+                eyebrow="Ingredients & features"
+                title="Everything you need. Nothing you don't."
+                description="Pure, unfussy support built around one ingredient women actually want to take every day."
+              />
+            </Reveal>
+
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {features.map((feature, index) => (
+                <Reveal key={feature} delay={index * 70}>
+                  <div className="hover-lift flex min-h-36 flex-col items-center justify-center rounded-lg border border-border/60 bg-card p-6 text-center transition-colors hover:bg-rose/10">
+                    <Sparkles className="mb-4 h-5 w-5 text-rose-dark" />
+                    <h3 className="text-2xl leading-none text-foreground">{feature}</h3>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+
+            <div className="grid gap-5 lg:grid-cols-2">
+              <Reveal>
+                <PlaceholderMedia
+                  label="[IMAGE 9 — Morning routine lifestyle]"
+                  tone="warm"
+                  className="aspect-[5/4]"
+                />
+              </Reveal>
+              <Reveal delay={70}>
+                <PlaceholderMedia
+                  label="[IMAGE 10 — Product on shelf/bedside]"
+                  tone="warm"
+                  className="aspect-[5/4]"
+                />
+              </Reveal>
+            </div>
+
+            <Reveal>
+              <div className="mx-auto max-w-2xl space-y-4 text-center">
+                <p className="text-6xl leading-none text-foreground sm:text-7xl">$29.99</p>
+                <p className="text-base text-muted-foreground">30-day supply of clean, fast-dissolving urinary tract support.</p>
+                <a href="#offer" className={primaryButton}>
+                  Shop Now <MoveRight className="h-4 w-4" />
+                </a>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
+        <section id="compare" className="section-padding">
+          <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
+            <Reveal>
+              <div className="overflow-hidden rounded-[1.25rem] border border-border/60 bg-card">
+                <div className="grid grid-cols-6 bg-primary px-4 py-4 text-center text-xs uppercase tracking-[0.18em] text-primary-foreground sm:text-sm">
+                  <span className="text-left">Brand</span>
+                  <span>Purity</span>
+                  <span>No Fillers</span>
+                  <span>Lab Tested</span>
+                  <span>Vegan</span>
+                  <span>Fast Dissolve</span>
+                </div>
+                {compareRows.map((row) => (
+                  <div
+                    key={row.brand}
+                    className={`grid grid-cols-6 items-center border-t border-border/50 px-4 py-4 text-center text-sm ${
+                      row.featured ? "bg-surface-sage" : "bg-card"
+                    }`}
+                  >
+                    <span className="text-left font-medium text-foreground">{row.brand}</span>
+                    <span className="text-muted-foreground">{row.purity}</span>
+                    <FeatureCheck value={row.noFillers} />
+                    <FeatureCheck value={row.labTested} />
+                    <FeatureCheck value={row.vegan} />
+                    <FeatureCheck value={row.fastDissolve} />
+                  </div>
+                ))}
+              </div>
+            </Reveal>
+
+            <Reveal delay={70}>
+              <div className="space-y-6">
+                <SectionHeading
+                  eyebrow="Comparison"
+                  title="Why women switch to us."
+                  description="Most blends cut corners with fillers, capsules, or vague sourcing. Ours stays beautifully simple — pure powder, tested quality, and fast daily use."
+                  align="left"
+                />
+                <div className="grid gap-4 sm:grid-cols-3 lg:grid-cols-1">
+                  {[
+                    {
+                      title: "Clinically studied",
+                      text: "Made for women who want evidence and elegance in the same routine.",
+                    },
+                    {
+                      title: "Cleaner formulation",
+                      text: "No clutter, no binders, no filler ingredients pretending to help.",
+                    },
+                    {
+                      title: "Built for consistency",
+                      text: "Easy to dissolve, easy to travel with, easy to trust every day.",
+                    },
+                  ].map((badge, index) => (
+                    <div key={badge.title} className={`rounded-lg border border-border/60 bg-card/90 p-5 ${index === 1 ? "bg-surface-warm/80" : ""}`}>
+                      <p className="fine-label mb-2">Trust badge</p>
+                      <h3 className="text-2xl leading-none">{badge.title}</h3>
+                      <p className="mt-2 text-sm text-muted-foreground">{badge.text}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
+        <section id="offer" className="section-padding bg-primary text-primary-foreground">
+          <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:px-8">
+            <Reveal>
+              <div className="grid gap-4 sm:grid-cols-2">
+                <PlaceholderMedia label="[PRODUCT STUDIO — White background product shot]" tone="card" className="aspect-square" />
+                <PlaceholderMedia label="[IMAGE 8 — Powder on ceramic spoon close-up]" tone="warm" className="aspect-square" />
+                <PlaceholderMedia label="[IMAGE 3 — Cranberry botanical flatlay]" tone="warm" className="aspect-square" />
+                <PlaceholderMedia label="[IMAGE 9 — Morning routine lifestyle]" tone="warm" className="aspect-square" />
+                <PlaceholderMedia label="[IMAGE 10 — Product on shelf/bedside]" tone="warm" className="aspect-[2/1] sm:col-span-2" />
+              </div>
+            </Reveal>
+
+            <Reveal delay={70}>
+              <div className="space-y-6 rounded-[1.5rem] border border-primary-foreground/15 bg-primary-foreground/5 p-6 md:p-8">
+                <span className="fine-label text-primary-foreground/70">Offer</span>
+                <div className="space-y-4">
+                  <h2 className="text-5xl leading-none sm:text-6xl">Pure Relief, Starts Here.</h2>
+                  <StarRow className="text-primary-foreground" />
+                </div>
+                <ul className="space-y-3">
+                  {trustBullets.map((bullet) => (
+                    <li key={bullet} className="flex items-center gap-3 text-primary-foreground/86">
+                      <Check className="h-4 w-4 text-sage" />
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+                <div className="space-y-2">
+                  <p className="text-6xl font-light leading-none sm:text-7xl">$29.99</p>
+                  <p className="text-primary-foreground/72">Or $23.99/month with Subscribe & Save</p>
+                </div>
+                <a href="#top" className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-background px-6 py-4 text-sm font-medium text-foreground transition hover:bg-background/90">
+                  Buy Now — Subscribe & Save 20% <MoveRight className="h-4 w-4" />
+                </a>
+                <div className="grid gap-3 border-t border-primary-foreground/15 pt-5 text-sm text-primary-foreground/72 sm:grid-cols-2 xl:grid-cols-4">
+                  {trustStrip.map((item) => {
+                    const Icon = item.icon;
+                    return (
+                      <div key={item.label} className="flex items-center gap-2">
+                        <Icon className="h-4 w-4 text-sage" />
+                        <span>{item.label}</span>
+                      </div>
+                    );
+                  })}
+                </div>
+                <div className="flex flex-wrap gap-3 border-t border-primary-foreground/15 pt-5 text-xs uppercase tracking-[0.2em] text-primary-foreground/55">
+                  {[
+                    "Visa",
+                    "Mastercard",
+                    "AmEx",
+                    "PayPal",
+                  ].map((payment) => (
+                    <span key={payment} className="rounded-sm border border-primary-foreground/15 px-3 py-2">
+                      {payment}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
+        <section id="reviews" className="section-padding bg-surface-alt">
+          <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+            <Reveal>
+              <SectionHeading
+                eyebrow="Reviews & FAQ"
+                title="50,000+ happy bladders can't be wrong."
+                description="Read what women say after making D-Mannose Powder part of the routine they actually stick with."
+              />
+            </Reveal>
+
+            <div className="grid gap-5 lg:grid-cols-3">
+              {reviewCards.map((review, index) => (
+                <Reveal key={review.name} delay={index * 70}>
+                  <article className="hover-lift h-full rounded-lg border border-border/60 bg-card p-6">
+                    <p className="text-sm tracking-[0.2em] text-terracotta">★★★★★</p>
+                    <p className="mt-4 italic text-foreground">{review.text}</p>
+                    <div className="mt-5 text-sm text-muted-foreground">
+                      <p>{review.name}</p>
+                      <p>{review.date}</p>
+                      <p className="mt-1 text-sage-dark">Verified Purchase</p>
+                    </div>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
+
+            <Reveal>
+              <div className="mx-auto max-w-4xl space-y-3">
+                {faqs.map((item, index) => (
+                  <FAQItem
+                    key={item.question}
+                    item={item}
+                    isOpen={openFaq === index}
+                    onToggle={() => setOpenFaq(openFaq === index ? null : index)}
+                  />
+                ))}
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
+        <section className="section-padding relative overflow-hidden">
+          <div className="absolute inset-x-0 bottom-0 h-64 bg-radial-bloom" />
+          <div className="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+            <Reveal>
+              <span className="fine-label">Final call</span>
+              <div className="mt-4">
+                <BotanicalDivider />
+              </div>
+              <h2 className="mt-6 text-5xl leading-none sm:text-6xl">Ready to feel like yourself again?</h2>
+              <p className="mx-auto mt-4 max-w-2xl text-base text-muted-foreground sm:text-lg">
+                Gentle support, premium purity, and the kind of daily ritual that makes relief feel beautifully simple.
+              </p>
+              <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+                <a href="#offer" className={primaryButton}>
+                  Shop Now <MoveRight className="h-4 w-4" />
+                </a>
+                <a href="#reviews" className={secondaryButton}>
+                  Read Reviews
+                </a>
+              </div>
+              <p className="mt-6 text-sm text-muted-foreground">
+                Free U.S. shipping over $50 · 30-day guarantee · Responsibly made in the USA
+              </p>
+            </Reveal>
+          </div>
+        </section>
+      </main>
+
+      <footer className="bg-primary py-8 text-primary-foreground">
+        <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 text-center sm:px-6 md:flex-row md:items-center md:justify-between md:text-left lg:px-8">
+          <a href="#top" className="text-2xl leading-none">
+            D-Mannose <span className="italic text-rose">Powder</span>
+          </a>
+          <nav className="flex flex-wrap items-center justify-center gap-5 text-sm text-primary-foreground/72">
+            {navLinks.map((link) => (
+              <a key={link.href} href={link.href} className="transition hover:text-primary-foreground">
+                {link.label}
+              </a>
+            ))}
+          </nav>
+          <p className="text-sm text-primary-foreground/58">© 2026 D-Mannose Powder. All rights reserved.</p>
+        </div>
+      </footer>
     </div>
   );
 };
