@@ -212,14 +212,16 @@ function BotanicalDivider() {
 
 function SectionHeading({ eyebrow, title, description, align = "center" }: { eyebrow: string; title: string; description: string; align?: "left" | "center" }) {
   const alignment = align === "left" ? "items-start text-left" : "items-center text-center";
+  const dividerClass = align === "left" ? "mr-auto ml-0 max-w-40" : "mx-auto max-w-40";
+  const descriptionClass = align === "left" ? "max-w-xl" : "mx-auto max-w-2xl";
 
   return (
     <div className={`mx-auto flex max-w-3xl flex-col gap-4 ${alignment}`}>
       <span className="fine-label">{eyebrow}</span>
-      <BotanicalDivider />
+      <div className={`botanical-divider text-sm text-accent ${dividerClass}`}>✦</div>
       <div className="space-y-3">
         <h2 className="text-4xl leading-none text-foreground sm:text-5xl">{title}</h2>
-        <p className="mx-auto max-w-2xl text-base text-muted-foreground sm:text-lg">{description}</p>
+        <p className={`text-base text-muted-foreground sm:text-lg ${descriptionClass}`}>{description}</p>
       </div>
     </div>
   );
