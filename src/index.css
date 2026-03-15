@@ -1,88 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap");
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
 All colors MUST be HSL.
 */
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --cream: 37 62% 95%;
+    --cream-dark: 40 49% 89%;
+    --rose: 4 59% 77%;
+    --rose-dark: 6 37% 56%;
+    --sage: 112 20% 61%;
+    --sage-dark: 114 23% 35%;
+    --plum: 330 33% 18%;
+    --terracotta: 18 50% 57%;
+    --muted-ink: 25 11% 55%;
+    --warm-beige: 35 29% 89%;
+    --surface-sage: 110 28% 90%;
+
+    --background: var(--cream);
+    --foreground: var(--plum);
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: var(--plum);
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: var(--plum);
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: var(--plum);
+    --primary-foreground: var(--cream);
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: var(--cream-dark);
+    --secondary-foreground: var(--plum);
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: var(--cream-dark);
+    --muted-foreground: var(--muted-ink);
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: var(--rose);
+    --accent-foreground: var(--plum);
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 62% 52%;
+    --destructive-foreground: var(--cream);
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 24 18% 78%;
+    --input: 24 18% 78%;
+    --ring: var(--rose-dark);
 
-    --radius: 0.5rem;
+    --radius: 0.75rem;
+
+    --surface-alt: var(--cream-dark);
+    --surface-warm: var(--warm-beige);
+    --surface-sage-soft: var(--surface-sage);
+    --shadow-lift: 0 22px 40px -30px hsl(var(--plum) / 0.28);
+    --shadow-soft: 0 14px 30px -24px hsl(var(--plum) / 0.18);
 
     --sidebar-background: 0 0% 98%;
-
     --sidebar-foreground: 240 5.3% 26.1%;
-
     --sidebar-primary: 240 5.9% 10%;
-
     --sidebar-primary-foreground: 0 0% 98%;
-
     --sidebar-accent: 240 4.8% 95.9%;
-
     --sidebar-accent-foreground: 240 5.9% 10%;
-
     --sidebar-border: 220 13% 91%;
-
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
-
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
-
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
-
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
+    --background: 330 26% 12%;
+    --foreground: var(--cream);
+    --card: 330 24% 15%;
+    --card-foreground: var(--cream);
+    --popover: 330 24% 15%;
+    --popover-foreground: var(--cream);
+    --primary: var(--rose);
+    --primary-foreground: var(--plum);
+    --secondary: 330 16% 21%;
+    --secondary-foreground: var(--cream);
+    --muted: 330 16% 21%;
+    --muted-foreground: 35 18% 76%;
+    --accent: var(--sage);
+    --accent-foreground: var(--plum);
+    --destructive: 0 62% 44%;
+    --destructive-foreground: var(--cream);
+    --border: 330 14% 28%;
+    --input: 330 14% 28%;
+    --ring: var(--rose);
+    --surface-alt: 330 16% 18%;
+    --surface-warm: 32 14% 22%;
+    --surface-sage-soft: 112 12% 24%;
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -99,7 +107,74 @@ All colors MUST be HSL.
     @apply border-border;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background font-body text-foreground antialiased;
+    position: relative;
+    min-height: 100vh;
+    line-height: 1.6;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.28;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.45'/%3E%3C/svg%3E");
+    mix-blend-mode: multiply;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display;
+    letter-spacing: -0.02em;
+  }
+
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    background: hsl(var(--accent) / 0.35);
+    color: hsl(var(--foreground));
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .surface-card {
+    @apply rounded-lg border border-border/60 bg-card/90 backdrop-blur-sm;
+    box-shadow: var(--shadow-soft);
+  }
+
+  .hover-lift {
+    @apply transition duration-300 ease-out hover:-translate-y-[3px];
+    box-shadow: var(--shadow-soft);
+  }
+
+  .botanical-divider {
+    @apply flex items-center gap-3 text-accent;
+  }
+
+  .botanical-divider::before,
+  .botanical-divider::after {
+    content: "";
+    @apply h-px flex-1 bg-accent/45;
+  }
+
+  .fine-label {
+    @apply text-[0.68rem] uppercase tracking-[0.28em] text-muted-foreground;
   }
 }
