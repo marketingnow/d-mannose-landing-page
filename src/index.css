@@ -170,6 +170,10 @@ All colors MUST be HSL.
     @apply mx-auto w-full max-w-[1100px] px-6 md:px-10;
   }
 
+  .content-shell-wide {
+    @apply mx-auto w-full max-w-[1100px] px-6 md:px-10;
+  }
+
   .section-header {
     @apply mb-16;
   }

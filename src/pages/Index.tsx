@@ -301,8 +301,8 @@ const Index = () => {
       </header>
 
       <main>
-        <section className="section-padding overflow-hidden pt-32 md:pt-36">
-          <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
+        <section className="w-full bg-background section-padding overflow-hidden pt-32 md:pt-36">
+          <div className="content-shell grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
             <div className="space-y-6">
               <Reveal immediate delay={0}>
                 <div className="inline-flex items-center gap-3 rounded-full bg-[#FDECEA] px-4 py-2 text-[13px] text-[#C0392B]">
@@ -363,7 +363,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section style={{ backgroundColor: '#F8F5F2', borderTop: '1px solid #E8E4E0', borderBottom: '1px solid #E8E4E0' }} className="py-5">
+        <section style={{ backgroundColor: '#F8F5F2', borderTop: '1px solid #E8E4E0', borderBottom: '1px solid #E8E4E0' }} className="w-full py-5">
           <div className="content-shell flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <p className="border-r border-[#E8E4E0] pr-6 font-body text-[11px] uppercase tracking-[0.12em] text-[#9A9A9A]">As Featured In</p>
             <div className="flex flex-wrap gap-x-12 gap-y-2 font-display text-[15px] italic text-[#AEAEAE]">
@@ -374,7 +374,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="conditions" className="section-padding bg-background">
+        <section id="conditions" className="w-full bg-background section-padding">
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
@@ -459,7 +459,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="mechanism" style={{ backgroundColor: '#F8F5F2' }} className="section-padding">
+        <section id="mechanism" style={{ backgroundColor: '#F8F5F2' }} className="w-full section-padding">
           <div className="content-shell text-center">
             <Reveal>
               <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
@@ -517,7 +517,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="benefits" className="section-padding bg-background">
+        <section id="benefits" className="w-full bg-background section-padding">
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
@@ -591,7 +591,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section className="section-padding bg-surface-alt">
+        <section className="w-full bg-surface-alt section-padding">
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
@@ -629,7 +629,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="ingredients" className="section-padding bg-background">
+        <section id="ingredients" className="w-full bg-background section-padding">
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
@@ -682,7 +682,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="compare" className="section-padding bg-surface-alt">
+        <section id="compare" className="w-full bg-surface-alt section-padding">
           <div className="content-shell grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
             <Reveal>
               <div className="overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] bg-white">
@@ -749,7 +749,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="offer" style={{ backgroundColor: '#FFFFFF', borderTop: '2px solid #C0392B' }} className="section-padding">
+        <section id="offer" style={{ backgroundColor: '#FFFFFF', borderTop: '2px solid #C0392B' }} className="w-full section-padding">
           <div className="content-shell grid gap-10 lg:grid-cols-[0.95fr_1.05fr]">
             <Reveal>
               <div className="grid gap-4 sm:grid-cols-2">
@@ -811,7 +811,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="reviews" className="section-padding bg-surface-alt">
+        <section id="reviews" className="w-full bg-surface-alt section-padding">
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
@@ -865,7 +865,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section className="section-padding relative overflow-hidden bg-background">
+        <section className="w-full bg-background section-padding relative overflow-hidden">
           <div className="absolute inset-x-0 bottom-0 h-64 bg-radial-bloom" />
           <div className="content-shell relative text-center">
             <Reveal>
@@ -895,7 +895,7 @@ const Index = () => {
         </section>
       </main>
 
-      <footer style={{ backgroundColor: '#1C1C1C' }} className="py-8 text-white">
+      <footer style={{ backgroundColor: '#1C1C1C' }} className="w-full py-8 text-white">
         <div className="content-shell flex flex-col gap-4 text-center md:flex-row md:items-center md:justify-between md:text-left">
           <a href="#top" className="flex items-baseline gap-1 text-2xl leading-none">
             <span className="font-bold text-[#2E8B2E]">Health</span>
