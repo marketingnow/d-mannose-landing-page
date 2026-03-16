@@ -957,67 +957,79 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="compare" className="w-full bg-surface-alt section-padding">
-          <div className="content-shell grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+        <section id="compare" className="w-full bg-surface-alt py-[100px]">
+          <div className="content-shell grid items-start gap-16 lg:grid-cols-[58%_38%]">
             <Reveal>
-              <div className="overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] bg-white">
-                <div className="grid grid-cols-6 px-4 py-4 text-center text-[13px] uppercase tracking-[0.18em] text-white" style={{ backgroundColor: '#1C1C1C' }}>
-                  <span className="text-left">Brand</span>
-                  <span>Purity</span>
-                  <span>No Fillers</span>
-                  <span>Lab Tested</span>
-                  <span>Vegan</span>
-                  <span>Fast Dissolve</span>
+              <div className="w-full">
+                <div className="overflow-hidden rounded-[8px] border border-[#E8E4E0]">
+                  <table className="w-full border-collapse">
+                    <thead>
+                      <tr className="bg-[#1C1C1C] text-white">
+                        <th className="rounded-tl-[8px] px-4 py-3 text-left text-[12px] font-medium uppercase tracking-[0.06em]">Brand</th>
+                        <th className="px-4 py-3 text-center text-[12px] font-medium uppercase tracking-[0.06em]">Purity</th>
+                        <th className="px-4 py-3 text-center text-[12px] font-medium uppercase tracking-[0.06em]">No Fillers</th>
+                        <th className="px-4 py-3 text-center text-[12px] font-medium uppercase tracking-[0.06em]">Lab Tested</th>
+                        <th className="px-4 py-3 text-center text-[12px] font-medium uppercase tracking-[0.06em]">Vegan</th>
+                        <th className="rounded-tr-[8px] px-4 py-3 text-center text-[12px] font-medium uppercase tracking-[0.06em]">Fast Dissolve</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {compareRows.map((row, index) => {
+                        const isLast = index === compareRows.length - 1;
+                        return (
+                          <tr key={row.brand} className={row.featured ? "bg-[rgba(192,57,43,0.05)]" : "bg-white"}>
+                            <td className={`px-4 py-[14px] text-left text-[14px] font-medium text-[#1C1C1C] ${isLast ? "rounded-bl-[8px] border-b-0" : "border-b border-[#E8E4E0]"}`}>
+                              {row.brand}
+                            </td>
+                            <td className={`px-4 py-[14px] text-center text-[14px] text-[#3D3D3D] ${isLast ? "border-b-0" : "border-b border-[#E8E4E0]"}`}>
+                              {row.purity}
+                            </td>
+                            <td className={`px-4 py-[14px] text-center text-[14px] ${isLast ? "border-b-0" : "border-b border-[#E8E4E0]"}`}>
+                              <FeatureCheck value={row.noFillers} />
+                            </td>
+                            <td className={`px-4 py-[14px] text-center text-[14px] ${isLast ? "border-b-0" : "border-b border-[#E8E4E0]"}`}>
+                              <FeatureCheck value={row.labTested} />
+                            </td>
+                            <td className={`px-4 py-[14px] text-center text-[14px] ${isLast ? "border-b-0" : "border-b border-[#E8E4E0]"}`}>
+                              <FeatureCheck value={row.vegan} />
+                            </td>
+                            <td className={`px-4 py-[14px] text-center text-[14px] ${isLast ? "rounded-br-[8px] border-b-0" : "border-b border-[#E8E4E0]"}`}>
+                              <FeatureCheck value={row.fastDissolve} />
+                            </td>
+                          </tr>
+                        );
+                      })}
+                    </tbody>
+                  </table>
                 </div>
-                {compareRows.map((row) => (
-                  <div
-                    key={row.brand}
-                    className={`grid grid-cols-6 items-center border-t border-[#E8E4E0] px-4 py-4 text-center text-base ${
-                      row.featured ? "bg-[#E8F5E9]" : "bg-white"
-                    }`}
-                  >
-                    <span className="text-left font-medium text-[#1C1C1C]">{row.brand}</span>
-                    <span className="text-[#3D3D3D]">{row.purity}</span>
-                    <FeatureCheck value={row.noFillers} />
-                    <FeatureCheck value={row.labTested} />
-                    <FeatureCheck value={row.vegan} />
-                    <FeatureCheck value={row.fastDissolve} />
-                  </div>
-                ))}
               </div>
             </Reveal>
 
             <Reveal delay={70}>
-              <div className="space-y-6">
-                <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-start text-left">
-                  <span className="fine-label text-[13px]">Comparison</span>
-                  <div className="flex items-center gap-3 text-[#E8521A] text-sm mr-auto ml-0 max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
-                  <div className="space-y-3">
-                    <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Why women switch to us.</h2>
-                    <p className="text-lg text-[#3D3D3D] max-w-xl">Most blends cut corners with fillers, capsules, or vague sourcing. Ours stays beautifully simple — pure powder, tested quality, and fast daily use.</p>
-                  </div>
+              <div className="space-y-8 pt-0 text-left">
+                <div className="text-left">
+                  <p className="mb-3 text-[12px] uppercase tracking-[0.12em] text-[#9A9A9A]">Side by side</p>
+                  <h2 className="mb-4 text-[42px] leading-none text-[#1C1C1C]">Why women switch to us.</h2>
+                  <p className="text-[17px] leading-[1.8] text-[#3D3D3D]">
+                    Most D-Mannose products contain fillers, sweeteners, and flow agents — and many underdose at under 500mg per serving. Clinical studies use 2g doses. We give you exactly that. Pure capsules. Nothing more.
+                  </p>
                 </div>
-                <div className="grid gap-4 sm:grid-cols-3 lg:grid-cols-1">
+                <div className="flex flex-wrap gap-[14px]">
                   {[
-                    {
-                      title: "Clinically studied",
-                      text: "Made for women who want evidence and elegance in the same routine.",
-                    },
-                    {
-                      title: "Cleaner formulation",
-                      text: "No clutter, no binders, no filler ingredients pretending to help.",
-                    },
-                    {
-                      title: "Built for consistency",
-                      text: "Easy to dissolve, easy to travel with, easy to trust every day.",
-                    },
-                  ].map((badge, index) => (
-                    <div key={badge.title} className={`rounded-lg border border-[#E8E4E0] bg-white p-5 ${index === 1 ? "bg-[#FDECEA]" : ""}`}>
-                      <p className="fine-label text-[13px] mb-2">Trust badge</p>
-                      <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{badge.title}</h3>
-                      <p className="mt-2 text-base text-[#3D3D3D]">{badge.text}</p>
-                    </div>
-                  ))}
+                    { label: "3rd Party Lab Tested", icon: FlaskLineIcon },
+                    { label: "100% Plant-Based", icon: LeafLineIcon },
+                    { label: "50K+ Customers", icon: CustomerCircleIcon },
+                  ].map((badge) => {
+                    const Icon = badge.icon;
+                    return (
+                      <div key={badge.label} className="min-w-[110px] flex-1 rounded-[10px] border border-[#E8E4E0] bg-white px-[18px] py-4 text-center">
+                        <div className="flex justify-center">
+                          <Icon width={28} height={28} />
+                        </div>
+                        <p className="mt-2 text-[11px] font-medium uppercase tracking-[0.06em] text-[#1C1C1C]">{badge.label}</p>
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
             </Reveal>
