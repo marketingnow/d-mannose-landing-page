@@ -394,11 +394,14 @@ const Index = () => {
         <section id="benefits" className="section-padding bg-surface-alt">
           <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
             <Reveal>
-              <SectionHeading
-                eyebrow="Benefits"
-                title="Why D-Mannose?"
-                description="A refined daily ritual made for women who want fast comfort, clean ingredients, and no compromises."
-              />
+              <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
+                <span className="fine-label text-[13px]">Benefits</span>
+                <div className="botanical-divider text-sm text-accent mx-auto max-w-40">✦</div>
+                <div className="space-y-3">
+                  <h2 className="text-[34px] leading-none text-foreground sm:text-[48px]">Why D-Mannose?</h2>
+                  <p className="text-lg text-muted-foreground mx-auto max-w-2xl">A refined daily ritual made for women who want fast comfort, clean ingredients, and no compromises.</p>
+                </div>
+              </div>
             </Reveal>
 
             <div className="grid gap-5 md:grid-cols-2">
