@@ -167,11 +167,11 @@ All colors MUST be HSL.
   }
 
   .content-shell {
-    @apply mx-auto w-full max-w-[1100px] px-6 md:px-10;
+    @apply mx-auto w-full max-w-[1100px] px-5 md:px-10;
   }
 
   .content-shell-wide {
-    @apply mx-auto w-full max-w-[1100px] px-6 md:px-10;
+    @apply mx-auto w-full max-w-[1100px] px-5 md:px-10;
   }
 
   .section-header {
@@ -184,34 +184,35 @@ All colors MUST be HSL.
   }
 
   .hover-lift {
-    transition: all 0.25s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
   }
 
   .hover-lift:hover {
     transform: translateY(-4px);
-    box-shadow: var(--shadow-lift-strong);
+    box-shadow: 0 16px 40px rgba(192, 57, 43, 0.07);
   }
 
   .feature-tile {
-    transition: all 0.25s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
   }
 
   .feature-tile:hover {
     transform: translateY(-4px);
     background: hsl(var(--brand-red-tint));
     border-color: hsl(var(--brand-red));
-    box-shadow: var(--shadow-lift-strong);
+    box-shadow: 0 16px 40px rgba(192, 57, 43, 0.07);
   }
 
   .botanical-divider {
-    @apply flex items-center gap-3 text-accent;
+    @apply flex items-center gap-3;
+    color: hsl(var(--brand-red));
   }
 
   .botanical-divider::before,
   .botanical-divider::after {
     content: "";
     @apply h-px flex-1;
-    background: hsl(var(--brand-red) / 0.4);
+    background: #E0DBDB;
   }
 
   .fine-label {
