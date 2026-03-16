@@ -14,6 +14,8 @@ import {
   X,
   Zap,
 } from "lucide-react";
+import logo from "@/assets/logo.png";
+
 
 const navLinks = [
   { label: "What It Helps", href: "#conditions" },
