@@ -485,9 +485,6 @@ function StarRow({ className = "", dark = false }: { className?: string; dark?: 
   );
 }
 
-function FeatureCheck({ value }: { value: boolean }) {
-  return value ? <span className="text-[17px] text-[#2E8B2E]">✓</span> : <span className="text-[17px] text-[#C0392B]">✕</span>;
-}
 
 
 const Index = () => {
