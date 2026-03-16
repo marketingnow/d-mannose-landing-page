@@ -284,7 +284,7 @@ const Index = () => {
       >
         <div className="content-shell flex h-[68px] items-center justify-between gap-4">
           <a href="#top" className="flex items-center">
-            <img src={logo} alt="HealthLabs Nutra" className="h-10 w-auto" />
+            <img src={logo} alt="HealthLabs Nutra" className="h-14 w-auto" />
           </a>
           <nav className="hidden items-center gap-8 md:flex">
             {navLinks.map((link) => (
@@ -904,7 +904,7 @@ const Index = () => {
       <footer style={{ backgroundColor: '#1C1C1C' }} className="w-full py-8 text-white">
         <div className="content-shell flex flex-col gap-4 text-center md:flex-row md:items-center md:justify-between md:text-left">
           <a href="#top" className="flex items-center">
-            <img src={logo} alt="HealthLabs Nutra" className="h-10 w-auto" />
+            <img src={logo} alt="HealthLabs Nutra" className="h-14 w-auto" />
           </a>
           <nav className="flex flex-wrap items-center justify-center gap-5 text-[15px] text-white/72">
             {navLinks.map((link) => (
