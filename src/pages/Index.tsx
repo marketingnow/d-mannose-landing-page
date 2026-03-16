@@ -623,7 +623,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section style={{ backgroundColor: '#1C1C1C' }} className="section-padding text-primary-foreground">
+        <section style={{ backgroundColor: '#1C1C1C' }} className="section-padding text-white">
           <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:px-8">
             <Reveal>
               <div className="grid gap-4 sm:grid-cols-2">
