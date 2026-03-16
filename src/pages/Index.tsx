@@ -364,9 +364,9 @@ const Index = () => {
         </section>
 
         <section style={{ backgroundColor: '#1C1C1C' }} className="py-5">
-          <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
-            <p className="fine-label text-[13px] text-white/65">As Featured In</p>
-            <div className="flex flex-wrap gap-x-6 gap-y-2 text-lg italic text-white/55 sm:text-xl">
+          <div className="content-shell flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+            <p className="border-r border-white/10 pr-6 font-body text-[11px] uppercase tracking-[0.12em] text-white/35">As Featured In</p>
+            <div className="flex flex-wrap gap-x-12 gap-y-2 font-display text-[15px] italic text-white/45">
               {pressLogos.map((logo) => (
                 <span key={logo}>{logo}</span>
               ))}
@@ -375,9 +375,9 @@ const Index = () => {
         </section>
 
         <section className="section-padding bg-surface-alt">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="content-shell">
             <Reveal>
-              <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
+              <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
                 <span className="text-[13px] uppercase tracking-[0.28em] text-[#C0392B]">Conditions it supports</span>
                 <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                 <div className="space-y-4">
@@ -393,7 +393,7 @@ const Index = () => {
               </div>
             </Reveal>
 
-            <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
               {[
                 {
                   emoji: "🔴",
@@ -433,7 +433,7 @@ const Index = () => {
                 },
               ].map((item, index) => (
                 <Reveal key={item.title} delay={index * 70}>
-                  <article className="rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-8 transition duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(192,57,43,0.08)]">
+                  <article className="hover-lift rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-8">
                     <div className="mb-5 text-2xl leading-none">{item.emoji}</div>
                     <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{item.title}</h3>
                     <p className="mt-4 text-base leading-[1.85] text-[#3D3D3D]">{item.body}</p>
@@ -460,9 +460,9 @@ const Index = () => {
         </section>
 
         <section style={{ backgroundColor: '#1C1C1C' }} className="section-padding">
-          <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+          <div className="content-shell text-center">
             <Reveal>
-              <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
+              <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
                 <span className="text-[13px] uppercase tracking-[0.28em] text-white/40">The science, simply</span>
                 <div className="flex items-center gap-3 text-[rgba(232,165,160,0.5)] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[rgba(232,165,160,0.5)]" />✦<div className="h-px flex-1 bg-[rgba(232,165,160,0.5)]" /></div>
                 <h2 className="text-[34px] leading-none text-white sm:text-[48px]">
@@ -473,7 +473,7 @@ const Index = () => {
               </div>
             </Reveal>
 
-            <div className="mt-12 grid gap-6 lg:grid-cols-3">
+            <div className="grid gap-6 lg:grid-cols-3">
               {[
                 {
                   step: "01",
@@ -492,10 +492,10 @@ const Index = () => {
                 },
               ].map((item, index) => (
                 <Reveal key={item.step} delay={index * 70}>
-                  <div className="h-full rounded-[14px] border border-white/10 bg-white/5 p-9 text-left transition duration-300 ease-out hover:bg-white/[0.07]">
-                    <p className="text-[52px] leading-none text-[#C0392B]/55">{item.step}</p>
+                  <div className="hover-lift h-full rounded-[14px] border border-white/10 bg-white/5 p-9 text-left transition duration-300 ease-out hover:bg-white/[0.07]">
+                    <p className="font-display text-[52px] leading-none text-[#C0392B]/55">{item.step}</p>
                     <h3 className="mt-5 text-[22px] leading-none text-white sm:text-[26px]">{item.title}</h3>
-                    <p className="mt-4 text-base leading-[1.75] text-white/55">{item.body}</p>
+                    <p className="mt-4 text-base leading-[1.75] text-white/60">{item.body}</p>
                   </div>
                 </Reveal>
               ))}
@@ -509,7 +509,7 @@ const Index = () => {
 
             <Reveal>
               <div className="mt-8 flex justify-center">
-                <a href="#offer" className="inline-flex items-center justify-center gap-2 rounded-sm bg-white px-6 py-3 text-base font-medium text-[#1C1C1C] transition hover:bg-white/90">
+                <a href="#offer" className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[4px] bg-white px-9 py-3 text-[16px] font-medium tracking-[0.04em] text-[#1C1C1C] transition-all duration-200 ease-out hover:bg-white/90">
                   Shop Now — $29.99 <MoveRight className="h-4 w-4" />
                 </a>
               </div>
@@ -518,9 +518,9 @@ const Index = () => {
         </section>
 
         <section id="benefits" className="section-padding bg-surface-alt">
-          <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <div className="content-shell">
             <Reveal>
-              <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
+              <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
                 <span className="fine-label text-[13px]">Benefits</span>
                 <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                 <div className="space-y-3">
@@ -530,12 +530,12 @@ const Index = () => {
               </div>
             </Reveal>
 
-            <div className="grid gap-5 md:grid-cols-2">
+            <div className="grid gap-6 md:grid-cols-2">
               {benefits.map((benefit, index) => {
                 const Icon = benefit.icon;
                 return (
                   <Reveal key={benefit.title} delay={index * 70}>
-                    <article className="hover-lift h-full rounded-lg border border-[#E8E4E0] bg-white p-6 border-t-[3px] border-t-[#C0392B]">
+                    <article className="hover-lift h-full rounded-lg border border-[#E8E4E0] bg-white p-8 border-t-[3px] border-t-[#C0392B]">
                       <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-[#FDECEA] text-[#C0392B]">
                         <Icon className="h-5 w-5" />
                       </div>
@@ -547,10 +547,10 @@ const Index = () => {
               })}
             </div>
 
-            <div className="grid gap-5 lg:grid-cols-2">
+            <div className="mt-6 grid gap-6 lg:grid-cols-2">
               <Reveal>
-                <div className="rounded-lg border border-[#E8E4E0] bg-white p-5 border-t-[3px] border-t-[#C0392B]">
-                  <span className="fine-label text-[13px] text-[#C0392B]">Before</span>
+                <div className="min-h-[260px] rounded-lg border border-[#E8E4E0] bg-[hsl(var(--before-panel))] p-8 border-t-[3px] border-t-[#C0392B]">
+                  <span className="fine-label text-[11px] tracking-[0.12em] text-[#C0392B]">Before</span>
                   <PlaceholderMedia
                     label="[IMAGE 7A — Before: tired woman, cool tones]"
                     tone="warm"
@@ -560,8 +560,8 @@ const Index = () => {
                 </div>
               </Reveal>
               <Reveal delay={70}>
-                <div className="rounded-lg border border-[#E8E4E0] bg-white p-5 border-t-[3px] border-t-[#C0392B]">
-                  <span className="fine-label text-[13px] text-[#2E8B2E]">After</span>
+                <div className="min-h-[260px] rounded-lg border border-[#E8E4E0] bg-[hsl(var(--after-panel))] p-8 border-t-[3px] border-t-[#C0392B]">
+                  <span className="fine-label text-[11px] tracking-[0.12em] text-[#2E8B2E]">After</span>
                   <PlaceholderMedia
                     label="[IMAGE 7B — After: bright kitchen, golden light]"
                     tone="sage"
@@ -573,16 +573,16 @@ const Index = () => {
             </div>
 
             <Reveal>
-              <div style={{ backgroundColor: '#1C1C1C' }} className="grid overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] text-white lg:grid-cols-[0.95fr_1.05fr]">
+              <div style={{ backgroundColor: '#1C1C1C' }} className="mt-6 grid overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] text-white lg:grid-cols-[0.95fr_1.05fr]">
                 <PlaceholderMedia
                   label="[IMAGE 2 — Dissolving powder GIF/video loop]"
                   tone="plum"
                   className="min-h-[18rem] rounded-none border-0"
                 />
                 <div className="flex flex-col justify-center gap-4 p-8 md:p-10">
-                  <span className="fine-label text-[13px] text-white/65">Simple ritual</span>
+                  <span className="fine-label text-[13px] text-white/60">Simple ritual</span>
                   <h3 className="text-[34px] leading-none sm:text-[48px] text-white">One teaspoon. Total clarity.</h3>
-                  <p className="max-w-xl text-lg text-white/65">
+                  <p className="max-w-xl text-lg text-white/60">
                     Stir into water and carry on. The texture dissolves fast, the routine feels effortless, and the support lands where it matters.
                   </p>
                 </div>
