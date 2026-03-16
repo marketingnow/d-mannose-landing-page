@@ -388,6 +388,18 @@ function RecycleIcon(props: SVGProps<SVGSVGElement>) {
   );
 }
 
+function CustomerCircleIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <circle cx="12" cy="12" r="9" />
+      <circle cx="12" cy="9" r="2.2" />
+      <path d="M8.5 16c.9-1.8 2.2-2.7 3.5-2.7s2.6.9 3.5 2.7" />
+      <path d="M4 6.5h2.2" />
+      <path d="M17.8 6.5H20" />
+    </svg>
+  );
+}
+
 const benefitIcons = [BullseyeIcon, LeafLineIcon, ShieldCheckLineIcon, FlaskLineIcon];
 const featureIcons = [JarIcon, SpoonDotsIcon, LeafLineIcon, NoSugarIcon, CalendarDotsIcon, NoPillsIcon, TestTubeIcon, RecycleIcon];
 
