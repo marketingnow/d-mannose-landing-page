@@ -590,10 +590,10 @@ const Index = () => {
               <div className="space-y-6">
                 <div className="mx-auto flex max-w-3xl flex-col gap-4 items-start text-left">
                   <span className="fine-label text-[13px]">Comparison</span>
-                  <div className="botanical-divider text-sm text-accent mr-auto ml-0 max-w-40">✦</div>
+                  <div className="flex items-center gap-3 text-[#E8521A] text-sm mr-auto ml-0 max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                   <div className="space-y-3">
-                    <h2 className="text-[34px] leading-none text-foreground sm:text-[48px]">Why women switch to us.</h2>
-                    <p className="text-lg text-muted-foreground max-w-xl">Most blends cut corners with fillers, capsules, or vague sourcing. Ours stays beautifully simple — pure powder, tested quality, and fast daily use.</p>
+                    <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Why women switch to us.</h2>
+                    <p className="text-lg text-[#3D3D3D] max-w-xl">Most blends cut corners with fillers, capsules, or vague sourcing. Ours stays beautifully simple — pure powder, tested quality, and fast daily use.</p>
                   </div>
                 </div>
                 <div className="grid gap-4 sm:grid-cols-3 lg:grid-cols-1">
@@ -611,10 +611,10 @@ const Index = () => {
                       text: "Easy to dissolve, easy to travel with, easy to trust every day.",
                     },
                   ].map((badge, index) => (
-                    <div key={badge.title} className={`rounded-lg border border-border/60 bg-card/90 p-5 ${index === 1 ? "bg-surface-warm/80" : ""}`}>
+                    <div key={badge.title} className={`rounded-lg border border-[#E8E4E0] bg-white p-5 ${index === 1 ? "bg-[#FDECEA]" : ""}`}>
                       <p className="fine-label text-[13px] mb-2">Trust badge</p>
-                      <h3 className="text-[22px] leading-none sm:text-[26px]">{badge.title}</h3>
-                      <p className="mt-2 text-base text-muted-foreground">{badge.text}</p>
+                      <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{badge.title}</h3>
+                      <p className="mt-2 text-base text-[#3D3D3D]">{badge.text}</p>
                     </div>
                   ))}
                 </div>
