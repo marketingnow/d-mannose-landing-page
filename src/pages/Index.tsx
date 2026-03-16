@@ -332,12 +332,12 @@ const Index = () => {
               </Reveal>
               <Reveal immediate delay={160}>
                 <div className="space-y-5">
-                  <h1 className="max-w-xl text-[40px] leading-[0.92] sm:text-6xl lg:text-[64px]">
+                  <h1 className="max-w-xl text-[40px] leading-[0.92] sm:text-6xl lg:text-[64px] text-[#1C1C1C]">
                     Pure Relief,
                     <br />
-                    <span className="italic text-rose">Naturally Sourced.</span>
+                    <span className="italic text-[#C0392B]">Naturally Sourced.</span>
                   </h1>
-                  <p className="max-w-xl text-lg text-muted-foreground">
+                  <p className="max-w-xl text-lg text-[#3D3D3D]">
                     D-Mannose Powder — the gentle, plant-based support your urinary tract deserves. No antibiotics. No fillers. Just nature doing what it does best.
                   </p>
                 </div>
