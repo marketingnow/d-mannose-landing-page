@@ -1114,13 +1114,13 @@ const Index = () => {
             <div className="grid gap-6 lg:grid-cols-3">
               {reviewCards.map((review, index) => (
                 <Reveal key={review.name} delay={index * 70}>
-                  <article className="hover-lift h-full rounded-lg border border-[#E8E4E0] bg-white p-8 border-t-[3px] border-t-[#C0392B]">
-                    <p className="text-sm tracking-[0.2em] text-[#C0392B]">★★★★★</p>
-                    <p className="mt-4 text-lg italic text-[#1C1C1C]">{review.text}</p>
-                    <div className="mt-5 text-base text-[#3D3D3D]">
-                      <p>{review.name}</p>
-                      <p>{review.date}</p>
-                      <p className="mt-1 text-[#2E8B2E]">Verified Purchase</p>
+                  <article className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] bg-white p-8">
+                    <p className="mb-3 text-[13px] tracking-[0.14em] text-[#C0392B]">★★★★★</p>
+                    <p className="mb-[14px] text-[15px] italic leading-[1.75] text-[#1C1C1C]">{review.text}</p>
+                    <div className="text-[#3D3D3D]">
+                      <p className="text-[13px] font-medium text-[#1C1C1C]">{review.name}</p>
+                      <p className="text-[12px] text-[#9A9A9A]">{review.date}</p>
+                      <p className="mt-1 text-[12px] text-[#2E8B2E]">Verified Purchase</p>
                     </div>
                   </article>
                 </Reveal>
