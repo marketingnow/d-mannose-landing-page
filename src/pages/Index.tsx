@@ -459,16 +459,16 @@ const Index = () => {
           </div>
         </section>
 
-        <section style={{ backgroundColor: '#1C1C1C' }} className="section-padding">
+        <section id="mechanism" style={{ backgroundColor: '#F8F5F2' }} className="section-padding">
           <div className="content-shell text-center">
             <Reveal>
               <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
-                <span className="text-[13px] uppercase tracking-[0.28em] text-white/40">The science, simply</span>
-                <div className="flex items-center gap-3 text-[rgba(232,165,160,0.5)] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[rgba(232,165,160,0.5)]" />✦<div className="h-px flex-1 bg-[rgba(232,165,160,0.5)]" /></div>
-                <h2 className="text-[34px] leading-none text-white sm:text-[48px]">
+                <span className="text-[13px] uppercase tracking-[0.28em] text-[#9A9A9A]">The science, simply</span>
+                <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
+                <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">
                   How D-Mannose
                   <br />
-                  <span className="italic text-[#E8A5A0]">actually works.</span>
+                  <span className="italic text-[#C0392B]">actually works.</span>
                 </h2>
               </div>
             </Reveal>
@@ -492,24 +492,24 @@ const Index = () => {
                 },
               ].map((item, index) => (
                 <Reveal key={item.step} delay={index * 70}>
-                  <div className="hover-lift h-full rounded-[14px] border border-white/10 bg-white/5 p-9 text-left transition duration-300 ease-out hover:bg-white/[0.07]">
-                    <p className="font-display text-[52px] leading-none text-[#C0392B]/55">{item.step}</p>
-                    <h3 className="mt-5 text-[22px] leading-none text-white sm:text-[26px]">{item.title}</h3>
-                    <p className="mt-4 text-base leading-[1.75] text-white/60">{item.body}</p>
+                  <div className="hover-lift h-full rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-9 text-left">
+                    <p className="font-display text-[52px] leading-none text-[#C0392B]/70">{item.step}</p>
+                    <h3 className="mt-5 text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{item.title}</h3>
+                    <p className="mt-4 text-base leading-[1.75] text-[#3D3D3D]">{item.body}</p>
                   </div>
                 </Reveal>
               ))}
             </div>
 
             <Reveal>
-              <p className="mx-auto mt-10 max-w-[520px] text-base text-white/[0.42]">
+              <p className="mx-auto mt-10 max-w-[520px] text-base text-[#9A9A9A]">
                 Because D-Mannose works through a physical blocking mechanism — not a chemical one — bacteria cannot develop resistance to it the way they do to antibiotics. Ever.
               </p>
             </Reveal>
 
             <Reveal>
               <div className="mt-8 flex justify-center">
-                <a href="#offer" className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[4px] bg-white px-9 py-3 text-[16px] font-medium tracking-[0.04em] text-[#1C1C1C] transition-all duration-200 ease-out hover:bg-white/90">
+                <a href="#offer" className={primaryButton}>
                   Shop Now — $29.99 <MoveRight className="h-4 w-4" />
                 </a>
               </div>
