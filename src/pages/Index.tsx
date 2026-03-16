@@ -396,10 +396,10 @@ const Index = () => {
             <Reveal>
               <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
                 <span className="fine-label text-[13px]">Benefits</span>
-                <div className="botanical-divider text-sm text-accent mx-auto max-w-40">✦</div>
+                <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                 <div className="space-y-3">
-                  <h2 className="text-[34px] leading-none text-foreground sm:text-[48px]">Why D-Mannose?</h2>
-                  <p className="text-lg text-muted-foreground mx-auto max-w-2xl">A refined daily ritual made for women who want fast comfort, clean ingredients, and no compromises.</p>
+                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Why D-Mannose?</h2>
+                  <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">A refined daily ritual made for women who want fast comfort, clean ingredients, and no compromises.</p>
                 </div>
               </div>
             </Reveal>
