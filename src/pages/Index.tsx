@@ -207,7 +207,7 @@ function Reveal({ children, className = "", delay = 0, immediate = false }: { ch
 }
 
 function BotanicalDivider() {
-  return <div className="botanical-divider mx-auto max-w-40 text-sm">✦</div>;
+  return <div className="flex items-center gap-3 text-[#E8521A] mx-auto max-w-40 text-sm"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>;
 }
 
 function SectionHeading({ eyebrow, title, description, align = "center" }: { eyebrow: string; title: string; description: string; align?: "left" | "center" }) {
