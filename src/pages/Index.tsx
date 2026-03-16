@@ -623,7 +623,7 @@ const Index = () => {
             <Reveal>
               <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
                 <span className="text-[13px] uppercase tracking-[0.28em] text-[#C0392B]">Conditions it supports</span>
-                <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
+                <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-4">
                   <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">
                     Six conditions women
@@ -640,57 +640,62 @@ const Index = () => {
             <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
               {[
                 {
-                  emoji: "🔴",
+                  icon: DropletPlusIcon,
                   title: "Urinary Tract Infections",
                   body: "Around 85–90% of UTIs are caused by E. coli. D-Mannose targets the exact protein — FimH — that E. coli use to latch onto your bladder wall. The bacteria bind to D-Mannose instead, get carried into the urine, and flush out naturally. It supports both active UTI recovery and prevention of new ones.",
                   tags: ["Burning on urination", "Frequent urge to go", "Cloudy or dark urine", "Pelvic pressure"],
                 },
                 {
-                  emoji: "🔁",
+                  icon: CycleIcon,
                   title: "Recurrent UTIs",
                   body: "If you get 2+ UTIs in six months or 3+ in a year, you're not alone — 40% of women experience a repeat within six months of their first. Multiple clinical trials show D-Mannose taken daily significantly reduces recurrence, with results comparable to low-dose antibiotic prophylaxis — without the resistance risk or gut disruption.",
                   tags: ["Repeat infections", "Antibiotic resistance worry", "Gut microbiome disruption"],
                 },
                 {
-                  emoji: "💙",
+                  icon: BladderIcon,
                   title: "Bladder Discomfort & Cystitis",
                   body: "Acute cystitis — bladder inflammation with urgency, burning, and pelvic pain — disrupts life fast. Research shows D-Mannose significantly reduces cystitis symptom scores. It also supports the bladder lining structurally, stimulating collagen and proteoglycan production — the materials your bladder wall is built from.",
                   tags: ["Bladder urgency", "Suprapubic pain", "Incomplete emptying", "Frequency"],
                 },
                 {
-                  emoji: "🌸",
+                  icon: FlowerIcon,
                   title: "Vaginal & Urethral Bacteria",
                   body: "The same E. coli strains that cause UTIs can colonise vaginal mucus, where they lie dormant and re-enter the urinary tract — a key reason UTIs keep recurring. Research confirms E. coli bind to D-Mannose in vaginal tissue the same way they do in the bladder, disrupting this cycle at the source.",
                   tags: ["Bacterial colonisation", "Recurring vaginal symptoms", "Post-antibiotic rebalancing"],
                 },
                 {
-                  emoji: "🤍",
+                  icon: HeartShieldIcon,
                   title: "Honeymoon Cystitis",
                   body: "Sexual activity is one of the most common UTI triggers — bacteria transfer easily to the urethra during sex. Many women take D-Mannose before and after intercourse as a proactive flush. A simple, antibiotic-free option that many gynaecologists and urologists now recommend for this exact pattern.",
                   tags: ["Post-intercourse UTIs", "Frequent sexual activity", "Preventive routine"],
                 },
                 {
-                  emoji: "🌙",
+                  icon: MoonStarIcon,
                   title: "Perimenopause & Menopause",
                   body: "Declining oestrogen thins the urethral and vaginal lining, making bacterial adhesion far easier — which is why UTIs spike dramatically during and after menopause. D-Mannose works independently of hormonal changes and complements vaginal oestrogen therapy and HRT well.",
                   tags: ["Menopause-related UTIs", "Thinning urethral tissue", "Works alongside HRT"],
                 },
-              ].map((item, index) => (
-                <Reveal key={item.title} delay={index * 70}>
-                  <article className="hover-lift rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-8">
-                    <div className="mb-5 text-2xl leading-none">{item.emoji}</div>
-                    <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{item.title}</h3>
-                    <p className="mt-4 text-base leading-[1.85] text-[#3D3D3D]">{item.body}</p>
-                    <div className="mt-6 flex flex-wrap gap-2.5">
-                      {item.tags.map((tag) => (
-                        <span key={tag} className="rounded-full bg-[#FDECEA] px-3 py-1.5 text-[13px] leading-none text-[#1C1C1C]">
-                          {tag}
-                        </span>
-                      ))}
-                    </div>
-                  </article>
-                </Reveal>
-              ))}
+              ].map((item, index) => {
+                const Icon = item.icon;
+                return (
+                  <Reveal key={item.title} delay={index * 70}>
+                    <article className="hover-lift rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-8">
+                      <IconCircle>
+                        <Icon />
+                      </IconCircle>
+                      <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{item.title}</h3>
+                      <p className="mt-4 text-base leading-[1.85] text-[#3D3D3D]">{item.body}</p>
+                      <div className="mt-6 flex flex-wrap gap-2.5">
+                        {item.tags.map((tag) => (
+                          <span key={tag} className="rounded-full bg-[#FDECEA] px-3 py-1.5 text-[13px] leading-none text-[#1C1C1C]">
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+                    </article>
+                  </Reveal>
+                );
+              })}
             </div>
 
             <Reveal>
