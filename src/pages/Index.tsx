@@ -301,62 +301,69 @@ const Index = () => {
       </header>
 
       <main>
-        <section className="w-full bg-background section-padding overflow-hidden pt-32 md:pt-36">
-          <div className="content-shell grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
-            <div className="space-y-6">
+        <section className="w-full overflow-hidden bg-background pt-[100px] pb-[60px] md:pt-[140px] md:pb-[80px]">
+          <div className="content-shell grid items-center gap-[60px] md:grid-cols-[52%_48%]">
+            <div>
               <Reveal immediate delay={0}>
-                <div className="inline-flex items-center gap-3 rounded-full bg-[#FDECEA] px-4 py-2 text-[13px] text-[#C0392B]">
-                  <CircleDot className="h-3.5 w-3.5 fill-current" />
-                  Loved by 50,000+ women
+                <div className="mb-5 inline-flex items-center gap-2 rounded-[20px] border border-[#C0392B] bg-[#FDECEA] px-4 py-[6px]">
+                  <span className="h-2 w-2 rounded-full bg-[#C0392B]" aria-hidden="true" />
+                  <span className="text-[13px] font-medium text-[#C0392B]">Trusted by 50,000+ Women</span>
                 </div>
               </Reveal>
+
               <Reveal immediate delay={80}>
-                <StarRow />
+                <div className="mb-6 inline-flex flex-wrap items-center gap-[10px]">
+                  <span className="text-[18px] tracking-[0.111em] text-[#C0392B]">★★★★★</span>
+                  <span className="text-[14px] text-[#9A9A9A]">4.9 out of 5 — 2,847 verified reviews</span>
+                </div>
               </Reveal>
+
               <Reveal immediate delay={160}>
-                <div className="space-y-5">
-                  <h1 className="max-w-xl text-[40px] leading-[0.92] sm:text-6xl lg:text-[64px] text-[#1C1C1C]">
+                <div className="mb-5">
+                  <h1 className="mb-5 text-[40px] font-medium leading-[1.1] text-[#1C1C1C] md:text-[64px]">
                     Pure Relief,
                     <br />
                     <span className="italic text-[#C0392B]">Naturally Sourced.</span>
                   </h1>
-                  <p className="max-w-xl text-lg text-[#3D3D3D]">
-                    D-Mannose Powder — the gentle, plant-based support your urinary tract deserves. No antibiotics. No fillers. Just nature doing what it does best.
+                  <p className="max-w-[460px] text-[16px] leading-[1.85] text-[#5C5C6E] md:text-[18px]">
+                    Plant-based urinary tract support — clinically studied, antibiotic-free, and gentle on your gut. Trusted by women who are done with the cycle of recurring UTIs and endless prescriptions.
                   </p>
                 </div>
               </Reveal>
+
               <Reveal immediate delay={240}>
-                <div className="flex flex-col gap-3 sm:flex-row">
-                  <a href="#offer" className={`${primaryButton} text-base`}>
-                    Shop Now — Feel Better Fast <MoveRight className="h-4 w-4" />
-                  </a>
-                  <a href="#reviews" className={`${secondaryButton} text-base`}>
-                    Read Reviews
+                <div className="mb-4">
+                  <a
+                    href="#offer"
+                    className="inline-flex h-14 w-full items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[17px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226] md:w-[260px]"
+                  >
+                    Get Relief Today →
                   </a>
                 </div>
               </Reveal>
+
               <Reveal immediate delay={320}>
-                <div className="flex items-center gap-3 text-base text-[#2E8B2E]">
-                  <Check className="h-4 w-4" />
-                  <span>100% Pure. No Fillers. 30-Day Money-Back Guarantee.</span>
+                <div className="flex flex-wrap items-center gap-[6px] text-[13px] text-[#9A9A9A]">
+                  <span className="text-[#2E8B2E]">✓</span>
+                  <span>Free shipping over $40</span>
+                  <span>·</span>
+                  <span>30-day guarantee</span>
+                  <span>·</span>
+                  <span>No subscription required</span>
                 </div>
               </Reveal>
             </div>
 
-            <Reveal immediate delay={120} className="relative lg:pl-8">
-              <div className="relative">
-                <PlaceholderMedia
-                  label="[IMAGE 1 — Model Shot: chest-up, warm window light, linen top]"
-                  tone="warm"
-                  className="h-[28rem] w-full rounded-[1.5rem] sm:h-[36rem]"
-                />
-                <div className="surface-card absolute -bottom-6 left-4 max-w-[15rem] p-5 sm:left-6 border-t-[3px] border-t-[#C0392B]">
-                  <p className="fine-label text-[13px]">Fast relief in</p>
-                  <p className="mt-2 text-4xl leading-none text-[#1C1C1C]">24–48hrs</p>
-                  <p className="mt-3 flex items-center gap-2 text-base text-[#2E8B2E]">
-                    <Check className="h-4 w-4" />
-                    Clinically studied
-                  </p>
+            <Reveal immediate delay={120} className="relative hidden md:block">
+              <div className="relative min-h-[560px] rounded-t-[16px] bg-[linear-gradient(160deg,#FFF0EE_0%,#F8F5F2_100%)]">
+                <div className="flex min-h-[560px] items-center justify-center p-10 text-center">
+                  <p className="text-[13px] text-[#C0392B]">📸 IMAGE 1 — Model Shot</p>
+                </div>
+
+                <div className="absolute bottom-8 -left-7 rounded-[12px] border border-[#E8E4E0] bg-white px-5 py-4 shadow-[0_8px_32px_rgba(192,57,43,0.08)]">
+                  <p className="text-[11px] uppercase tracking-[0.08em] text-[#9A9A9A]">Fast relief in</p>
+                  <p className="mt-2 text-[26px] font-medium leading-none text-[#1C1C1C]">24–48hrs</p>
+                  <p className="mt-3 text-[12px] text-[#2E8B2E]">✓ Clinically studied</p>
                 </div>
               </div>
             </Reveal>
