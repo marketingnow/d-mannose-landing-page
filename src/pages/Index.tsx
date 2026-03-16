@@ -571,7 +571,7 @@ const Index = () => {
                 {compareRows.map((row) => (
                   <div
                     key={row.brand}
-                    className={`grid grid-cols-6 items-center border-t border-border/50 px-4 py-4 text-center text-sm ${
+                    className={`grid grid-cols-6 items-center border-t border-border/50 px-4 py-4 text-center text-base ${
                       row.featured ? "bg-surface-sage" : "bg-card"
                     }`}
                   >
