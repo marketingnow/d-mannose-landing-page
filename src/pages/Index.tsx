@@ -255,7 +255,7 @@ function StarRow({ className = "", dark = false }: { className?: string; dark?: 
 }
 
 function FeatureCheck({ value }: { value: boolean }) {
-  return value ? <Check className="mx-auto h-4 w-4 text-sage-dark" /> : <X className="mx-auto h-4 w-4 text-rose-dark" />;
+  return value ? <Check className="mx-auto h-4 w-4 text-[#2E8B2E]" /> : <X className="mx-auto h-4 w-4 text-[#C0392B]" />;
 }
 
 function FAQItem({ item, isOpen, onToggle }: { item: (typeof faqs)[number]; isOpen: boolean; onToggle: () => void }) {
