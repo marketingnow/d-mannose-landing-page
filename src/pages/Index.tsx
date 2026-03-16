@@ -757,19 +757,19 @@ const Index = () => {
         </section>
       </main>
 
-      <footer className="bg-primary py-8 text-primary-foreground">
+      <footer style={{ backgroundColor: '#1C1C1C' }} className="py-8 text-primary-foreground">
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 text-center sm:px-6 md:flex-row md:items-center md:justify-between md:text-left lg:px-8">
           <a href="#top" className="text-2xl leading-none">
             D-Mannose <span className="italic text-rose">Powder</span>
           </a>
-          <nav className="flex flex-wrap items-center justify-center gap-5 text-sm text-primary-foreground/72">
+          <nav className="flex flex-wrap items-center justify-center gap-5 text-[15px] text-primary-foreground/72">
             {navLinks.map((link) => (
               <a key={link.href} href={link.href} className="transition hover:text-primary-foreground">
                 {link.label}
               </a>
             ))}
           </nav>
-          <p className="text-sm text-primary-foreground/58">© 2026 D-Mannose Powder. All rights reserved.</p>
+          <p className="text-base text-primary-foreground/58">© 2026 D-Mannose Powder. All rights reserved.</p>
         </div>
       </footer>
     </div>
