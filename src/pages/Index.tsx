@@ -636,46 +636,46 @@ const Index = () => {
             </Reveal>
 
             <Reveal delay={70}>
-              <div className="space-y-6 rounded-[1.5rem] border border-primary-foreground/15 bg-primary-foreground/5 p-6 md:p-8">
-                <span className="fine-label text-[13px] text-primary-foreground/70">Offer</span>
+              <div className="space-y-6 rounded-[1.5rem] border border-white/15 bg-white/5 p-6 md:p-8">
+                <span className="fine-label text-[13px] text-white/65">Offer</span>
                 <div className="space-y-4">
-                  <h2 className="text-[34px] leading-none sm:text-[48px]">Pure Relief, Starts Here.</h2>
-                  <StarRow className="text-primary-foreground" />
+                  <h2 className="text-[34px] leading-none sm:text-[48px] text-white">Pure Relief, Starts Here.</h2>
+                  <StarRow className="text-white" dark />
                 </div>
                 <ul className="space-y-3">
                   {trustBullets.map((bullet) => (
-                    <li key={bullet} className="flex items-center gap-3 text-base text-primary-foreground/86">
-                      <Check className="h-4 w-4 text-sage" />
+                    <li key={bullet} className="flex items-center gap-3 text-base text-white/86">
+                      <Check className="h-4 w-4 text-[#2E8B2E]" />
                       <span>{bullet}</span>
                     </li>
                   ))}
                 </ul>
                 <div className="space-y-2">
-                  <p className="text-6xl font-light leading-none sm:text-7xl">$29.99</p>
-                  <p className="text-lg text-primary-foreground/72">Or $23.99/month with Subscribe & Save</p>
+                  <p className="text-6xl font-light leading-none sm:text-7xl text-white">$29.99</p>
+                  <p className="text-lg text-white/72">Or $23.99/month with Subscribe & Save</p>
                 </div>
-                <a href="#top" className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-background px-6 py-4 text-base font-medium text-foreground transition hover:bg-background/90">
+                <a href="#top" className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-white px-6 py-4 text-base font-medium text-[#1C1C1C] transition hover:bg-white/90">
                   Buy Now — Subscribe & Save 20% <MoveRight className="h-4 w-4" />
                 </a>
-                <div className="grid gap-3 border-t border-primary-foreground/15 pt-5 text-base text-primary-foreground/72 sm:grid-cols-2 xl:grid-cols-4">
+                <div className="grid gap-3 border-t border-white/15 pt-5 text-base text-white/72 sm:grid-cols-2 xl:grid-cols-4">
                   {trustStrip.map((item) => {
                     const Icon = item.icon;
                     return (
                       <div key={item.label} className="flex items-center gap-2">
-                        <Icon className="h-4 w-4 text-sage" />
+                        <Icon className="h-4 w-4 text-[#2E8B2E]" />
                         <span>{item.label}</span>
                       </div>
                     );
                   })}
                 </div>
-                <div className="flex flex-wrap gap-3 border-t border-primary-foreground/15 pt-5 text-[13px] uppercase tracking-[0.2em] text-primary-foreground/55">
+                <div className="flex flex-wrap gap-3 border-t border-white/15 pt-5 text-[13px] uppercase tracking-[0.2em] text-white/55">
                   {[
                     "Visa",
                     "Mastercard",
                     "AmEx",
                     "PayPal",
                   ].map((payment) => (
-                    <span key={payment} className="rounded-sm border border-primary-foreground/15 px-3 py-2">
+                    <span key={payment} className="rounded-sm border border-white/15 px-3 py-2">
                       {payment}
                     </span>
                   ))}
