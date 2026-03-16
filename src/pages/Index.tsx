@@ -749,7 +749,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="offer" style={{ backgroundColor: '#1C1C1C' }} className="section-padding text-white">
+        <section id="offer" style={{ backgroundColor: '#FFFFFF', borderTop: '2px solid #C0392B' }} className="section-padding">
           <div className="content-shell grid gap-10 lg:grid-cols-[0.95fr_1.05fr]">
             <Reveal>
               <div className="grid gap-4 sm:grid-cols-2">
@@ -762,28 +762,28 @@ const Index = () => {
             </Reveal>
 
             <Reveal delay={70}>
-              <div className="space-y-6 rounded-[1.5rem] border border-white/15 bg-white/5 p-8">
-                <span className="fine-label text-[13px] text-white/60">Offer</span>
+              <div className="space-y-6 rounded-[1.5rem] border border-[#E8E4E0] bg-white p-8">
+                <span className="fine-label text-[13px] text-[#9A9A9A]">Offer</span>
                 <div className="space-y-4">
-                  <h2 className="text-[34px] leading-none sm:text-[48px] text-white">Pure Relief, Starts Here.</h2>
-                  <StarRow className="text-white" dark />
+                  <h2 className="text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">Pure Relief, Starts Here.</h2>
+                  <StarRow className="text-[#3D3D3D]" />
                 </div>
                 <ul className="space-y-3">
                   {trustBullets.map((bullet) => (
-                    <li key={bullet} className="flex items-center gap-3 text-base text-white/60">
+                    <li key={bullet} className="flex items-center gap-3 text-base text-[#3D3D3D]">
                       <Check className="h-4 w-4 text-[#2E8B2E]" />
                       <span>{bullet}</span>
                     </li>
                   ))}
                 </ul>
                 <div className="space-y-2">
-                  <p className="text-6xl font-light leading-none sm:text-7xl text-white">$29.99</p>
-                  <p className="text-lg text-white/60">Or $23.99/month with Subscribe & Save</p>
+                  <p className="text-[56px] font-light leading-none sm:text-7xl text-[#1C1C1C]">$29.99</p>
+                  <p className="text-lg text-[#9A9A9A]">Or $23.99/month with Subscribe & Save</p>
                 </div>
-                <a href="#top" className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-[4px] bg-white px-9 py-3 text-[16px] font-medium tracking-[0.04em] text-[#1C1C1C] transition-all duration-200 ease-out hover:bg-white/90">
+                <a href="#top" className={`${primaryButton} w-full`}>
                   Buy Now — Subscribe & Save 20% <MoveRight className="h-4 w-4" />
                 </a>
-                <div className="grid gap-3 border-t border-white/15 pt-5 text-base text-white/60 sm:grid-cols-2 xl:grid-cols-4">
+                <div className="grid gap-3 border-t border-[#E8E4E0] pt-5 text-base text-[#9A9A9A] sm:grid-cols-2 xl:grid-cols-4">
                   {trustStrip.map((item) => {
                     const Icon = item.icon;
                     return (
@@ -794,14 +794,14 @@ const Index = () => {
                     );
                   })}
                 </div>
-                <div className="flex flex-wrap gap-3 border-t border-white/15 pt-5 text-[13px] uppercase tracking-[0.2em] text-white/55">
+                <div className="flex flex-wrap gap-3 border-t border-[#E8E4E0] pt-5 text-[13px] uppercase tracking-[0.2em] text-[#AEAEAE]">
                   {[
                     "Visa",
                     "Mastercard",
                     "AmEx",
                     "PayPal",
                   ].map((payment) => (
-                    <span key={payment} className="rounded-sm border border-white/15 px-3 py-2">
+                    <span key={payment} className="rounded-sm border border-[#E8E4E0] px-3 py-2">
                       {payment}
                     </span>
                   ))}
