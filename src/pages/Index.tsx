@@ -588,12 +588,14 @@ const Index = () => {
 
             <Reveal delay={70}>
               <div className="space-y-6">
-                <SectionHeading
-                  eyebrow="Comparison"
-                  title="Why women switch to us."
-                  description="Most blends cut corners with fillers, capsules, or vague sourcing. Ours stays beautifully simple — pure powder, tested quality, and fast daily use."
-                  align="left"
-                />
+                <div className="mx-auto flex max-w-3xl flex-col gap-4 items-start text-left">
+                  <span className="fine-label text-[13px]">Comparison</span>
+                  <div className="botanical-divider text-sm text-accent mr-auto ml-0 max-w-40">✦</div>
+                  <div className="space-y-3">
+                    <h2 className="text-[34px] leading-none text-foreground sm:text-[48px]">Why women switch to us.</h2>
+                    <p className="text-lg text-muted-foreground max-w-xl">Most blends cut corners with fillers, capsules, or vague sourcing. Ours stays beautifully simple — pure powder, tested quality, and fast daily use.</p>
+                  </div>
+                </div>
                 <div className="grid gap-4 sm:grid-cols-3 lg:grid-cols-1">
                   {[
                     {
