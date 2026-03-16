@@ -924,7 +924,7 @@ const Index = () => {
                 const Icon = featureIcons[index];
                 return (
                   <Reveal key={feature} delay={index * 70}>
-                    <div className="feature-tile flex min-h-36 flex-col items-center justify-center rounded-lg border border-[#E8E4E0] bg-white p-5 text-center border-t-[3px] border-t-[#C0392B]">
+                    <div className="feature-tile flex min-h-36 flex-col items-center justify-center rounded-[10px] border border-[#E8E4E0] bg-white p-5 text-center">
                       <IconCircle className="mb-4">
                         <Icon />
                       </IconCircle>
