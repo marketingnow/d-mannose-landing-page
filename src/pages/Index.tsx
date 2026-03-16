@@ -370,6 +370,149 @@ const Index = () => {
           </div>
         </section>
 
+        <section className="section-padding bg-surface-alt">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <Reveal>
+              <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
+                <span className="text-[13px] uppercase tracking-[0.28em] text-[#C0392B]">Conditions it supports</span>
+                <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
+                <div className="space-y-4">
+                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">
+                    Six conditions women
+                    <br />
+                    <span className="italic text-[#C0392B]">use it for.</span>
+                  </h2>
+                  <p className="mx-auto max-w-[700px] text-lg leading-[1.85] text-[#3D3D3D]">
+                    D-Mannose is a naturally occurring sugar — found in cranberries, apples, and your own body — that works by binding to E. coli bacteria in the urinary tract before they can grip your bladder wall. When you urinate, those bacteria flush out with it. Here's where women find it most helpful.
+                  </p>
+                </div>
+              </div>
+            </Reveal>
+
+            <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+              {[
+                {
+                  emoji: "🔴",
+                  title: "Urinary Tract Infections",
+                  body: "Around 85–90% of UTIs are caused by E. coli. D-Mannose targets the exact protein — FimH — that E. coli use to latch onto your bladder wall. The bacteria bind to D-Mannose instead, get carried into the urine, and flush out naturally. It supports both active UTI recovery and prevention of new ones.",
+                  tags: ["Burning on urination", "Frequent urge to go", "Cloudy or dark urine", "Pelvic pressure"],
+                },
+                {
+                  emoji: "🔁",
+                  title: "Recurrent UTIs",
+                  body: "If you get 2+ UTIs in six months or 3+ in a year, you're not alone — 40% of women experience a repeat within six months of their first. Multiple clinical trials show D-Mannose taken daily significantly reduces recurrence, with results comparable to low-dose antibiotic prophylaxis — without the resistance risk or gut disruption.",
+                  tags: ["Repeat infections", "Antibiotic resistance worry", "Gut microbiome disruption"],
+                },
+                {
+                  emoji: "💙",
+                  title: "Bladder Discomfort & Cystitis",
+                  body: "Acute cystitis — bladder inflammation with urgency, burning, and pelvic pain — disrupts life fast. Research shows D-Mannose significantly reduces cystitis symptom scores. It also supports the bladder lining structurally, stimulating collagen and proteoglycan production — the materials your bladder wall is built from.",
+                  tags: ["Bladder urgency", "Suprapubic pain", "Incomplete emptying", "Frequency"],
+                },
+                {
+                  emoji: "🌸",
+                  title: "Vaginal & Urethral Bacteria",
+                  body: "The same E. coli strains that cause UTIs can colonise vaginal mucus, where they lie dormant and re-enter the urinary tract — a key reason UTIs keep recurring. Research confirms E. coli bind to D-Mannose in vaginal tissue the same way they do in the bladder, disrupting this cycle at the source.",
+                  tags: ["Bacterial colonisation", "Recurring vaginal symptoms", "Post-antibiotic rebalancing"],
+                },
+                {
+                  emoji: "🤍",
+                  title: "Honeymoon Cystitis",
+                  body: "Sexual activity is one of the most common UTI triggers — bacteria transfer easily to the urethra during sex. Many women take D-Mannose before and after intercourse as a proactive flush. A simple, antibiotic-free option that many gynaecologists and urologists now recommend for this exact pattern.",
+                  tags: ["Post-intercourse UTIs", "Frequent sexual activity", "Preventive routine"],
+                },
+                {
+                  emoji: "🌙",
+                  title: "Perimenopause & Menopause",
+                  body: "Declining oestrogen thins the urethral and vaginal lining, making bacterial adhesion far easier — which is why UTIs spike dramatically during and after menopause. D-Mannose works independently of hormonal changes and complements vaginal oestrogen therapy and HRT well.",
+                  tags: ["Menopause-related UTIs", "Thinning urethral tissue", "Works alongside HRT"],
+                },
+              ].map((item, index) => (
+                <Reveal key={item.title} delay={index * 70}>
+                  <article className="rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-8 transition duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(192,57,43,0.08)]">
+                    <div className="mb-5 text-2xl leading-none">{item.emoji}</div>
+                    <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{item.title}</h3>
+                    <p className="mt-4 text-base leading-[1.85] text-[#3D3D3D]">{item.body}</p>
+                    <div className="mt-6 flex flex-wrap gap-2.5">
+                      {item.tags.map((tag) => (
+                        <span key={tag} className="rounded-full bg-[#FDECEA] px-3 py-1.5 text-[13px] leading-none text-[#1C1C1C]">
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
+
+            <Reveal>
+              <div className="mt-8 rounded-[10px] border border-[#2E8B2E] bg-[rgba(46,139,46,0.08)] px-6 py-5">
+                <p className="text-[14px] leading-[1.75] text-[#2E8B2E]">
+                  A note on the evidence: D-Mannose has well-established anti-adhesive properties against E. coli — responsible for the vast majority of UTIs. Multiple clinical trials, systematic reviews, and meta-analyses support its use for UTI prevention and symptom relief. Results are most consistently positive for recurrent UTI prevention. If you have an active infection, consult your healthcare provider. This product is a dietary supplement and is not intended to diagnose, treat, cure, or prevent any disease.
+                </p>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
+        <section style={{ backgroundColor: '#1C1C1C' }} className="section-padding">
+          <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+            <Reveal>
+              <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
+                <span className="text-[13px] uppercase tracking-[0.28em] text-white/40">The science, simply</span>
+                <div className="flex items-center gap-3 text-[rgba(232,165,160,0.5)] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[rgba(232,165,160,0.5)]" />✦<div className="h-px flex-1 bg-[rgba(232,165,160,0.5)]" /></div>
+                <h2 className="text-[34px] leading-none text-white sm:text-[48px]">
+                  How D-Mannose
+                  <br />
+                  <span className="italic text-[#E8A5A0]">actually works.</span>
+                </h2>
+              </div>
+            </Reveal>
+
+            <div className="mt-12 grid gap-6 lg:grid-cols-3">
+              {[
+                {
+                  step: "01",
+                  title: "You take it with water",
+                  body: "One capsule taken with a full glass of water. D-Mannose is absorbed into your bloodstream within 30–60 minutes, then filtered through your kidneys directly into your urine — exactly where it needs to be working.",
+                },
+                {
+                  step: "02",
+                  title: "It outcompetes your bladder cells",
+                  body: "E. coli attaches to your bladder wall via a protein called FimH. D-Mannose molecules are structurally identical to the receptors FimH targets — so the bacteria latch onto the D-Mannose instead of your bladder lining. They're blocked before any infection can start.",
+                },
+                {
+                  step: "03",
+                  title: "Bacteria flush out naturally",
+                  body: "With E. coli attached to D-Mannose — not your cells — they can't colonise. The next time you urinate, the bacteria are carried out entirely. No antibiotics needed. No side effects. Your gut flora and vaginal microbiome are left completely undisturbed.",
+                },
+              ].map((item, index) => (
+                <Reveal key={item.step} delay={index * 70}>
+                  <div className="h-full rounded-[14px] border border-white/10 bg-white/5 p-9 text-left transition duration-300 ease-out hover:bg-white/[0.07]">
+                    <p className="text-[52px] leading-none text-[#C0392B]/55">{item.step}</p>
+                    <h3 className="mt-5 text-[22px] leading-none text-white sm:text-[26px]">{item.title}</h3>
+                    <p className="mt-4 text-base leading-[1.75] text-white/55">{item.body}</p>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+
+            <Reveal>
+              <p className="mx-auto mt-10 max-w-[520px] text-base text-white/[0.42]">
+                Because D-Mannose works through a physical blocking mechanism — not a chemical one — bacteria cannot develop resistance to it the way they do to antibiotics. Ever.
+              </p>
+            </Reveal>
+
+            <Reveal>
+              <div className="mt-8 flex justify-center">
+                <a href="#offer" className="inline-flex items-center justify-center gap-2 rounded-sm bg-white px-6 py-3 text-base font-medium text-[#1C1C1C] transition hover:bg-white/90">
+                  Shop Now — $29.99 <MoveRight className="h-4 w-4" />
+                </a>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
         <section id="benefits" className="section-padding bg-surface-alt">
           <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
             <Reveal>
