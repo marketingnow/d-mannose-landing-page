@@ -20,22 +20,18 @@ const navLinks = [
 
 const benefits = [
   {
-    icon: Leaf,
     title: "Supports Bladder Flush",
     description: "Helps your body gently clear what it doesn't need with targeted urinary tract support.",
   },
   {
-    icon: ShieldCheck,
     title: "Gentle on Your Gut",
     description: "A soothing daily ritual without the harshness, heaviness, or unnecessary extras.",
   },
   {
-    icon: Zap,
     title: "Fast-Acting Formula",
     description: "Designed for women who want calming support now, not weeks from now.",
   },
   {
-    icon: FlaskConical,
     title: "3rd-Party Lab Tested",
     description: "Purity-verified and carefully screened so every scoop feels considered and clean.",
   },
