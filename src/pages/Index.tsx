@@ -612,9 +612,9 @@ const Index = () => {
                     },
                   ].map((badge, index) => (
                     <div key={badge.title} className={`rounded-lg border border-border/60 bg-card/90 p-5 ${index === 1 ? "bg-surface-warm/80" : ""}`}>
-                      <p className="fine-label mb-2">Trust badge</p>
-                      <h3 className="text-2xl leading-none">{badge.title}</h3>
-                      <p className="mt-2 text-sm text-muted-foreground">{badge.text}</p>
+                      <p className="fine-label text-[13px] mb-2">Trust badge</p>
+                      <h3 className="text-[22px] leading-none sm:text-[26px]">{badge.title}</h3>
+                      <p className="mt-2 text-base text-muted-foreground">{badge.text}</p>
                     </div>
                   ))}
                 </div>
