@@ -153,9 +153,9 @@ const trustStrip = [
 ];
 
 const primaryButton =
-  "inline-flex items-center justify-center gap-2 rounded-sm bg-[#C0392B] px-6 py-3 font-medium text-white transition-all duration-300 hover:-translate-y-[1px] hover:bg-[#A93226] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C0392B]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background";
+  "inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[4px] bg-primary px-9 py-3 text-[16px] font-medium tracking-[0.04em] text-primary-foreground transition-all duration-200 ease-out hover:bg-[hsl(var(--brand-red-dark))] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 const secondaryButton =
-  "inline-flex items-center justify-center gap-2 rounded-sm border border-[#C0392B]/30 bg-transparent px-6 py-3 font-medium text-foreground transition-all duration-300 hover:-translate-y-[1px] hover:border-[#C0392B] hover:bg-[#FDECEA] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C0392B]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background";
+  "inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[4px] border-[1.5px] border-primary bg-transparent px-9 py-3 text-[16px] font-medium tracking-[0.04em] text-primary transition-all duration-200 ease-out hover:bg-primary hover:text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 
 function Reveal({ children, className = "", delay = 0, immediate = false }: { children: ReactNode; className?: string; delay?: number; immediate?: boolean }) {
   const ref = useRef<HTMLDivElement | null>(null);
@@ -184,7 +184,7 @@ function Reveal({ children, className = "", delay = 0, immediate = false }: { ch
         timer = window.setTimeout(() => setVisible(true), delay);
         observer.unobserve(entry.target);
       },
-      { threshold: 0.1 },
+      { threshold: 0.08 },
     );
 
     observer.observe(node);
@@ -198,7 +198,7 @@ function Reveal({ children, className = "", delay = 0, immediate = false }: { ch
   return (
     <div
       ref={ref}
-      className={`motion-reduce:translate-y-0 motion-reduce:opacity-100 transition-all duration-700 ease-out ${visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"} ${className}`}
+      className={`motion-reduce:translate-y-0 motion-reduce:opacity-100 transition-[opacity,transform] duration-[600ms] ease-out ${visible ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"} ${className}`}
     >
       {children}
     </div>
@@ -248,7 +248,7 @@ function StarRow({ className = "", dark = false }: { className?: string; dark?: 
   return (
     <div className={`flex items-center gap-3 ${className}`}>
       <span className="text-sm tracking-[0.2em] text-[#C0392B]">★★★★★</span>
-      <span className={`text-base ${dark ? 'text-white/65' : 'text-[#3D3D3D]'}`}>4.9 out of 5 — 2,847 reviews</span>
+      <span className={`text-base ${dark ? 'text-white/60' : 'text-[#3D3D3D]'}`}>4.9 out of 5 — 2,847 reviews</span>
     </div>
   );
 }
@@ -263,7 +263,7 @@ const Index = () => {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
+    const onScroll = () => setScrolled(window.scrollY > 80);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -273,13 +273,14 @@ const Index = () => {
     <div id="top" className="min-h-screen bg-background text-foreground">
       <header
         style={{
-          backgroundColor: scrolled ? 'rgba(255,255,255,0.85)' : 'rgba(255,255,255,0.92)'
+          backgroundColor: 'rgba(255,255,255,0.92)',
+          boxShadow: scrolled ? 'var(--shadow-nav)' : 'none',
         }}
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 backdrop-blur-xl ${
           scrolled ? "border-b border-border/60" : ""
         }`}
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+        <div className="content-shell flex h-[68px] items-center justify-between gap-4">
           <a href="#top" className="flex items-baseline gap-1 text-2xl leading-none sm:text-3xl">
             <span className="font-bold text-[#2E8B2E]">Health</span>
             <span className="font-bold text-[#E8521A]">Labs</span>
@@ -293,7 +294,7 @@ const Index = () => {
               </a>
             ))}
           </nav>
-          <a href="#offer" className={`${primaryButton} px-4 py-2.5 text-base`}>
+          <a href="#offer" className={primaryButton}>
             Shop Now <MoveRight className="h-4 w-4" />
           </a>
         </div>
@@ -363,9 +364,9 @@ const Index = () => {
         </section>
 
         <section style={{ backgroundColor: '#1C1C1C' }} className="py-5">
-          <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
-            <p className="fine-label text-[13px] text-white/65">As Featured In</p>
-            <div className="flex flex-wrap gap-x-6 gap-y-2 text-lg italic text-white/55 sm:text-xl">
+          <div className="content-shell flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+            <p className="border-r border-white/10 pr-6 font-body text-[11px] uppercase tracking-[0.12em] text-white/35">As Featured In</p>
+            <div className="flex flex-wrap gap-x-12 gap-y-2 font-display text-[15px] italic text-white/45">
               {pressLogos.map((logo) => (
                 <span key={logo}>{logo}</span>
               ))}
@@ -374,9 +375,9 @@ const Index = () => {
         </section>
 
         <section className="section-padding bg-surface-alt">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="content-shell">
             <Reveal>
-              <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
+              <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
                 <span className="text-[13px] uppercase tracking-[0.28em] text-[#C0392B]">Conditions it supports</span>
                 <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                 <div className="space-y-4">
@@ -392,7 +393,7 @@ const Index = () => {
               </div>
             </Reveal>
 
-            <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
               {[
                 {
                   emoji: "🔴",
@@ -432,7 +433,7 @@ const Index = () => {
                 },
               ].map((item, index) => (
                 <Reveal key={item.title} delay={index * 70}>
-                  <article className="rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-8 transition duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(192,57,43,0.08)]">
+                  <article className="hover-lift rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-8">
                     <div className="mb-5 text-2xl leading-none">{item.emoji}</div>
                     <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{item.title}</h3>
                     <p className="mt-4 text-base leading-[1.85] text-[#3D3D3D]">{item.body}</p>
@@ -459,9 +460,9 @@ const Index = () => {
         </section>
 
         <section style={{ backgroundColor: '#1C1C1C' }} className="section-padding">
-          <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+          <div className="content-shell text-center">
             <Reveal>
-              <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
+              <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
                 <span className="text-[13px] uppercase tracking-[0.28em] text-white/40">The science, simply</span>
                 <div className="flex items-center gap-3 text-[rgba(232,165,160,0.5)] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[rgba(232,165,160,0.5)]" />✦<div className="h-px flex-1 bg-[rgba(232,165,160,0.5)]" /></div>
                 <h2 className="text-[34px] leading-none text-white sm:text-[48px]">
@@ -472,7 +473,7 @@ const Index = () => {
               </div>
             </Reveal>
 
-            <div className="mt-12 grid gap-6 lg:grid-cols-3">
+            <div className="grid gap-6 lg:grid-cols-3">
               {[
                 {
                   step: "01",
@@ -491,10 +492,10 @@ const Index = () => {
                 },
               ].map((item, index) => (
                 <Reveal key={item.step} delay={index * 70}>
-                  <div className="h-full rounded-[14px] border border-white/10 bg-white/5 p-9 text-left transition duration-300 ease-out hover:bg-white/[0.07]">
-                    <p className="text-[52px] leading-none text-[#C0392B]/55">{item.step}</p>
+                  <div className="hover-lift h-full rounded-[14px] border border-white/10 bg-white/5 p-9 text-left transition duration-300 ease-out hover:bg-white/[0.07]">
+                    <p className="font-display text-[52px] leading-none text-[#C0392B]/55">{item.step}</p>
                     <h3 className="mt-5 text-[22px] leading-none text-white sm:text-[26px]">{item.title}</h3>
-                    <p className="mt-4 text-base leading-[1.75] text-white/55">{item.body}</p>
+                    <p className="mt-4 text-base leading-[1.75] text-white/60">{item.body}</p>
                   </div>
                 </Reveal>
               ))}
@@ -508,7 +509,7 @@ const Index = () => {
 
             <Reveal>
               <div className="mt-8 flex justify-center">
-                <a href="#offer" className="inline-flex items-center justify-center gap-2 rounded-sm bg-white px-6 py-3 text-base font-medium text-[#1C1C1C] transition hover:bg-white/90">
+                <a href="#offer" className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[4px] bg-white px-9 py-3 text-[16px] font-medium tracking-[0.04em] text-[#1C1C1C] transition-all duration-200 ease-out hover:bg-white/90">
                   Shop Now — $29.99 <MoveRight className="h-4 w-4" />
                 </a>
               </div>
@@ -517,9 +518,9 @@ const Index = () => {
         </section>
 
         <section id="benefits" className="section-padding bg-surface-alt">
-          <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <div className="content-shell">
             <Reveal>
-              <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
+              <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
                 <span className="fine-label text-[13px]">Benefits</span>
                 <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                 <div className="space-y-3">
@@ -529,12 +530,12 @@ const Index = () => {
               </div>
             </Reveal>
 
-            <div className="grid gap-5 md:grid-cols-2">
+            <div className="grid gap-6 md:grid-cols-2">
               {benefits.map((benefit, index) => {
                 const Icon = benefit.icon;
                 return (
                   <Reveal key={benefit.title} delay={index * 70}>
-                    <article className="hover-lift h-full rounded-lg border border-[#E8E4E0] bg-white p-6 border-t-[3px] border-t-[#C0392B]">
+                    <article className="hover-lift h-full rounded-lg border border-[#E8E4E0] bg-white p-8 border-t-[3px] border-t-[#C0392B]">
                       <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-[#FDECEA] text-[#C0392B]">
                         <Icon className="h-5 w-5" />
                       </div>
@@ -546,10 +547,10 @@ const Index = () => {
               })}
             </div>
 
-            <div className="grid gap-5 lg:grid-cols-2">
+            <div className="mt-6 grid gap-6 lg:grid-cols-2">
               <Reveal>
-                <div className="rounded-lg border border-[#E8E4E0] bg-white p-5 border-t-[3px] border-t-[#C0392B]">
-                  <span className="fine-label text-[13px] text-[#C0392B]">Before</span>
+                <div className="min-h-[260px] rounded-lg border border-[#E8E4E0] bg-[hsl(var(--before-panel))] p-8 border-t-[3px] border-t-[#C0392B]">
+                  <span className="fine-label text-[11px] tracking-[0.12em] text-[#C0392B]">Before</span>
                   <PlaceholderMedia
                     label="[IMAGE 7A — Before: tired woman, cool tones]"
                     tone="warm"
@@ -559,8 +560,8 @@ const Index = () => {
                 </div>
               </Reveal>
               <Reveal delay={70}>
-                <div className="rounded-lg border border-[#E8E4E0] bg-white p-5 border-t-[3px] border-t-[#C0392B]">
-                  <span className="fine-label text-[13px] text-[#2E8B2E]">After</span>
+                <div className="min-h-[260px] rounded-lg border border-[#E8E4E0] bg-[hsl(var(--after-panel))] p-8 border-t-[3px] border-t-[#C0392B]">
+                  <span className="fine-label text-[11px] tracking-[0.12em] text-[#2E8B2E]">After</span>
                   <PlaceholderMedia
                     label="[IMAGE 7B — After: bright kitchen, golden light]"
                     tone="sage"
@@ -572,16 +573,16 @@ const Index = () => {
             </div>
 
             <Reveal>
-              <div style={{ backgroundColor: '#1C1C1C' }} className="grid overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] text-white lg:grid-cols-[0.95fr_1.05fr]">
+              <div style={{ backgroundColor: '#1C1C1C' }} className="mt-6 grid overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] text-white lg:grid-cols-[0.95fr_1.05fr]">
                 <PlaceholderMedia
                   label="[IMAGE 2 — Dissolving powder GIF/video loop]"
                   tone="plum"
                   className="min-h-[18rem] rounded-none border-0"
                 />
                 <div className="flex flex-col justify-center gap-4 p-8 md:p-10">
-                  <span className="fine-label text-[13px] text-white/65">Simple ritual</span>
+                  <span className="fine-label text-[13px] text-white/60">Simple ritual</span>
                   <h3 className="text-[34px] leading-none sm:text-[48px] text-white">One teaspoon. Total clarity.</h3>
-                  <p className="max-w-xl text-lg text-white/65">
+                  <p className="max-w-xl text-lg text-white/60">
                     Stir into water and carry on. The texture dissolves fast, the routine feels effortless, and the support lands where it matters.
                   </p>
                 </div>
@@ -591,9 +592,9 @@ const Index = () => {
         </section>
 
         <section className="section-padding bg-background">
-          <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <div className="content-shell">
             <Reveal>
-              <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
+              <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
                 <span className="fine-label text-[13px]">Social proof</span>
                 <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                 <div className="space-y-3">
@@ -603,24 +604,24 @@ const Index = () => {
               </div>
             </Reveal>
 
-            <div className="grid gap-5 lg:grid-cols-3">
+            <div className="grid gap-6 lg:grid-cols-3">
               {testimonials.map((testimonial, index) => (
                 <Reveal key={testimonial.name} delay={index * 70}>
-                  <article className="hover-lift h-full rounded-lg border border-border/60 bg-card p-6">
+                  <article className="hover-lift h-full rounded-lg border border-border/60 bg-card p-8">
                     <div className="mb-5 flex items-center gap-4">
                       <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border border-rose/60 bg-surface-warm text-[0.56rem] uppercase tracking-[0.16em] text-muted-foreground">
                         <span className="px-2 text-center">{testimonial.customer}</span>
                       </div>
                       <div>
                         <p className="text-sm tracking-[0.2em] text-terracotta">★★★★★</p>
-                        <p className="mt-1 text-[13px] text-sage-dark">✓ Verified Purchase</p>
+                        <p className="mt-1 flex items-center gap-1 text-[12px] text-sage-dark"><span>✓</span><span>Verified Purchase</span></p>
                       </div>
                     </div>
-                    <p className="relative pl-6 text-lg italic text-foreground">
-                      <span className="absolute left-0 top-0 text-4xl leading-none text-rose">“</span>
+                    <p className="relative pl-7 text-[16px] italic leading-[1.75] text-[#1C1C1C]">
+                      <span className="absolute left-0 top-0 inline-block font-display text-[44px] leading-[0] text-[#C0392B] align-[-14px]">“</span>
                       {testimonial.quote}
                     </p>
-                    <p className="mt-5 text-sm text-muted-foreground">{testimonial.name}</p>
+                    <p className="mt-5 text-[14px] font-medium text-[#1C1C1C]">{testimonial.name}</p>
                   </article>
                 </Reveal>
               ))}
@@ -629,9 +630,9 @@ const Index = () => {
         </section>
 
         <section id="ingredients" className="section-padding bg-surface-alt">
-          <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <div className="content-shell">
             <Reveal>
-              <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
+              <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
                 <span className="fine-label text-[13px]">Ingredients & features</span>
                 <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                 <div className="space-y-3">
@@ -641,10 +642,10 @@ const Index = () => {
               </div>
             </Reveal>
 
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
               {features.map((feature, index) => (
                 <Reveal key={feature} delay={index * 70}>
-                  <div className="hover-lift flex min-h-36 flex-col items-center justify-center rounded-lg border border-[#E8E4E0] bg-white p-6 text-center transition-colors hover:bg-[#FDECEA] border-t-[3px] border-t-[#C0392B]">
+                  <div className="feature-tile flex min-h-36 flex-col items-center justify-center rounded-lg border border-[#E8E4E0] bg-white p-5 text-center border-t-[3px] border-t-[#C0392B]">
                     <Sparkles className="mb-4 h-5 w-5 text-[#C0392B]" />
                     <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{feature}</h3>
                   </div>
@@ -652,7 +653,7 @@ const Index = () => {
               ))}
             </div>
 
-            <div className="grid gap-5 lg:grid-cols-2">
+            <div className="mt-6 grid gap-6 lg:grid-cols-2">
               <Reveal>
                 <PlaceholderMedia
                   label="[IMAGE 9 — Morning routine lifestyle]"
@@ -670,10 +671,10 @@ const Index = () => {
             </div>
 
             <Reveal>
-              <div className="mx-auto max-w-2xl space-y-4 text-center">
+              <div className="mx-auto mt-6 max-w-2xl space-y-4 text-center">
                 <p className="text-6xl leading-none text-[#1C1C1C] sm:text-7xl">$29.99</p>
                 <p className="text-lg text-[#3D3D3D]">30-day supply of clean, fast-dissolving urinary tract support.</p>
-                <a href="#offer" className={`${primaryButton} text-base`}>
+                <a href="#offer" className={primaryButton}>
                   Shop Now <MoveRight className="h-4 w-4" />
                 </a>
               </div>
@@ -682,7 +683,7 @@ const Index = () => {
         </section>
 
         <section id="compare" className="section-padding bg-background">
-          <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
+          <div className="content-shell grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
             <Reveal>
               <div className="overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] bg-white">
                 <div style={{ backgroundColor: '#1C1C1C' }} className="grid grid-cols-6 px-4 py-4 text-center text-[13px] uppercase tracking-[0.18em] text-white">
@@ -713,7 +714,7 @@ const Index = () => {
 
             <Reveal delay={70}>
               <div className="space-y-6">
-                <div className="mx-auto flex max-w-3xl flex-col gap-4 items-start text-left">
+                <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-start text-left">
                   <span className="fine-label text-[13px]">Comparison</span>
                   <div className="flex items-center gap-3 text-[#E8521A] text-sm mr-auto ml-0 max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                   <div className="space-y-3">
@@ -748,8 +749,8 @@ const Index = () => {
           </div>
         </section>
 
-        <section style={{ backgroundColor: '#1C1C1C' }} className="section-padding text-white">
-          <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:px-8">
+        <section id="offer" style={{ backgroundColor: '#1C1C1C' }} className="section-padding text-white">
+          <div className="content-shell grid gap-10 lg:grid-cols-[0.95fr_1.05fr]">
             <Reveal>
               <div className="grid gap-4 sm:grid-cols-2">
                 <PlaceholderMedia label="[PRODUCT STUDIO — White background product shot]" tone="card" className="aspect-square" />
@@ -761,15 +762,15 @@ const Index = () => {
             </Reveal>
 
             <Reveal delay={70}>
-              <div className="space-y-6 rounded-[1.5rem] border border-white/15 bg-white/5 p-6 md:p-8">
-                <span className="fine-label text-[13px] text-white/65">Offer</span>
+              <div className="space-y-6 rounded-[1.5rem] border border-white/15 bg-white/5 p-8">
+                <span className="fine-label text-[13px] text-white/60">Offer</span>
                 <div className="space-y-4">
                   <h2 className="text-[34px] leading-none sm:text-[48px] text-white">Pure Relief, Starts Here.</h2>
                   <StarRow className="text-white" dark />
                 </div>
                 <ul className="space-y-3">
                   {trustBullets.map((bullet) => (
-                    <li key={bullet} className="flex items-center gap-3 text-base text-white/86">
+                    <li key={bullet} className="flex items-center gap-3 text-base text-white/60">
                       <Check className="h-4 w-4 text-[#2E8B2E]" />
                       <span>{bullet}</span>
                     </li>
@@ -777,12 +778,12 @@ const Index = () => {
                 </ul>
                 <div className="space-y-2">
                   <p className="text-6xl font-light leading-none sm:text-7xl text-white">$29.99</p>
-                  <p className="text-lg text-white/72">Or $23.99/month with Subscribe & Save</p>
+                  <p className="text-lg text-white/60">Or $23.99/month with Subscribe & Save</p>
                 </div>
-                <a href="#top" className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-white px-6 py-4 text-base font-medium text-[#1C1C1C] transition hover:bg-white/90">
+                <a href="#top" className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-[4px] bg-white px-9 py-3 text-[16px] font-medium tracking-[0.04em] text-[#1C1C1C] transition-all duration-200 ease-out hover:bg-white/90">
                   Buy Now — Subscribe & Save 20% <MoveRight className="h-4 w-4" />
                 </a>
-                <div className="grid gap-3 border-t border-white/15 pt-5 text-base text-white/72 sm:grid-cols-2 xl:grid-cols-4">
+                <div className="grid gap-3 border-t border-white/15 pt-5 text-base text-white/60 sm:grid-cols-2 xl:grid-cols-4">
                   {trustStrip.map((item) => {
                     const Icon = item.icon;
                     return (
@@ -811,9 +812,9 @@ const Index = () => {
         </section>
 
         <section id="reviews" className="section-padding bg-surface-alt">
-          <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <div className="content-shell">
             <Reveal>
-              <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
+              <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
                 <span className="fine-label text-[13px]">Reviews & FAQ</span>
                 <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                 <div className="space-y-3">
@@ -823,10 +824,10 @@ const Index = () => {
               </div>
             </Reveal>
 
-            <div className="grid gap-5 lg:grid-cols-3">
+            <div className="grid gap-6 lg:grid-cols-3">
               {reviewCards.map((review, index) => (
                 <Reveal key={review.name} delay={index * 70}>
-                  <article className="hover-lift h-full rounded-lg border border-[#E8E4E0] bg-white p-6 border-t-[3px] border-t-[#C0392B]">
+                  <article className="hover-lift h-full rounded-lg border border-[#E8E4E0] bg-white p-8 border-t-[3px] border-t-[#C0392B]">
                     <p className="text-sm tracking-[0.2em] text-[#C0392B]">★★★★★</p>
                     <p className="mt-4 text-lg italic text-[#1C1C1C]">{review.text}</p>
                     <div className="mt-5 text-base text-[#3D3D3D]">
@@ -840,21 +841,21 @@ const Index = () => {
             </div>
 
             <Reveal>
-              <div className="mx-auto max-w-4xl space-y-3">
+              <div className="mx-auto mt-8 max-w-4xl">
                 {faqs.map((item, index) => (
-                  <div key={item.question} className="overflow-hidden rounded-lg border border-[#E8E4E0] bg-white">
+                  <div key={item.question} className="border-b border-[#E8E4E0] py-[22px] last:border-b-0">
                     <button
                       type="button"
                       onClick={() => setOpenFaq(openFaq === index ? null : index)}
-                      className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
+                      className="flex w-full items-center justify-between gap-4 text-left"
                       aria-expanded={openFaq === index}
                     >
-                      <span className="text-[22px] text-[#1C1C1C] sm:text-[26px]">{item.question}</span>
-                      <span className={`text-[#E8521A] text-2xl transition-transform duration-300 ${openFaq === index ? "rotate-45" : ""}`}>+</span>
+                      <span className="text-[17px] font-medium text-[#1C1C1C]">{item.question}</span>
+                      <span className={`text-[#E8521A] text-[22px] transition-transform duration-200 ${openFaq === index ? "rotate-45" : ""}`}>+</span>
                     </button>
-                    <div className={`grid transition-all duration-300 ease-out ${openFaq === index ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}>
+                    <div className={`grid transition-all duration-300 ease-out ${openFaq === index ? "grid-rows-[1fr] pt-4" : "grid-rows-[0fr]"}`}>
                       <div className="overflow-hidden">
-                        <p className="px-5 pb-5 text-base text-[#3D3D3D]">{item.answer}</p>
+                        <p className="text-[16px] leading-[1.8] text-[#3D3D3D]">{item.answer}</p>
                       </div>
                     </div>
                   </div>
@@ -866,21 +867,23 @@ const Index = () => {
 
         <section className="section-padding relative overflow-hidden bg-background">
           <div className="absolute inset-x-0 bottom-0 h-64 bg-radial-bloom" />
-          <div className="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+          <div className="content-shell relative text-center">
             <Reveal>
-              <span className="fine-label text-[13px]">Final call</span>
-              <div className="mt-4">
-                <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
+              <div className="section-header mb-0">
+                <span className="fine-label text-[13px]">Final call</span>
+                <div className="mt-4">
+                  <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
+                </div>
+                <h2 className="mt-6 text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">Ready to feel like yourself again?</h2>
+                <p className="mx-auto mt-4 max-w-2xl text-lg text-[#3D3D3D]">
+                  Gentle support, premium purity, and the kind of daily ritual that makes relief feel beautifully simple.
+                </p>
               </div>
-              <h2 className="mt-6 text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">Ready to feel like yourself again?</h2>
-              <p className="mx-auto mt-4 max-w-2xl text-lg text-[#3D3D3D]">
-                Gentle support, premium purity, and the kind of daily ritual that makes relief feel beautifully simple.
-              </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <a href="#offer" className={`${primaryButton} text-base`}>
+                <a href="#offer" className={primaryButton}>
                   Shop Now <MoveRight className="h-4 w-4" />
                 </a>
-                <a href="#reviews" className={`${secondaryButton} text-base`}>
+                <a href="#reviews" className={secondaryButton}>
                   Read Reviews
                 </a>
               </div>
@@ -893,7 +896,7 @@ const Index = () => {
       </main>
 
       <footer style={{ backgroundColor: '#1C1C1C' }} className="py-8 text-white">
-        <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 text-center sm:px-6 md:flex-row md:items-center md:justify-between md:text-left lg:px-8">
+        <div className="content-shell flex flex-col gap-4 text-center md:flex-row md:items-center md:justify-between md:text-left">
           <a href="#top" className="flex items-baseline gap-1 text-2xl leading-none">
             <span className="font-bold text-[#2E8B2E]">Health</span>
             <span className="font-bold text-[#E8521A]">Labs</span>
