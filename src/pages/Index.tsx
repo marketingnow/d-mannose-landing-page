@@ -363,7 +363,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section style={{ backgroundColor: '#F8F5F2', borderTop: '1px solid #E8E4E0', borderBottom: '1px solid #E8E4E0' }} className="py-5">
+        <section style={{ backgroundColor: '#F8F5F2', borderTop: '1px solid #E8E4E0', borderBottom: '1px solid #E8E4E0' }} className="w-full py-5">
           <div className="content-shell flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <p className="border-r border-[#E8E4E0] pr-6 font-body text-[11px] uppercase tracking-[0.12em] text-[#9A9A9A]">As Featured In</p>
             <div className="flex flex-wrap gap-x-12 gap-y-2 font-display text-[15px] italic text-[#AEAEAE]">
