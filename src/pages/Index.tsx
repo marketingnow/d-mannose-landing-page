@@ -322,7 +322,7 @@ const Index = () => {
           <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
             <div className="space-y-6">
               <Reveal immediate delay={0}>
-                <div className="inline-flex items-center gap-3 rounded-full border border-sage/30 bg-sage/15 px-4 py-2 text-sm text-sage-dark">
+                <div className="inline-flex items-center gap-3 rounded-full border border-sage/30 bg-sage/15 px-4 py-2 text-[13px] text-sage-dark">
                   <CircleDot className="h-3.5 w-3.5 fill-current" />
                   Loved by 50,000+ women
                 </div>
