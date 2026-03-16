@@ -688,11 +688,14 @@ const Index = () => {
         <section id="reviews" className="section-padding bg-surface-alt">
           <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
             <Reveal>
-              <SectionHeading
-                eyebrow="Reviews & FAQ"
-                title="50,000+ happy bladders can't be wrong."
-                description="Read what women say after making D-Mannose Powder part of the routine they actually stick with."
-              />
+              <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
+                <span className="fine-label text-[13px]">Reviews & FAQ</span>
+                <div className="botanical-divider text-sm text-accent mx-auto max-w-40">✦</div>
+                <div className="space-y-3">
+                  <h2 className="text-[34px] leading-none text-foreground sm:text-[48px]">50,000+ happy bladders can't be wrong.</h2>
+                  <p className="text-lg text-muted-foreground mx-auto max-w-2xl">Read what women say after making D-Mannose Powder part of the routine they actually stick with.</p>
+                </div>
+              </div>
             </Reveal>
 
             <div className="grid gap-5 lg:grid-cols-3">
