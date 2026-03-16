@@ -1079,7 +1079,7 @@ const Index = () => {
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
                 <span className="fine-label text-[13px]">Reviews & FAQ</span>
-                <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
+                <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
                   <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">50,000+ happy bladders can't be wrong.</h2>
                   <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">Read what women say after making D-Mannose Powder part of the routine they actually stick with.</p>
