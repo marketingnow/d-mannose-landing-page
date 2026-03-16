@@ -559,8 +559,8 @@ const Index = () => {
         <section id="compare" className="section-padding bg-background">
           <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
             <Reveal>
-              <div className="overflow-hidden rounded-[1.25rem] border border-border/60 bg-card">
-                <div style={{ backgroundColor: '#1C1C1C' }} className="grid grid-cols-6 px-4 py-4 text-center text-[13px] uppercase tracking-[0.18em] text-primary-foreground">
+              <div className="overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] bg-white">
+                <div style={{ backgroundColor: '#1C1C1C' }} className="grid grid-cols-6 px-4 py-4 text-center text-[13px] uppercase tracking-[0.18em] text-white">
                   <span className="text-left">Brand</span>
                   <span>Purity</span>
                   <span>No Fillers</span>
@@ -571,12 +571,12 @@ const Index = () => {
                 {compareRows.map((row) => (
                   <div
                     key={row.brand}
-                    className={`grid grid-cols-6 items-center border-t border-border/50 px-4 py-4 text-center text-base ${
-                      row.featured ? "bg-surface-sage" : "bg-card"
+                    className={`grid grid-cols-6 items-center border-t border-[#E8E4E0] px-4 py-4 text-center text-base ${
+                      row.featured ? "bg-[#E8F5E9]" : "bg-white"
                     }`}
                   >
-                    <span className="text-left font-medium text-foreground">{row.brand}</span>
-                    <span className="text-muted-foreground">{row.purity}</span>
+                    <span className="text-left font-medium text-[#1C1C1C]">{row.brand}</span>
+                    <span className="text-[#3D3D3D]">{row.purity}</span>
                     <FeatureCheck value={row.noFillers} />
                     <FeatureCheck value={row.labTested} />
                     <FeatureCheck value={row.vegan} />
