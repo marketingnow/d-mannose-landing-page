@@ -682,7 +682,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="compare" className="section-padding bg-surface-alt">
+        <section id="compare" className="w-full bg-surface-alt section-padding">
           <div className="content-shell grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
             <Reveal>
               <div className="overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] bg-white">
