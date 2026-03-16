@@ -439,8 +439,14 @@ function Reveal({ children, className = "", delay = 0, immediate = false }: { ch
   );
 }
 
-function BotanicalDivider() {
-  return <div className="flex items-center gap-3 text-[#E8521A] mx-auto max-w-40 text-sm"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>;
+function BotanicalDivider({ className = "mx-auto max-w-40" }: { className?: string }) {
+  return (
+    <div className={`flex items-center gap-3 text-[#C0392B] text-sm ${className}`}>
+      <div className="h-px flex-1 bg-[#E8E4E0]" />
+      ✦
+      <div className="h-px flex-1 bg-[#E8E4E0]" />
+    </div>
+  );
 }
 
 function SectionHeading({ eyebrow, title, description, align = "center", dark = false }: { eyebrow: string; title: string; description: string; align?: "left" | "center"; dark?: boolean }) {
@@ -451,7 +457,7 @@ function SectionHeading({ eyebrow, title, description, align = "center", dark = 
   return (
     <div className={`mx-auto flex max-w-3xl flex-col gap-4 ${alignment}`}>
       <span className="fine-label text-[13px]">{eyebrow}</span>
-      <div className={`flex items-center gap-3 text-[#E8521A] text-sm ${dividerClass}`}><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
+      <BotanicalDivider className={dividerClass} />
       <div className="space-y-3">
         <h2 className={`text-[34px] leading-none sm:text-[48px] ${dark ? 'text-white' : 'text-[#1C1C1C]'}`}>{title}</h2>
         <p className={`text-lg ${dark ? 'text-white/65' : 'text-[#3D3D3D]'} ${descriptionClass}`}>{description}</p>
