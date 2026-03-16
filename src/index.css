@@ -179,7 +179,8 @@ All colors MUST be HSL.
   .botanical-divider::before,
   .botanical-divider::after {
     content: "";
-    @apply h-px flex-1 bg-accent/45;
+    @apply h-px flex-1;
+    background: hsl(var(--brand-red) / 0.4);
   }
 
   .fine-label {
