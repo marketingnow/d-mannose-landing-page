@@ -153,9 +153,9 @@ const trustStrip = [
 ];
 
 const primaryButton =
-  "inline-flex items-center justify-center gap-2 rounded-sm bg-[#C0392B] px-6 py-3 font-medium text-white transition-all duration-300 hover:-translate-y-[1px] hover:bg-[#A93226] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C0392B]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background";
+  "inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[4px] bg-primary px-9 py-3 text-[16px] font-medium tracking-[0.04em] text-primary-foreground transition-all duration-200 ease-out hover:bg-[hsl(var(--brand-red-dark))] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 const secondaryButton =
-  "inline-flex items-center justify-center gap-2 rounded-sm border border-[#C0392B]/30 bg-transparent px-6 py-3 font-medium text-foreground transition-all duration-300 hover:-translate-y-[1px] hover:border-[#C0392B] hover:bg-[#FDECEA] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C0392B]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background";
+  "inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[4px] border-[1.5px] border-primary bg-transparent px-9 py-3 text-[16px] font-medium tracking-[0.04em] text-primary transition-all duration-200 ease-out hover:bg-primary hover:text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 
 function Reveal({ children, className = "", delay = 0, immediate = false }: { children: ReactNode; className?: string; delay?: number; immediate?: boolean }) {
   const ref = useRef<HTMLDivElement | null>(null);
@@ -184,7 +184,7 @@ function Reveal({ children, className = "", delay = 0, immediate = false }: { ch
         timer = window.setTimeout(() => setVisible(true), delay);
         observer.unobserve(entry.target);
       },
-      { threshold: 0.1 },
+      { threshold: 0.08 },
     );
 
     observer.observe(node);
@@ -198,7 +198,7 @@ function Reveal({ children, className = "", delay = 0, immediate = false }: { ch
   return (
     <div
       ref={ref}
-      className={`motion-reduce:translate-y-0 motion-reduce:opacity-100 transition-all duration-700 ease-out ${visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"} ${className}`}
+      className={`motion-reduce:translate-y-0 motion-reduce:opacity-100 transition-[opacity,transform] duration-[600ms] ease-out ${visible ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"} ${className}`}
     >
       {children}
     </div>
