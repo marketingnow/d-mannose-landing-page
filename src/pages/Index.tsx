@@ -1197,11 +1197,6 @@ const Index = () => {
           </div>
         </div>
       </footer>
-            <p>HealthLabs Nutra is a brand of premium natural health supplements. Made in Canada.</p>
-            <p className="mt-1">© 2026 D-Mannose Powder. All rights reserved.</p>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 };
