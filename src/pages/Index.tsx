@@ -731,7 +731,7 @@ const Index = () => {
           <div className="content-shell text-center">
             <Reveal>
               <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
-                <span className="text-[13px] uppercase tracking-[0.28em] text-[#9A9A9A]">The science, simply</span>
+                <span className="text-[12px] uppercase tracking-[0.12em] text-[#9A9A9A]">The science, simply</span>
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">
                   How D-Mannose
@@ -765,13 +765,13 @@ const Index = () => {
                 const Icon = item.icon;
                 return (
                   <Reveal key={item.step} delay={index * 70}>
-                    <div className="hover-lift h-full rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-9 text-left">
-                      <IconCircle className="mb-6">
+                    <div className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-8 text-left">
+                      <IconCircle className="mb-4">
                         <Icon />
                       </IconCircle>
-                      <p className="font-display text-[52px] leading-none text-[#C0392B]/70">{item.step}</p>
-                      <h3 className="mt-5 text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{item.title}</h3>
-                      <p className="mt-4 text-base leading-[1.75] text-[#3D3D3D]">{item.body}</p>
+                      <p className="mb-4 font-display text-[52px] leading-none text-[#C0392B]/65">{item.step}</p>
+                      <h3 className="text-[22px] leading-none text-[#1C1C1C]">{item.title}</h3>
+                      <p className="mt-4 text-[16px] leading-[1.75] text-[#3D3D3D]">{item.body}</p>
                     </div>
                   </Reveal>
                 );
@@ -779,15 +779,15 @@ const Index = () => {
             </div>
 
             <Reveal>
-              <p className="mx-auto mt-10 max-w-[520px] text-base text-[#9A9A9A]">
+              <p className="mx-auto mb-8 mt-12 max-w-[520px] text-[15px] leading-[1.75] text-[#9A9A9A]">
                 Because D-Mannose works through a physical blocking mechanism — not a chemical one — bacteria cannot develop resistance to it the way they do to antibiotics. Ever.
               </p>
             </Reveal>
 
             <Reveal>
-              <div className="mt-8 flex justify-center">
-                <a href="#offer" className={primaryButton}>
-                  Shop Now — $29.99 <MoveRight className="h-4 w-4" />
+              <div className="flex justify-center">
+                <a href="#offer" className="inline-flex h-14 items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[16px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226]">
+                  Shop Now — $29.99 →
                 </a>
               </div>
             </Reveal>
