@@ -413,8 +413,8 @@ const Index = () => {
                       <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-rose/20 text-rose-dark">
                         <Icon className="h-5 w-5" />
                       </div>
-                      <h3 className="text-3xl leading-none text-foreground">{benefit.title}</h3>
-                      <p className="mt-3 max-w-md text-sm text-muted-foreground sm:text-base">{benefit.description}</p>
+                      <h3 className="text-[22px] leading-none text-foreground sm:text-[26px]">{benefit.title}</h3>
+                      <p className="mt-3 max-w-md text-base text-muted-foreground">{benefit.description}</p>
                     </article>
                   </Reveal>
                 );
