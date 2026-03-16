@@ -283,11 +283,8 @@ const Index = () => {
         }`}
       >
         <div className="content-shell flex h-[68px] items-center justify-between gap-4">
-          <a href="#top" className="flex items-baseline gap-1 text-2xl leading-none sm:text-3xl">
-            <span className="font-bold text-[#2E8B2E]">Health</span>
-            <span className="font-bold text-[#E8521A]">Labs</span>
-            <span className="text-[14px] font-normal text-[#2E8B2E]">Nutra</span>
-            <span className="ml-1 font-serif italic text-[16px] text-[#C0392B]">— D-Mannose</span>
+          <a href="#top" className="flex items-center">
+            <img src={logo} alt="HealthLabs Nutra" className="h-10 w-auto" />
           </a>
           <nav className="hidden items-center gap-8 md:flex">
             {navLinks.map((link) => (
