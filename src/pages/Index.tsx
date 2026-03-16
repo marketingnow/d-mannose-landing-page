@@ -1,18 +1,12 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode, type SVGProps } from "react";
 import {
   BadgeCheck,
   Check,
-  CircleDot,
-  FlaskConical,
-  Leaf,
   Lock,
   MoveRight,
   Package,
   RotateCcw,
-  ShieldCheck,
-  Sparkles,
   X,
-  Zap,
 } from "lucide-react";
 import logo from "@/assets/logo.png";
 
