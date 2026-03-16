@@ -163,7 +163,15 @@ All colors MUST be HSL.
 
 @layer utilities {
   .section-padding {
-    @apply py-16 md:py-24;
+    @apply py-16 md:py-[100px];
+  }
+
+  .content-shell {
+    @apply mx-auto w-full max-w-[1100px] px-6 md:px-10;
+  }
+
+  .section-header {
+    @apply mb-16;
   }
 
   .surface-card {
@@ -172,8 +180,23 @@ All colors MUST be HSL.
   }
 
   .hover-lift {
-    @apply transition duration-300 ease-out hover:-translate-y-[3px];
-    box-shadow: 0 12px 40px rgba(192,57,43,0.08);
+    transition: all 0.25s ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lift-strong);
+  }
+
+  .feature-tile {
+    transition: all 0.25s ease;
+  }
+
+  .feature-tile:hover {
+    transform: translateY(-4px);
+    background: hsl(var(--brand-red-tint));
+    border-color: hsl(var(--brand-red));
+    box-shadow: var(--shadow-lift-strong);
   }
 
   .botanical-divider {
