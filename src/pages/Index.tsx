@@ -657,7 +657,7 @@ const Index = () => {
                 <a href="#top" className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-background px-6 py-4 text-base font-medium text-foreground transition hover:bg-background/90">
                   Buy Now — Subscribe & Save 20% <MoveRight className="h-4 w-4" />
                 </a>
-                <div className="grid gap-3 border-t border-primary-foreground/15 pt-5 text-sm text-primary-foreground/72 sm:grid-cols-2 xl:grid-cols-4">
+                <div className="grid gap-3 border-t border-primary-foreground/15 pt-5 text-base text-primary-foreground/72 sm:grid-cols-2 xl:grid-cols-4">
                   {trustStrip.map((item) => {
                     const Icon = item.icon;
                     return (
@@ -668,7 +668,7 @@ const Index = () => {
                     );
                   })}
                 </div>
-                <div className="flex flex-wrap gap-3 border-t border-primary-foreground/15 pt-5 text-xs uppercase tracking-[0.2em] text-primary-foreground/55">
+                <div className="flex flex-wrap gap-3 border-t border-primary-foreground/15 pt-5 text-[13px] uppercase tracking-[0.2em] text-primary-foreground/55">
                   {[
                     "Visa",
                     "Mastercard",
