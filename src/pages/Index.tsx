@@ -245,11 +245,11 @@ function PlaceholderMedia({ label, className = "", tone = "warm" }: { label: str
   );
 }
 
-function StarRow({ className = "" }: { className?: string }) {
+function StarRow({ className = "", dark = false }: { className?: string; dark?: boolean }) {
   return (
     <div className={`flex items-center gap-3 ${className}`}>
-      <span className="text-sm tracking-[0.2em] text-terracotta">★★★★★</span>
-      <span className="text-base text-muted-foreground">4.9 out of 5 — 2,847 reviews</span>
+      <span className="text-sm tracking-[0.2em] text-[#C0392B]">★★★★★</span>
+      <span className={`text-base ${dark ? 'text-white/65' : 'text-[#3D3D3D]'}`}>4.9 out of 5 — 2,847 reviews</span>
     </div>
   );
 }
