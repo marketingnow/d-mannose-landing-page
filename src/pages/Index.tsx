@@ -284,7 +284,7 @@ const Index = () => {
       >
         <div className="content-shell flex h-[68px] items-center justify-between gap-4">
           <a href="#top" className="flex items-center">
-            <img src={logo} alt="HealthLabs Nutra" className="h-10 w-auto" />
+            <img src={logo} alt="HealthLabs Nutra" className="h-14 w-auto" />
           </a>
           <nav className="hidden items-center gap-8 md:flex">
             {navLinks.map((link) => (
