@@ -629,7 +629,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="ingredients" className="section-padding bg-surface-alt">
+        <section id="ingredients" className="section-padding bg-background">
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
