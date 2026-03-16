@@ -573,16 +573,16 @@ const Index = () => {
             </div>
 
             <Reveal>
-              <div style={{ backgroundColor: '#1C1C1C' }} className="mt-6 grid overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] text-white lg:grid-cols-[0.95fr_1.05fr]">
+              <div className="mt-6 grid overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] bg-white lg:grid-cols-[0.95fr_1.05fr]">
                 <PlaceholderMedia
                   label="[IMAGE 2 — Dissolving powder GIF/video loop]"
-                  tone="plum"
+                  tone="warm"
                   className="min-h-[18rem] rounded-none border-0"
                 />
                 <div className="flex flex-col justify-center gap-4 p-8 md:p-10">
-                  <span className="fine-label text-[13px] text-white/60">Simple ritual</span>
-                  <h3 className="text-[34px] leading-none sm:text-[48px] text-white">One teaspoon. Total clarity.</h3>
-                  <p className="max-w-xl text-lg text-white/60">
+                  <span className="fine-label text-[13px] text-[#9A9A9A]">Simple ritual</span>
+                  <h3 className="text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">One teaspoon. Total clarity.</h3>
+                  <p className="max-w-xl text-lg text-[#3D3D3D]">
                     Stir into water and carry on. The texture dissolves fast, the routine feels effortless, and the support lands where it matters.
                   </p>
                 </div>
