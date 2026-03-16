@@ -368,9 +368,9 @@ const Index = () => {
                   className="h-[28rem] w-full rounded-[1.5rem] sm:h-[36rem]"
                 />
                 <div className="surface-card absolute -bottom-6 left-4 max-w-[15rem] p-5 sm:left-6">
-                  <p className="fine-label">Fast relief in</p>
+                  <p className="fine-label text-[13px]">Fast relief in</p>
                   <p className="mt-2 text-4xl leading-none text-foreground">24–48hrs</p>
-                  <p className="mt-3 flex items-center gap-2 text-sm text-sage-dark">
+                  <p className="mt-3 flex items-center gap-2 text-base text-sage-dark">
                     <Check className="h-4 w-4" />
                     Clinically studied
                   </p>
