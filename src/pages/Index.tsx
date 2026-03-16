@@ -903,11 +903,8 @@ const Index = () => {
 
       <footer style={{ backgroundColor: '#1C1C1C' }} className="w-full py-8 text-white">
         <div className="content-shell flex flex-col gap-4 text-center md:flex-row md:items-center md:justify-between md:text-left">
-          <a href="#top" className="flex items-baseline gap-1 text-2xl leading-none">
-            <span className="font-bold text-[#2E8B2E]">Health</span>
-            <span className="font-bold text-[#E8521A]">Labs</span>
-            <span className="text-[14px] font-normal text-[#2E8B2E]">Nutra</span>
-            <span className="ml-1 font-serif italic text-[16px] text-[#C0392B]">— D-Mannose</span>
+          <a href="#top" className="flex items-center">
+            <img src={logo} alt="HealthLabs Nutra" className="h-10 w-auto" />
           </a>
           <nav className="flex flex-wrap items-center justify-center gap-5 text-[15px] text-white/72">
             {navLinks.map((link) => (
