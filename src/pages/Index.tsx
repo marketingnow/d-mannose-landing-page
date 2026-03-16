@@ -248,7 +248,7 @@ function StarRow({ className = "", dark = false }: { className?: string; dark?: 
   return (
     <div className={`flex items-center gap-3 ${className}`}>
       <span className="text-sm tracking-[0.2em] text-[#C0392B]">★★★★★</span>
-      <span className={`text-base ${dark ? 'text-white/65' : 'text-[#3D3D3D]'}`}>4.9 out of 5 — 2,847 reviews</span>
+      <span className={`text-base ${dark ? 'text-white/60' : 'text-[#3D3D3D]'}`}>4.9 out of 5 — 2,847 reviews</span>
     </div>
   );
 }
@@ -263,7 +263,7 @@ const Index = () => {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
+    const onScroll = () => setScrolled(window.scrollY > 80);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -273,13 +273,14 @@ const Index = () => {
     <div id="top" className="min-h-screen bg-background text-foreground">
       <header
         style={{
-          backgroundColor: scrolled ? 'rgba(255,255,255,0.85)' : 'rgba(255,255,255,0.92)'
+          backgroundColor: 'rgba(255,255,255,0.92)',
+          boxShadow: scrolled ? 'var(--shadow-nav)' : 'none',
         }}
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 backdrop-blur-xl ${
           scrolled ? "border-b border-border/60" : ""
         }`}
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+        <div className="content-shell flex h-[68px] items-center justify-between gap-4">
           <a href="#top" className="flex items-baseline gap-1 text-2xl leading-none sm:text-3xl">
             <span className="font-bold text-[#2E8B2E]">Health</span>
             <span className="font-bold text-[#E8521A]">Labs</span>
@@ -293,7 +294,7 @@ const Index = () => {
               </a>
             ))}
           </nav>
-          <a href="#offer" className={`${primaryButton} px-4 py-2.5 text-base`}>
+          <a href="#offer" className={primaryButton}>
             Shop Now <MoveRight className="h-4 w-4" />
           </a>
         </div>
