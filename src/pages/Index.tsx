@@ -363,10 +363,10 @@ const Index = () => {
           </div>
         </section>
 
-        <section style={{ backgroundColor: '#1C1C1C' }} className="py-5">
+        <section style={{ backgroundColor: '#F8F5F2', borderTop: '1px solid #E8E4E0', borderBottom: '1px solid #E8E4E0' }} className="py-5">
           <div className="content-shell flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-            <p className="border-r border-white/10 pr-6 font-body text-[11px] uppercase tracking-[0.12em] text-white/35">As Featured In</p>
-            <div className="flex flex-wrap gap-x-12 gap-y-2 font-display text-[15px] italic text-white/45">
+            <p className="border-r border-[#E8E4E0] pr-6 font-body text-[11px] uppercase tracking-[0.12em] text-[#9A9A9A]">As Featured In</p>
+            <div className="flex flex-wrap gap-x-12 gap-y-2 font-display text-[15px] italic text-[#AEAEAE]">
               {pressLogos.map((logo) => (
                 <span key={logo}>{logo}</span>
               ))}
