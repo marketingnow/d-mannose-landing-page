@@ -895,7 +895,7 @@ const Index = () => {
         </section>
       </main>
 
-      <footer style={{ backgroundColor: '#1C1C1C' }} className="py-8 text-white">
+      <footer style={{ backgroundColor: '#1C1C1C' }} className="w-full py-8 text-white">
         <div className="content-shell flex flex-col gap-4 text-center md:flex-row md:items-center md:justify-between md:text-left">
           <a href="#top" className="flex items-baseline gap-1 text-2xl leading-none">
             <span className="font-bold text-[#2E8B2E]">Health</span>
