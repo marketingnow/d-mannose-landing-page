@@ -65,33 +65,6 @@ const features = [
   "Eco packaging",
 ];
 
-const compareRows = [
-  {
-    brand: "D-Mannose Powder",
-    purity: "Ultra-pure",
-    noFillers: true,
-    labTested: true,
-    vegan: true,
-    fastDissolve: true,
-    featured: true,
-  },
-  {
-    brand: "Generic Capsule Brand",
-    purity: "Blended",
-    noFillers: false,
-    labTested: true,
-    vegan: false,
-    fastDissolve: false,
-  },
-  {
-    brand: "Budget Blend",
-    purity: "Unknown",
-    noFillers: false,
-    labTested: false,
-    vegan: true,
-    fastDissolve: false,
-  },
-];
 
 const reviewCards = [
   {
