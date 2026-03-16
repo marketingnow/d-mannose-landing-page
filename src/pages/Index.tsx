@@ -353,7 +353,7 @@ const Index = () => {
                 </div>
               </Reveal>
               <Reveal immediate delay={320}>
-                <div className="flex items-center gap-3 text-sm text-sage-dark">
+                <div className="flex items-center gap-3 text-base text-sage-dark">
                   <Check className="h-4 w-4" />
                   <span>100% Pure. No Fillers. 30-Day Money-Back Guarantee.</span>
                 </div>
