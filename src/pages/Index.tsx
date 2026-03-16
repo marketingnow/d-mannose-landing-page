@@ -780,7 +780,7 @@ const Index = () => {
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
                 <span className="fine-label text-[13px]">Benefits</span>
-                <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
+                <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
                   <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Why D-Mannose?</h2>
                   <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">A refined daily ritual made for women who want fast comfort, clean ingredients, and no compromises.</p>
@@ -790,13 +790,13 @@ const Index = () => {
 
             <div className="grid gap-6 md:grid-cols-2">
               {benefits.map((benefit, index) => {
-                const Icon = benefit.icon;
+                const Icon = benefitIcons[index];
                 return (
                   <Reveal key={benefit.title} delay={index * 70}>
                     <article className="hover-lift h-full rounded-lg border border-[#E8E4E0] bg-white p-8 border-t-[3px] border-t-[#C0392B]">
-                      <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-[#FDECEA] text-[#C0392B]">
-                        <Icon className="h-5 w-5" />
-                      </div>
+                      <IconCircle>
+                        <Icon />
+                      </IconCircle>
                       <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{benefit.title}</h3>
                       <p className="mt-3 max-w-md text-base text-[#3D3D3D]">{benefit.description}</p>
                     </article>
