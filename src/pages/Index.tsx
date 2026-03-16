@@ -293,8 +293,11 @@ const Index = () => {
   return (
     <div id="top" className="min-h-screen bg-background text-foreground">
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-          scrolled ? "border-b border-border/60 bg-background/85 backdrop-blur-xl" : "bg-background/60 backdrop-blur-md"
+        style={{
+          backgroundColor: scrolled ? 'rgba(255,255,255,0.85)' : 'rgba(255,255,255,0.92)'
+        }}
+        className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 backdrop-blur-xl ${
+          scrolled ? "border-b border-border/60" : ""
         }`}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
