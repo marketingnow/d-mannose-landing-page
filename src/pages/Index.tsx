@@ -623,7 +623,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="offer" className="section-padding bg-primary text-primary-foreground">
+        <section style={{ backgroundColor: '#1C1C1C' }} className="section-padding text-primary-foreground">
           <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:px-8">
             <Reveal>
               <div className="grid gap-4 sm:grid-cols-2">
@@ -637,14 +637,14 @@ const Index = () => {
 
             <Reveal delay={70}>
               <div className="space-y-6 rounded-[1.5rem] border border-primary-foreground/15 bg-primary-foreground/5 p-6 md:p-8">
-                <span className="fine-label text-primary-foreground/70">Offer</span>
+                <span className="fine-label text-[13px] text-primary-foreground/70">Offer</span>
                 <div className="space-y-4">
-                  <h2 className="text-5xl leading-none sm:text-6xl">Pure Relief, Starts Here.</h2>
+                  <h2 className="text-[34px] leading-none sm:text-[48px]">Pure Relief, Starts Here.</h2>
                   <StarRow className="text-primary-foreground" />
                 </div>
                 <ul className="space-y-3">
                   {trustBullets.map((bullet) => (
-                    <li key={bullet} className="flex items-center gap-3 text-primary-foreground/86">
+                    <li key={bullet} className="flex items-center gap-3 text-base text-primary-foreground/86">
                       <Check className="h-4 w-4 text-sage" />
                       <span>{bullet}</span>
                     </li>
@@ -652,9 +652,9 @@ const Index = () => {
                 </ul>
                 <div className="space-y-2">
                   <p className="text-6xl font-light leading-none sm:text-7xl">$29.99</p>
-                  <p className="text-primary-foreground/72">Or $23.99/month with Subscribe & Save</p>
+                  <p className="text-lg text-primary-foreground/72">Or $23.99/month with Subscribe & Save</p>
                 </div>
-                <a href="#top" className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-background px-6 py-4 text-sm font-medium text-foreground transition hover:bg-background/90">
+                <a href="#top" className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-background px-6 py-4 text-base font-medium text-foreground transition hover:bg-background/90">
                   Buy Now — Subscribe & Save 20% <MoveRight className="h-4 w-4" />
                 </a>
                 <div className="grid gap-3 border-t border-primary-foreground/15 pt-5 text-sm text-primary-foreground/72 sm:grid-cols-2 xl:grid-cols-4">
