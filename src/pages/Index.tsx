@@ -424,24 +424,24 @@ const Index = () => {
             <div className="grid gap-5 lg:grid-cols-2">
               <Reveal>
                 <div className="rounded-lg border border-border/60 bg-surface-warm p-5">
-                  <span className="fine-label text-terracotta">Before</span>
+                  <span className="fine-label text-[13px] text-terracotta">Before</span>
                   <PlaceholderMedia
                     label="[IMAGE 7A — Before: tired woman, cool tones]"
                     tone="warm"
                     className="mt-4 aspect-[4/3]"
                   />
-                  <p className="mt-4 text-sm text-muted-foreground">That dragging, uneasy feeling that throws your whole day off balance.</p>
+                  <p className="mt-4 text-base text-muted-foreground">That dragging, uneasy feeling that throws your whole day off balance.</p>
                 </div>
               </Reveal>
               <Reveal delay={70}>
                 <div className="rounded-lg border border-border/60 bg-surface-sage p-5">
-                  <span className="fine-label text-sage-dark">After</span>
+                  <span className="fine-label text-[13px] text-sage-dark">After</span>
                   <PlaceholderMedia
                     label="[IMAGE 7B — After: bright kitchen, golden light]"
                     tone="sage"
                     className="mt-4 aspect-[4/3]"
                   />
-                  <p className="mt-4 text-sm text-muted-foreground">Clear-headed, comfortable, and back to the routine that feels like you.</p>
+                  <p className="mt-4 text-base text-muted-foreground">Clear-headed, comfortable, and back to the routine that feels like you.</p>
                 </div>
               </Reveal>
             </div>
