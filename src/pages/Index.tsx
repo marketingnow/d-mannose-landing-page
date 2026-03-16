@@ -749,7 +749,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="offer" style={{ backgroundColor: '#FFFFFF', borderTop: '2px solid #C0392B' }} className="section-padding">
+        <section id="offer" style={{ backgroundColor: '#FFFFFF', borderTop: '2px solid #C0392B' }} className="w-full section-padding">
           <div className="content-shell grid gap-10 lg:grid-cols-[0.95fr_1.05fr]">
             <Reveal>
               <div className="grid gap-4 sm:grid-cols-2">
