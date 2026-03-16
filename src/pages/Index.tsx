@@ -301,8 +301,8 @@ const Index = () => {
       </header>
 
       <main>
-        <section className="section-padding overflow-hidden pt-32 md:pt-36">
-          <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
+        <section className="w-full bg-background section-padding overflow-hidden pt-32 md:pt-36">
+          <div className="content-shell grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
             <div className="space-y-6">
               <Reveal immediate delay={0}>
                 <div className="inline-flex items-center gap-3 rounded-full bg-[#FDECEA] px-4 py-2 text-[13px] text-[#C0392B]">
