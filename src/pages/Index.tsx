@@ -249,7 +249,7 @@ function StarRow({ className = "" }: { className?: string }) {
   return (
     <div className={`flex items-center gap-3 ${className}`}>
       <span className="text-sm tracking-[0.2em] text-terracotta">★★★★★</span>
-      <span className="text-sm text-muted-foreground">4.9 out of 5 — 2,847 reviews</span>
+      <span className="text-base text-muted-foreground">4.9 out of 5 — 2,847 reviews</span>
     </div>
   );
 }
