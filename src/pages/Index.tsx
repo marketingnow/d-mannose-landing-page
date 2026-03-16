@@ -16,9 +16,9 @@ import {
 } from "lucide-react";
 
 const navLinks = [
-  { label: "Benefits", href: "#benefits" },
+  { label: "What It Helps", href: "#conditions" },
+  { label: "How It Works", href: "#mechanism" },
   { label: "Reviews", href: "#reviews" },
-  { label: "Ingredients", href: "#ingredients" },
   { label: "Compare", href: "#compare" },
 ];
 
