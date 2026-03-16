@@ -703,8 +703,8 @@ const Index = () => {
                 <Reveal key={review.name} delay={index * 70}>
                   <article className="hover-lift h-full rounded-lg border border-border/60 bg-card p-6">
                     <p className="text-sm tracking-[0.2em] text-terracotta">★★★★★</p>
-                    <p className="mt-4 italic text-foreground">{review.text}</p>
-                    <div className="mt-5 text-sm text-muted-foreground">
+                    <p className="mt-4 text-lg italic text-foreground">{review.text}</p>
+                    <div className="mt-5 text-base text-muted-foreground">
                       <p>{review.name}</p>
                       <p>{review.date}</p>
                       <p className="mt-1 text-sage-dark">Verified Purchase</p>
