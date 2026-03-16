@@ -154,9 +154,9 @@ const trustStrip = [
 ];
 
 const primaryButton =
-  "inline-flex items-center justify-center gap-2 rounded-sm bg-primary px-6 py-3 font-medium text-primary-foreground transition-all duration-300 hover:-translate-y-[1px] hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background";
+  "inline-flex items-center justify-center gap-2 rounded-sm bg-[#C0392B] px-6 py-3 font-medium text-white transition-all duration-300 hover:-translate-y-[1px] hover:bg-[#A93226] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C0392B]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 const secondaryButton =
-  "inline-flex items-center justify-center gap-2 rounded-sm border border-border/80 bg-transparent px-6 py-3 font-medium text-foreground transition-all duration-300 hover:-translate-y-[1px] hover:border-rose-dark hover:bg-rose/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background";
+  "inline-flex items-center justify-center gap-2 rounded-sm border border-[#C0392B]/30 bg-transparent px-6 py-3 font-medium text-foreground transition-all duration-300 hover:-translate-y-[1px] hover:border-[#C0392B] hover:bg-[#FDECEA] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C0392B]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 
 function Reveal({ children, className = "", delay = 0, immediate = false }: { children: ReactNode; className?: string; delay?: number; immediate?: boolean }) {
   const ref = useRef<HTMLDivElement | null>(null);
