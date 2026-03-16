@@ -2,7 +2,6 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   BadgeCheck,
   Check,
-  ChevronDown,
   CircleDot,
   FlaskConical,
   Leaf,
