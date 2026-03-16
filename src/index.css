@@ -169,7 +169,7 @@ All colors MUST be HSL.
 
   .hover-lift {
     @apply transition duration-300 ease-out hover:-translate-y-[3px];
-    box-shadow: var(--shadow-soft);
+    box-shadow: 0 12px 40px rgba(192,57,43,0.08);
   }
 
   .botanical-divider {
