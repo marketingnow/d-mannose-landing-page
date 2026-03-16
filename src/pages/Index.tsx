@@ -301,8 +301,8 @@ const Index = () => {
         }`}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
-          <a href="#top" className="text-2xl leading-none text-foreground sm:text-3xl">
-            D-Mannose <span className="italic text-rose">Powder</span>
+          <a href="#top" className="text-2xl leading-none text-[#1C1C1C] sm:text-3xl">
+            D-Mannose <span className="italic text-[#C0392B]">Powder</span>
           </a>
           <nav className="hidden items-center gap-8 md:flex">
             {navLinks.map((link) => (
