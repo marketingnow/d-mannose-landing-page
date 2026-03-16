@@ -519,9 +519,9 @@ const Index = () => {
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {features.map((feature, index) => (
                 <Reveal key={feature} delay={index * 70}>
-                  <div className="hover-lift flex min-h-36 flex-col items-center justify-center rounded-lg border border-border/60 bg-card p-6 text-center transition-colors hover:bg-rose/10">
-                    <Sparkles className="mb-4 h-5 w-5 text-rose-dark" />
-                    <h3 className="text-[22px] leading-none text-foreground sm:text-[26px]">{feature}</h3>
+                  <div className="hover-lift flex min-h-36 flex-col items-center justify-center rounded-lg border border-[#E8E4E0] bg-white p-6 text-center transition-colors hover:bg-[#FDECEA] border-t-[3px] border-t-[#C0392B]">
+                    <Sparkles className="mb-4 h-5 w-5 text-[#C0392B]" />
+                    <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{feature}</h3>
                   </div>
                 </Reveal>
               ))}
