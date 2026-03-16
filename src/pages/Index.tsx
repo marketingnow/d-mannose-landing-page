@@ -546,8 +546,8 @@ const Index = () => {
 
             <Reveal>
               <div className="mx-auto max-w-2xl space-y-4 text-center">
-                <p className="text-6xl leading-none text-foreground sm:text-7xl">$29.99</p>
-                <p className="text-lg text-muted-foreground">30-day supply of clean, fast-dissolving urinary tract support.</p>
+                <p className="text-6xl leading-none text-[#1C1C1C] sm:text-7xl">$29.99</p>
+                <p className="text-lg text-[#3D3D3D]">30-day supply of clean, fast-dissolving urinary tract support.</p>
                 <a href="#offer" className={`${primaryButton} text-base`}>
                   Shop Now <MoveRight className="h-4 w-4" />
                 </a>
