@@ -556,11 +556,11 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="compare" className="section-padding">
+        <section id="compare" className="section-padding bg-background">
           <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
             <Reveal>
               <div className="overflow-hidden rounded-[1.25rem] border border-border/60 bg-card">
-                <div className="grid grid-cols-6 bg-primary px-4 py-4 text-center text-xs uppercase tracking-[0.18em] text-primary-foreground sm:text-sm">
+                <div style={{ backgroundColor: '#1C1C1C' }} className="grid grid-cols-6 px-4 py-4 text-center text-[13px] uppercase tracking-[0.18em] text-primary-foreground">
                   <span className="text-left">Brand</span>
                   <span>Purity</span>
                   <span>No Fillers</span>
