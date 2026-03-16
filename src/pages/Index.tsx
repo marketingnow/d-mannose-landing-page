@@ -6,7 +6,6 @@ import {
   MoveRight,
   Package,
   RotateCcw,
-  X,
 } from "lucide-react";
 import logo from "@/assets/logo.png";
 
@@ -454,9 +453,9 @@ function Reveal({ children, className = "", delay = 0, immediate = false }: { ch
 function BotanicalDivider({ className = "mx-auto max-w-40" }: { className?: string }) {
   return (
     <div className={`flex items-center gap-3 text-[#C0392B] text-sm ${className}`}>
-      <div className="h-px flex-1 bg-[#E8E4E0]" />
+      <div className="h-px flex-1 bg-[#E0DBDB]" />
       ✦
-      <div className="h-px flex-1 bg-[#E8E4E0]" />
+      <div className="h-px flex-1 bg-[#E0DBDB]" />
     </div>
   );
 }
@@ -492,6 +491,14 @@ function PlaceholderMedia({ label, className = "", tone = "warm" }: { label: str
       <div className="relative flex h-full items-center justify-center p-6 text-center">
         <p className="max-w-xs text-xs uppercase tracking-[0.24em] text-muted-foreground md:text-sm">{label}</p>
       </div>
+    </div>
+  );
+}
+
+function OfferPlaceholder({ label, className = "" }: { label: string; className?: string }) {
+  return (
+    <div className={`flex items-center justify-center rounded-[10px] border border-[#E8E4E0] bg-[#F8F5F2] p-6 text-center ${className}`}>
+      <p className="text-[12px] text-[#9A9A9A]">{label}</p>
     </div>
   );
 }
@@ -724,7 +731,7 @@ const Index = () => {
           <div className="content-shell text-center">
             <Reveal>
               <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
-                <span className="text-[13px] uppercase tracking-[0.28em] text-[#9A9A9A]">The science, simply</span>
+                <span className="text-[12px] uppercase tracking-[0.12em] text-[#9A9A9A]">The science, simply</span>
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">
                   How D-Mannose
@@ -758,13 +765,13 @@ const Index = () => {
                 const Icon = item.icon;
                 return (
                   <Reveal key={item.step} delay={index * 70}>
-                    <div className="hover-lift h-full rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-9 text-left">
-                      <IconCircle className="mb-6">
+                    <div className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-8 text-left">
+                      <IconCircle className="mb-4">
                         <Icon />
                       </IconCircle>
-                      <p className="font-display text-[52px] leading-none text-[#C0392B]/70">{item.step}</p>
-                      <h3 className="mt-5 text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{item.title}</h3>
-                      <p className="mt-4 text-base leading-[1.75] text-[#3D3D3D]">{item.body}</p>
+                      <p className="mb-4 font-display text-[52px] leading-none text-[#C0392B]/65">{item.step}</p>
+                      <h3 className="text-[22px] leading-none text-[#1C1C1C]">{item.title}</h3>
+                      <p className="mt-4 text-[16px] leading-[1.75] text-[#3D3D3D]">{item.body}</p>
                     </div>
                   </Reveal>
                 );
@@ -772,15 +779,15 @@ const Index = () => {
             </div>
 
             <Reveal>
-              <p className="mx-auto mt-10 max-w-[520px] text-base text-[#9A9A9A]">
+              <p className="mx-auto mb-8 mt-12 max-w-[520px] text-[15px] leading-[1.75] text-[#9A9A9A]">
                 Because D-Mannose works through a physical blocking mechanism — not a chemical one — bacteria cannot develop resistance to it the way they do to antibiotics. Ever.
               </p>
             </Reveal>
 
             <Reveal>
-              <div className="mt-8 flex justify-center">
-                <a href="#offer" className={primaryButton}>
-                  Shop Now — $29.99 <MoveRight className="h-4 w-4" />
+              <div className="flex justify-center">
+                <a href="#offer" className="inline-flex h-14 items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[16px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226]">
+                  Shop Now — $29.99 →
                 </a>
               </div>
             </Reveal>
@@ -805,7 +812,7 @@ const Index = () => {
                 const Icon = benefitIcons[index];
                 return (
                   <Reveal key={benefit.title} delay={index * 70}>
-                    <article className="hover-lift h-full rounded-lg border border-[#E8E4E0] bg-white p-8 border-t-[3px] border-t-[#C0392B]">
+                    <article className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] bg-white p-8">
                       <IconCircle>
                         <Icon />
                       </IconCircle>
@@ -819,7 +826,7 @@ const Index = () => {
 
             <div className="mt-6 grid gap-6 lg:grid-cols-2">
               <Reveal>
-                <div className="min-h-[260px] rounded-lg border border-[#E8E4E0] bg-[hsl(var(--before-panel))] p-8 border-t-[3px] border-t-[#C0392B]">
+                <div className="min-h-[260px] rounded-[12px] border border-[#E8E4E0] bg-[hsl(var(--before-panel))] p-8 border-t-[3px] border-t-[#C0392B]">
                   <span className="fine-label text-[11px] tracking-[0.12em] text-[#C0392B]">Before</span>
                   <PlaceholderMedia
                     label="[IMAGE 7A — Before: tired woman, cool tones]"
@@ -830,7 +837,7 @@ const Index = () => {
                 </div>
               </Reveal>
               <Reveal delay={70}>
-                <div className="min-h-[260px] rounded-lg border border-[#E8E4E0] bg-[hsl(var(--after-panel))] p-8 border-t-[3px] border-t-[#C0392B]">
+                <div className="min-h-[260px] rounded-[12px] border border-[#E8E4E0] bg-[hsl(var(--after-panel))] p-8 border-t-[3px] border-t-[#C0392B]">
                   <span className="fine-label text-[11px] tracking-[0.12em] text-[#2E8B2E]">After</span>
                   <PlaceholderMedia
                     label="[IMAGE 7B — After: bright kitchen, golden light]"
@@ -843,7 +850,7 @@ const Index = () => {
             </div>
 
             <Reveal>
-              <div className="mt-6 grid overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] bg-white lg:grid-cols-[0.95fr_1.05fr]">
+              <div className="mt-6 grid overflow-hidden rounded-[12px] border border-[#E8E4E0] bg-white lg:grid-cols-[0.95fr_1.05fr]">
                 <PlaceholderMedia
                   label="[IMAGE 2 — Dissolving powder GIF/video loop]"
                   tone="warm"
@@ -877,19 +884,19 @@ const Index = () => {
             <div className="grid gap-6 lg:grid-cols-3">
               {testimonials.map((testimonial, index) => (
                 <Reveal key={testimonial.name} delay={index * 70}>
-                  <article className="hover-lift h-full rounded-lg border border-border/60 bg-card p-8">
+                  <article className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] bg-white p-8">
                     <div className="mb-5 flex items-center gap-4">
-                      <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border border-rose/60 bg-surface-warm text-[0.56rem] uppercase tracking-[0.16em] text-muted-foreground">
+                      <div className="flex h-14 w-14 items-center justify-center overflow-hidden rounded-full border-2 border-[#C0392B] bg-[#FDECEA] text-[0.56rem] uppercase tracking-[0.16em] text-muted-foreground">
                         <span className="px-2 text-center">{testimonial.customer}</span>
                       </div>
                       <div>
-                        <p className="text-sm tracking-[0.2em] text-terracotta">★★★★★</p>
-                        <p className="mt-1 flex items-center gap-1 text-[12px] text-sage-dark"><span>✓</span><span>Verified Purchase</span></p>
+                        <p className="mb-2 text-[14px] tracking-[0.14em] text-[#C0392B]">★★★★★</p>
+                        <p className="flex items-center gap-1 text-[12px] text-[#2E8B2E]"><span>✓</span><span>Verified Purchase</span></p>
                       </div>
                     </div>
-                    <p className="relative pl-7 text-[16px] italic leading-[1.75] text-[#1C1C1C]">
-                      <span className="absolute left-0 top-0 inline-block font-display text-[44px] leading-[0] text-[#C0392B] align-[-14px]">“</span>
-                      {testimonial.quote}
+                    <p className="flex text-[16px] italic leading-[1.75] text-[#1C1C1C]">
+                      <span className="mr-1 inline-block font-display text-[44px] leading-[0] text-[#C0392B] align-[-14px]">“</span>
+                      <span>{testimonial.quote}</span>
                     </p>
                     <p className="mt-5 text-[14px] font-medium text-[#1C1C1C]">{testimonial.name}</p>
                   </article>
@@ -917,7 +924,7 @@ const Index = () => {
                 const Icon = featureIcons[index];
                 return (
                   <Reveal key={feature} delay={index * 70}>
-                    <div className="feature-tile flex min-h-36 flex-col items-center justify-center rounded-lg border border-[#E8E4E0] bg-white p-5 text-center border-t-[3px] border-t-[#C0392B]">
+                    <div className="feature-tile flex min-h-36 flex-col items-center justify-center rounded-[10px] border border-[#E8E4E0] bg-white p-5 text-center">
                       <IconCircle className="mb-4">
                         <Icon />
                       </IconCircle>
@@ -1036,24 +1043,24 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="offer" style={{ backgroundColor: '#FFFFFF', borderTop: '2px solid #C0392B' }} className="w-full section-padding">
-          <div className="content-shell grid gap-10 lg:grid-cols-[0.95fr_1.05fr]">
+        <section id="offer" style={{ backgroundColor: '#FFFFFF', borderTop: '3px solid #C0392B' }} className="w-full section-padding">
+          <div className="content-shell grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">
             <Reveal>
               <div className="grid gap-4 sm:grid-cols-2">
-                <PlaceholderMedia label="[PRODUCT STUDIO — White background product shot]" tone="card" className="aspect-square" />
-                <PlaceholderMedia label="[IMAGE 8 — Powder on ceramic spoon close-up]" tone="warm" className="aspect-square" />
-                <PlaceholderMedia label="[IMAGE 3 — Cranberry botanical flatlay]" tone="warm" className="aspect-square" />
-                <PlaceholderMedia label="[IMAGE 9 — Morning routine lifestyle]" tone="warm" className="aspect-square" />
-                <PlaceholderMedia label="[IMAGE 10 — Product on shelf/bedside]" tone="warm" className="aspect-[2/1] sm:col-span-2" />
+                <OfferPlaceholder label="[IMAGE 10 — Product on shelf/bedside]" className="aspect-[2/1] sm:col-span-2" />
+                <OfferPlaceholder label="[PRODUCT STUDIO — White background product shot]" className="aspect-square" />
+                <OfferPlaceholder label="[IMAGE 8 — Powder on ceramic spoon close-up]" className="aspect-square" />
+                <OfferPlaceholder label="[IMAGE 3 — Cranberry botanical flatlay]" className="aspect-square" />
+                <OfferPlaceholder label="[IMAGE 9 — Morning routine lifestyle]" className="aspect-square" />
               </div>
             </Reveal>
 
             <Reveal delay={70}>
-              <div className="space-y-6 rounded-[1.5rem] border border-[#E8E4E0] bg-white p-8">
-                <span className="fine-label text-[13px] text-[#9A9A9A]">Offer</span>
+              <div className="space-y-6 rounded-[12px] border border-[#E8E4E0] bg-white p-8">
+                <span className="text-[12px] uppercase tracking-[0.12em] text-[#9A9A9A]">Offer</span>
                 <div className="space-y-4">
-                  <h2 className="text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">Pure Relief, Starts Here.</h2>
-                  <StarRow className="text-[#3D3D3D]" />
+                  <h2 className="text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">Pure Relief, <span className="italic text-[#C0392B]">Starts Here.</span></h2>
+                  <StarRow />
                 </div>
                 <ul className="space-y-3">
                   {trustBullets.map((bullet) => (
@@ -1064,13 +1071,13 @@ const Index = () => {
                   ))}
                 </ul>
                 <div className="space-y-2">
-                  <p className="text-[56px] font-light leading-none sm:text-7xl text-[#1C1C1C]">$29.99</p>
-                  <p className="text-lg text-[#9A9A9A]">Or $23.99/month with Subscribe & Save</p>
+                  <p className="font-display text-[56px] font-light leading-none text-[#1C1C1C]">$29.99</p>
+                  <p className="text-[14px] text-[#9A9A9A]">Or $23.99/month with Subscribe & Save</p>
                 </div>
-                <a href="#top" className={`${primaryButton} w-full`}>
-                  Buy Now — Subscribe & Save 20% <MoveRight className="h-4 w-4" />
+                <a href="#top" className="inline-flex h-14 w-full items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[17px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226]">
+                  Buy Now — Subscribe & Save 20% →
                 </a>
-                <div className="grid gap-3 border-t border-[#E8E4E0] pt-5 text-base text-[#9A9A9A] sm:grid-cols-2 xl:grid-cols-4">
+                <div className="flex flex-wrap gap-4 border-t border-[#E8E4E0] pt-4 text-[13px] text-[#AEAEAE]">
                   {trustStrip.map((item) => {
                     const Icon = item.icon;
                     return (
@@ -1081,16 +1088,9 @@ const Index = () => {
                     );
                   })}
                 </div>
-                <div className="flex flex-wrap gap-3 border-t border-[#E8E4E0] pt-5 text-[13px] uppercase tracking-[0.2em] text-[#AEAEAE]">
-                  {[
-                    "Visa",
-                    "Mastercard",
-                    "AmEx",
-                    "PayPal",
-                  ].map((payment) => (
-                    <span key={payment} className="rounded-sm border border-[#E8E4E0] px-3 py-2">
-                      {payment}
-                    </span>
+                <div className="flex flex-wrap gap-4 border-t border-[#E8E4E0] pt-4 text-[12px] text-[#CBCBCB]">
+                  {["Visa", "Mastercard", "AmEx", "PayPal"].map((payment) => (
+                    <span key={payment}>{payment}</span>
                   ))}
                 </div>
               </div>
@@ -1114,13 +1114,13 @@ const Index = () => {
             <div className="grid gap-6 lg:grid-cols-3">
               {reviewCards.map((review, index) => (
                 <Reveal key={review.name} delay={index * 70}>
-                  <article className="hover-lift h-full rounded-lg border border-[#E8E4E0] bg-white p-8 border-t-[3px] border-t-[#C0392B]">
-                    <p className="text-sm tracking-[0.2em] text-[#C0392B]">★★★★★</p>
-                    <p className="mt-4 text-lg italic text-[#1C1C1C]">{review.text}</p>
-                    <div className="mt-5 text-base text-[#3D3D3D]">
-                      <p>{review.name}</p>
-                      <p>{review.date}</p>
-                      <p className="mt-1 text-[#2E8B2E]">Verified Purchase</p>
+                  <article className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] bg-white p-8">
+                    <p className="mb-3 text-[13px] tracking-[0.14em] text-[#C0392B]">★★★★★</p>
+                    <p className="mb-[14px] text-[15px] italic leading-[1.75] text-[#1C1C1C]">{review.text}</p>
+                    <div className="text-[#3D3D3D]">
+                      <p className="text-[13px] font-medium text-[#1C1C1C]">{review.name}</p>
+                      <p className="text-[12px] text-[#9A9A9A]">{review.date}</p>
+                      <p className="mt-1 text-[12px] text-[#2E8B2E]">Verified Purchase</p>
                     </div>
                   </article>
                 </Reveal>
@@ -1152,8 +1152,8 @@ const Index = () => {
           </div>
         </section>
 
-        <section className="w-full bg-background section-padding relative overflow-hidden">
-          <div className="absolute inset-x-0 bottom-0 h-64 bg-radial-bloom" />
+        <section className="relative w-full overflow-hidden bg-background section-padding">
+          <div className="absolute inset-x-0 bottom-0 h-64 bg-[radial-gradient(ellipse_at_50%_100%,rgba(192,57,43,0.07)_0%,transparent_65%)]" />
           <div className="content-shell relative text-center">
             <Reveal>
               <div className="section-header mb-0">
@@ -1161,20 +1161,17 @@ const Index = () => {
                 <div className="mt-4">
                   <BotanicalDivider className="mx-auto max-w-40" />
                 </div>
-                <h2 className="mt-6 text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">Ready to feel like yourself again?</h2>
-                <p className="mx-auto mt-4 max-w-2xl text-lg text-[#3D3D3D]">
+                <h2 className="mt-6 text-[34px] leading-none text-[#1C1C1C] sm:text-[56px]">Ready to feel like <span className="italic text-[#C0392B]">yourself again?</span></h2>
+                <p className="mx-auto mt-4 max-w-2xl text-[18px] text-[#5C5C6E]">
                   Gentle support, premium purity, and the kind of daily ritual that makes relief feel beautifully simple.
                 </p>
               </div>
-              <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <a href="#offer" className={primaryButton}>
-                  Shop Now <MoveRight className="h-4 w-4" />
-                </a>
-                <a href="#reviews" className={secondaryButton}>
-                  Read Reviews
+              <div className="mt-8 flex justify-center">
+                <a href="#offer" className="inline-flex h-14 w-full max-w-[280px] items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[17px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226]">
+                  Get Relief Today →
                 </a>
               </div>
-              <p className="mt-6 text-base text-[#3D3D3D]">
+              <p className="mt-5 text-[13px] text-[#AEAEAE]">
                 Free U.S. shipping over $50 · 30-day guarantee · Responsibly made in the USA
               </p>
             </Reveal>
@@ -1187,14 +1184,14 @@ const Index = () => {
           <a href="#top" className="flex items-center">
             <img src={logo} alt="HealthLabs Nutra" className="h-14 w-auto" />
           </a>
-          <nav className="flex flex-wrap items-center justify-center gap-5 text-[15px] text-white/72">
+          <nav className="flex flex-wrap items-center justify-center gap-5 text-[13px] text-white/[0.38]">
             {navLinks.map((link) => (
-              <a key={link.href} href={link.href} className="transition hover:text-white">
+              <a key={link.href} href={link.href} className="transition hover:text-white/[0.75]">
                 {link.label}
               </a>
             ))}
           </nav>
-          <div className="text-base text-white/58">
+          <div className="text-[12px] text-white/[0.22]">
             <p>HealthLabs Nutra is a brand of premium natural health supplements. Made in Canada.</p>
             <p className="mt-1">© 2026 D-Mannose Powder. All rights reserved.</p>
           </div>
