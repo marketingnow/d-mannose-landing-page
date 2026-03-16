@@ -592,9 +592,9 @@ const Index = () => {
         </section>
 
         <section className="section-padding bg-background">
-          <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <div className="content-shell">
             <Reveal>
-              <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
+              <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
                 <span className="fine-label text-[13px]">Social proof</span>
                 <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                 <div className="space-y-3">
@@ -604,24 +604,24 @@ const Index = () => {
               </div>
             </Reveal>
 
-            <div className="grid gap-5 lg:grid-cols-3">
+            <div className="grid gap-6 lg:grid-cols-3">
               {testimonials.map((testimonial, index) => (
                 <Reveal key={testimonial.name} delay={index * 70}>
-                  <article className="hover-lift h-full rounded-lg border border-border/60 bg-card p-6">
+                  <article className="hover-lift h-full rounded-lg border border-border/60 bg-card p-8">
                     <div className="mb-5 flex items-center gap-4">
                       <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border border-rose/60 bg-surface-warm text-[0.56rem] uppercase tracking-[0.16em] text-muted-foreground">
                         <span className="px-2 text-center">{testimonial.customer}</span>
                       </div>
                       <div>
                         <p className="text-sm tracking-[0.2em] text-terracotta">★★★★★</p>
-                        <p className="mt-1 text-[13px] text-sage-dark">✓ Verified Purchase</p>
+                        <p className="mt-1 flex items-center gap-1 text-[12px] text-sage-dark"><span>✓</span><span>Verified Purchase</span></p>
                       </div>
                     </div>
-                    <p className="relative pl-6 text-lg italic text-foreground">
-                      <span className="absolute left-0 top-0 text-4xl leading-none text-rose">“</span>
+                    <p className="relative pl-7 text-[16px] italic leading-[1.75] text-[#1C1C1C]">
+                      <span className="absolute left-0 top-0 inline-block font-display text-[44px] leading-[0] text-[#C0392B] align-[-14px]">“</span>
                       {testimonial.quote}
                     </p>
-                    <p className="mt-5 text-sm text-muted-foreground">{testimonial.name}</p>
+                    <p className="mt-5 text-[14px] font-medium text-[#1C1C1C]">{testimonial.name}</p>
                   </article>
                 </Reveal>
               ))}
@@ -630,9 +630,9 @@ const Index = () => {
         </section>
 
         <section id="ingredients" className="section-padding bg-surface-alt">
-          <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <div className="content-shell">
             <Reveal>
-              <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
+              <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
                 <span className="fine-label text-[13px]">Ingredients & features</span>
                 <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                 <div className="space-y-3">
@@ -642,10 +642,10 @@ const Index = () => {
               </div>
             </Reveal>
 
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
               {features.map((feature, index) => (
                 <Reveal key={feature} delay={index * 70}>
-                  <div className="hover-lift flex min-h-36 flex-col items-center justify-center rounded-lg border border-[#E8E4E0] bg-white p-6 text-center transition-colors hover:bg-[#FDECEA] border-t-[3px] border-t-[#C0392B]">
+                  <div className="feature-tile flex min-h-36 flex-col items-center justify-center rounded-lg border border-[#E8E4E0] bg-white p-5 text-center border-t-[3px] border-t-[#C0392B]">
                     <Sparkles className="mb-4 h-5 w-5 text-[#C0392B]" />
                     <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{feature}</h3>
                   </div>
@@ -653,7 +653,7 @@ const Index = () => {
               ))}
             </div>
 
-            <div className="grid gap-5 lg:grid-cols-2">
+            <div className="mt-6 grid gap-6 lg:grid-cols-2">
               <Reveal>
                 <PlaceholderMedia
                   label="[IMAGE 9 — Morning routine lifestyle]"
@@ -671,10 +671,10 @@ const Index = () => {
             </div>
 
             <Reveal>
-              <div className="mx-auto max-w-2xl space-y-4 text-center">
+              <div className="mx-auto mt-6 max-w-2xl space-y-4 text-center">
                 <p className="text-6xl leading-none text-[#1C1C1C] sm:text-7xl">$29.99</p>
                 <p className="text-lg text-[#3D3D3D]">30-day supply of clean, fast-dissolving urinary tract support.</p>
-                <a href="#offer" className={`${primaryButton} text-base`}>
+                <a href="#offer" className={primaryButton}>
                   Shop Now <MoveRight className="h-4 w-4" />
                 </a>
               </div>
@@ -683,7 +683,7 @@ const Index = () => {
         </section>
 
         <section id="compare" className="section-padding bg-background">
-          <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
+          <div className="content-shell grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
             <Reveal>
               <div className="overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] bg-white">
                 <div style={{ backgroundColor: '#1C1C1C' }} className="grid grid-cols-6 px-4 py-4 text-center text-[13px] uppercase tracking-[0.18em] text-white">
@@ -714,7 +714,7 @@ const Index = () => {
 
             <Reveal delay={70}>
               <div className="space-y-6">
-                <div className="mx-auto flex max-w-3xl flex-col gap-4 items-start text-left">
+                <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-start text-left">
                   <span className="fine-label text-[13px]">Comparison</span>
                   <div className="flex items-center gap-3 text-[#E8521A] text-sm mr-auto ml-0 max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                   <div className="space-y-3">
