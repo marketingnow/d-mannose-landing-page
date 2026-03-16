@@ -964,82 +964,141 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="compare" className="w-full bg-surface-alt py-[100px]">
-          <div className="content-shell grid items-start gap-16 lg:grid-cols-[58%_38%]">
+        <section id="compare" className="w-full bg-[#F8F5F2] py-16 md:py-[100px]">
+          <div className="mx-auto max-w-[1100px] px-6 md:px-10">
             <Reveal>
-              <div className="w-full">
-                <div className="overflow-hidden rounded-[8px] border border-[#E8E4E0]">
-                  <table className="w-full border-collapse">
-                    <thead>
-                      <tr className="bg-[#1C1C1C] text-white">
-                        <th className="rounded-tl-[8px] px-4 py-3 text-left text-[12px] font-medium uppercase tracking-[0.06em]">Brand</th>
-                        <th className="px-4 py-3 text-center text-[12px] font-medium uppercase tracking-[0.06em]">Purity</th>
-                        <th className="px-4 py-3 text-center text-[12px] font-medium uppercase tracking-[0.06em]">No Fillers</th>
-                        <th className="px-4 py-3 text-center text-[12px] font-medium uppercase tracking-[0.06em]">Lab Tested</th>
-                        <th className="px-4 py-3 text-center text-[12px] font-medium uppercase tracking-[0.06em]">Vegan</th>
-                        <th className="rounded-tr-[8px] px-4 py-3 text-center text-[12px] font-medium uppercase tracking-[0.06em]">Fast Dissolve</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {compareRows.map((row, index) => {
-                        const isLast = index === compareRows.length - 1;
-                        return (
-                          <tr key={row.brand} className={row.featured ? "bg-[rgba(192,57,43,0.05)]" : "bg-white"}>
-                            <td className={`px-4 py-[14px] text-left text-[14px] font-medium text-[#1C1C1C] ${isLast ? "rounded-bl-[8px] border-b-0" : "border-b border-[#E8E4E0]"}`}>
-                              {row.brand}
-                            </td>
-                            <td className={`px-4 py-[14px] text-center text-[14px] text-[#3D3D3D] ${isLast ? "border-b-0" : "border-b border-[#E8E4E0]"}`}>
-                              {row.purity}
-                            </td>
-                            <td className={`px-4 py-[14px] text-center text-[14px] ${isLast ? "border-b-0" : "border-b border-[#E8E4E0]"}`}>
-                              <FeatureCheck value={row.noFillers} />
-                            </td>
-                            <td className={`px-4 py-[14px] text-center text-[14px] ${isLast ? "border-b-0" : "border-b border-[#E8E4E0]"}`}>
-                              <FeatureCheck value={row.labTested} />
-                            </td>
-                            <td className={`px-4 py-[14px] text-center text-[14px] ${isLast ? "border-b-0" : "border-b border-[#E8E4E0]"}`}>
-                              <FeatureCheck value={row.vegan} />
-                            </td>
-                            <td className={`px-4 py-[14px] text-center text-[14px] ${isLast ? "rounded-br-[8px] border-b-0" : "border-b border-[#E8E4E0]"}`}>
-                              <FeatureCheck value={row.fastDissolve} />
-                            </td>
-                          </tr>
-                        );
-                      })}
-                    </tbody>
-                  </table>
-                </div>
+              <div className="mx-auto max-w-[560px] text-center">
+                <p className="mb-3 text-[12px] uppercase tracking-[0.12em] text-[#9A9A9A]">Side by side</p>
+                <h2 className="text-[36px] font-medium leading-none text-[#1C1C1C] md:text-[44px]">
+                  Not all D-Mannose <span className="italic text-[#C0392B]">is equal.</span>
+                </h2>
+                <p className="mx-auto mt-3 mb-14 max-w-[560px] text-[17px] leading-[1.75] text-[#5C5C6E]">
+                  See exactly why purity, dose, and testing matter — and why most brands fall short.
+                </p>
               </div>
             </Reveal>
 
-            <Reveal delay={70}>
-              <div className="space-y-8 pt-0 text-left">
-                <div className="text-left">
-                  <p className="mb-3 text-[12px] uppercase tracking-[0.12em] text-[#9A9A9A]">Side by side</p>
-                  <h2 className="mb-4 text-[42px] leading-none text-[#1C1C1C]">Why women switch to us.</h2>
-                  <p className="text-[17px] leading-[1.8] text-[#3D3D3D]">
-                    Most D-Mannose products contain fillers, sweeteners, and flow agents — and many underdose at under 500mg per serving. Clinical studies use 2g doses. We give you exactly that. Pure capsules. Nothing more.
+            <div className="grid items-start gap-[72px] md:grid-cols-2">
+              <Reveal>
+                <div>
+                  <div className="w-full overflow-hidden rounded-[12px] border border-[#E8E4E0] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.05)]">
+                    <table className="w-full table-fixed border-collapse">
+                      <colgroup>
+                        <col className="w-[28%]" />
+                        <col className="w-[18%]" />
+                        <col className="w-[18%]" />
+                        <col className="w-[18%]" />
+                        <col className="w-[18%]" />
+                      </colgroup>
+                      <thead>
+                        <tr className="bg-[#1C1C1C] text-white">
+                          <th className="px-4 py-[14px] text-left text-[11px] font-medium uppercase tracking-[0.08em]">Brand</th>
+                          <th className="px-4 py-[14px] text-center text-[11px] font-medium uppercase tracking-[0.08em]">No Fillers</th>
+                          <th className="px-4 py-[14px] text-center text-[11px] font-medium uppercase tracking-[0.08em]">Lab Tested</th>
+                          <th className="px-4 py-[14px] text-center text-[11px] font-medium uppercase tracking-[0.08em]">Vegan</th>
+                          <th className="px-4 py-[14px] text-center text-[11px] font-medium uppercase tracking-[0.08em]">2g Dose</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr className="bg-[rgba(192,57,43,0.04)]">
+                          <td className="border-b border-[#F0EDED] border-l-[3px] border-l-[#C0392B] px-4 py-4 align-middle">
+                            <div className="space-y-2">
+                              <p className="text-[14px] font-semibold text-[#1C1C1C]">HealthLabs Nutra</p>
+                              <span className="inline-flex rounded-[4px] bg-[#FDECEA] px-1.5 py-[2px] text-[11px] text-[#C0392B]">D-Mannose</span>
+                            </div>
+                          </td>
+                          <td className="border-b border-[#F0EDED] px-4 py-4 text-center align-middle text-[18px] text-[#2E8B2E]">✓</td>
+                          <td className="border-b border-[#F0EDED] px-4 py-4 text-center align-middle text-[18px] text-[#2E8B2E]">✓</td>
+                          <td className="border-b border-[#F0EDED] px-4 py-4 text-center align-middle text-[18px] text-[#2E8B2E]">✓</td>
+                          <td className="border-b border-[#F0EDED] px-4 py-4 text-center align-middle text-[18px] text-[#2E8B2E]">✓</td>
+                        </tr>
+                        <tr className="bg-white">
+                          <td className="border-b border-[#F0EDED] px-4 py-4 align-middle text-[14px] font-normal text-[#3D3D3D]">Generic Brand</td>
+                          <td className="border-b border-[#F0EDED] px-4 py-4 text-center align-middle text-[18px] text-[#C0392B]">✕</td>
+                          <td className="border-b border-[#F0EDED] px-4 py-4 text-center align-middle text-[18px] text-[#2E8B2E]">✓</td>
+                          <td className="border-b border-[#F0EDED] px-4 py-4 text-center align-middle text-[18px] text-[#C0392B]">✕</td>
+                          <td className="border-b border-[#F0EDED] px-4 py-4 text-center align-middle text-[18px] text-[#C0392B]">✕</td>
+                        </tr>
+                        <tr className="bg-white">
+                          <td className="px-4 py-4 align-middle text-[14px] font-normal text-[#3D3D3D]">Budget Brand</td>
+                          <td className="px-4 py-4 text-center align-middle text-[18px] text-[#C0392B]">✕</td>
+                          <td className="px-4 py-4 text-center align-middle text-[18px] text-[#C0392B]">✕</td>
+                          <td className="px-4 py-4 text-center align-middle text-[18px] text-[#2E8B2E]">✓</td>
+                          <td className="px-4 py-4 text-center align-middle text-[18px] text-[#C0392B]">✕</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p className="mt-3 text-left text-[12px] text-[#AEAEAE]">
+                    ✓ Verified through third-party certificate of analysis. Competitor data based on publicly available label information.
                   </p>
                 </div>
-                <div className="flex flex-wrap gap-[14px]">
-                  {[
-                    { label: "3rd Party Lab Tested", icon: FlaskLineIcon },
-                    { label: "100% Plant-Based", icon: LeafLineIcon },
-                    { label: "50K+ Customers", icon: CustomerCircleIcon },
-                  ].map((badge) => {
-                    const Icon = badge.icon;
-                    return (
-                      <div key={badge.label} className="min-w-[110px] flex-1 rounded-[10px] border border-[#E8E4E0] bg-white px-[18px] py-4 text-center">
-                        <div className="flex justify-center">
-                          <Icon width={28} height={28} />
+              </Reveal>
+
+              <Reveal delay={70}>
+                <div className="flex h-full flex-col justify-between pt-0">
+                  <div>
+                    <p className="mb-4 text-[11px] uppercase tracking-[0.12em] text-[#9A9A9A]">Why women switch</p>
+                    <h3 className="mb-5 text-[30px] font-medium leading-[1.2] text-[#1C1C1C]">
+                      Pure. Dosed correctly. Independently verified.
+                    </h3>
+                    <p className="mb-8 text-[16px] leading-[1.8] text-[#5C5C6E]">
+                      Most D-Mannose products cut corners — with fillers, sweeteners, or underdosed formulas that won't deliver results. Clinical studies consistently use 2g per dose. We match that exactly. No blends, no hidden ingredients. Just pure D-Mannose at the dose that works.
+                    </p>
+
+                    <div className="space-y-3">
+                      <div className="flex items-center gap-4 rounded-[10px] border border-[#E8E4E0] bg-white px-5 py-4">
+                        <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FDECEA]">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C0392B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                            <path d="M10 3v4.5L5.5 17a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 7.5V3" />
+                            <path d="M9 3h6" />
+                            <path d="M8.5 14h7" />
+                          </svg>
                         </div>
-                        <p className="mt-2 text-[11px] font-medium uppercase tracking-[0.06em] text-[#1C1C1C]">{badge.label}</p>
+                        <div>
+                          <p className="text-[14px] font-medium text-[#1C1C1C]">3rd Party Lab Tested</p>
+                          <p className="text-[13px] text-[#9A9A9A]">Every batch certified for purity and potency</p>
+                        </div>
                       </div>
-                    );
-                  })}
+
+                      <div className="flex items-center gap-4 rounded-[10px] border border-[#E8E4E0] bg-white px-5 py-4">
+                        <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FDECEA]">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C0392B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                            <path d="M6 14c0-5.5 4.5-8 12-8-0.2 6.8-3.7 11-9.2 11C7.1 17 6 15.9 6 14Z" />
+                            <path d="M8 16c2.2-2.3 4.8-4.3 8-6" />
+                          </svg>
+                        </div>
+                        <div>
+                          <p className="text-[14px] font-medium text-[#1C1C1C]">100% Plant-Based</p>
+                          <p className="text-[13px] text-[#9A9A9A]">Vegan, non-GMO, no animal derivatives</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-center gap-4 rounded-[10px] border border-[#E8E4E0] bg-white px-5 py-4">
+                        <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#EDF5ED]">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2E8B2E" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                            <circle cx="8" cy="9" r="2" />
+                            <circle cx="16" cy="9" r="2" />
+                            <circle cx="12" cy="7.5" r="2" />
+                            <path d="M4.8 17c.7-1.8 1.9-2.8 3.2-2.8 1 0 1.8.3 2.5 1" />
+                            <path d="M13.5 15.2c.7-.7 1.6-1 2.5-1 1.3 0 2.5 1 3.2 2.8" />
+                            <path d="M9 17c.8-2.2 2-3.2 3-3.2s2.2 1 3 3.2" />
+                          </svg>
+                        </div>
+                        <div>
+                          <p className="text-[14px] font-medium text-[#1C1C1C]">50,000+ Customers</p>
+                          <p className="text-[13px] text-[#9A9A9A]">And counting — with a 4.9 average rating</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <a href="#offer" className="mt-2 inline-flex h-12 w-full items-center justify-center rounded-[4px] bg-[#C0392B] px-6 text-[15px] font-medium tracking-[0.04em] text-white transition-colors duration-200 hover:bg-[#A93226]">
+                    Shop Now — $29.99 →
+                  </a>
                 </div>
-              </div>
-            </Reveal>
+              </Reveal>
+            </div>
           </div>
         </section>
 
