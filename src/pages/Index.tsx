@@ -210,7 +210,7 @@ function BotanicalDivider() {
   return <div className="flex items-center gap-3 text-[#E8521A] mx-auto max-w-40 text-sm"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>;
 }
 
-function SectionHeading({ eyebrow, title, description, align = "center" }: { eyebrow: string; title: string; description: string; align?: "left" | "center" }) {
+function SectionHeading({ eyebrow, title, description, align = "center", dark = false }: { eyebrow: string; title: string; description: string; align?: "left" | "center"; dark?: boolean }) {
   const alignment = align === "left" ? "items-start text-left" : "items-center text-center";
   const dividerClass = align === "left" ? "mr-auto ml-0 max-w-40" : "mx-auto max-w-40";
   const descriptionClass = align === "left" ? "max-w-xl" : "mx-auto max-w-2xl";
@@ -218,10 +218,10 @@ function SectionHeading({ eyebrow, title, description, align = "center" }: { eye
   return (
     <div className={`mx-auto flex max-w-3xl flex-col gap-4 ${alignment}`}>
       <span className="fine-label text-[13px]">{eyebrow}</span>
-      <div className={`botanical-divider text-sm text-accent ${dividerClass}`}>✦</div>
+      <div className={`flex items-center gap-3 text-[#E8521A] text-sm ${dividerClass}`}><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
       <div className="space-y-3">
-        <h2 className="text-[34px] leading-none text-foreground sm:text-[48px]">{title}</h2>
-        <p className={`text-lg text-muted-foreground ${descriptionClass}`}>{description}</p>
+        <h2 className={`text-[34px] leading-none sm:text-[48px] ${dark ? 'text-white' : 'text-[#1C1C1C]'}`}>{title}</h2>
+        <p className={`text-lg ${dark ? 'text-white/65' : 'text-[#3D3D3D]'} ${descriptionClass}`}>{description}</p>
       </div>
     </div>
   );
