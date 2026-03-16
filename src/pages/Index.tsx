@@ -892,7 +892,7 @@ const Index = () => {
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
                 <span className="fine-label text-[13px]">Ingredients & features</span>
-                <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
+                <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
                   <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Everything you need. Nothing you don't.</h2>
                   <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">Pure, unfussy support built around one ingredient women actually want to take every day.</p>
@@ -901,14 +901,19 @@ const Index = () => {
             </Reveal>
 
             <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-              {features.map((feature, index) => (
-                <Reveal key={feature} delay={index * 70}>
-                  <div className="feature-tile flex min-h-36 flex-col items-center justify-center rounded-lg border border-[#E8E4E0] bg-white p-5 text-center border-t-[3px] border-t-[#C0392B]">
-                    <Sparkles className="mb-4 h-5 w-5 text-[#C0392B]" />
-                    <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{feature}</h3>
-                  </div>
-                </Reveal>
-              ))}
+              {features.map((feature, index) => {
+                const Icon = featureIcons[index];
+                return (
+                  <Reveal key={feature} delay={index * 70}>
+                    <div className="feature-tile flex min-h-36 flex-col items-center justify-center rounded-lg border border-[#E8E4E0] bg-white p-5 text-center border-t-[3px] border-t-[#C0392B]">
+                      <IconCircle className="mb-4">
+                        <Icon />
+                      </IconCircle>
+                      <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{feature}</h3>
+                    </div>
+                  </Reveal>
+                );
+              })}
             </div>
 
             <div className="mt-6 grid gap-6 lg:grid-cols-2">
