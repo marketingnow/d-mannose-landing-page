@@ -380,9 +380,9 @@ const Index = () => {
           </div>
         </section>
 
-        <section className="bg-primary py-5 text-primary-foreground">
+        <section style={{ backgroundColor: '#1C1C1C' }} className="py-5 text-primary-foreground">
           <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
-            <p className="fine-label text-primary-foreground/70">As Featured In</p>
+            <p className="fine-label text-[13px] text-primary-foreground/70">As Featured In</p>
             <div className="flex flex-wrap gap-x-6 gap-y-2 text-lg italic text-primary-foreground/55 sm:text-xl">
               {pressLogos.map((logo) => (
                 <span key={logo}>{logo}</span>
