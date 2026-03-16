@@ -306,7 +306,7 @@ const Index = () => {
           </a>
           <nav className="hidden items-center gap-8 md:flex">
             {navLinks.map((link) => (
-              <a key={link.href} href={link.href} className="text-[15px] text-foreground/80 transition hover:text-foreground">
+              <a key={link.href} href={link.href} className="text-[15px] text-[#1C1C1C]/80 transition hover:text-[#1C1C1C]">
                 {link.label}
               </a>
             ))}
