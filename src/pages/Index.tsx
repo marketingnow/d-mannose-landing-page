@@ -344,10 +344,10 @@ const Index = () => {
               </Reveal>
               <Reveal immediate delay={240}>
                 <div className="flex flex-col gap-3 sm:flex-row">
-                  <a href="#offer" className={primaryButton}>
+                  <a href="#offer" className={`${primaryButton} text-base`}>
                     Shop Now — Feel Better Fast <MoveRight className="h-4 w-4" />
                   </a>
-                  <a href="#reviews" className={secondaryButton}>
+                  <a href="#reviews" className={`${secondaryButton} text-base`}>
                     Read Reviews
                   </a>
                 </div>
