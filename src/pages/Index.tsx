@@ -686,7 +686,7 @@ const Index = () => {
           <div className="content-shell grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
             <Reveal>
               <div className="overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] bg-white">
-                <div style={{ backgroundColor: '#1C1C1C' }} className="grid grid-cols-6 px-4 py-4 text-center text-[13px] uppercase tracking-[0.18em] text-white">
+                <div className="grid grid-cols-6 px-4 py-4 text-center text-[13px] uppercase tracking-[0.18em] text-white" style={{ backgroundColor: '#1C1C1C' }}>
                   <span className="text-left">Brand</span>
                   <span>Purity</span>
                   <span>No Fillers</span>
