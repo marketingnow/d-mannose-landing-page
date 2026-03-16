@@ -488,7 +488,7 @@ const Index = () => {
                       </div>
                       <div>
                         <p className="text-sm tracking-[0.2em] text-terracotta">★★★★★</p>
-                        <p className="mt-1 text-xs text-sage-dark">✓ Verified Purchase</p>
+                        <p className="mt-1 text-[13px] text-sage-dark">✓ Verified Purchase</p>
                       </div>
                     </div>
                     <p className="relative pl-6 text-lg italic text-foreground">
