@@ -1135,7 +1135,7 @@ const Index = () => {
               <div className="section-header mb-0">
                 <span className="fine-label text-[13px]">Final call</span>
                 <div className="mt-4">
-                  <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
+                  <BotanicalDivider className="mx-auto max-w-40" />
                 </div>
                 <h2 className="mt-6 text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">Ready to feel like yourself again?</h2>
                 <p className="mx-auto mt-4 max-w-2xl text-lg text-[#3D3D3D]">
