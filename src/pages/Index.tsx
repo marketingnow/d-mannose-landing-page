@@ -745,10 +745,10 @@ const Index = () => {
             <Reveal>
               <span className="fine-label text-[13px]">Final call</span>
               <div className="mt-4">
-                <BotanicalDivider />
+                <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
               </div>
-              <h2 className="mt-6 text-[34px] leading-none sm:text-[48px]">Ready to feel like yourself again?</h2>
-              <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+              <h2 className="mt-6 text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">Ready to feel like yourself again?</h2>
+              <p className="mx-auto mt-4 max-w-2xl text-lg text-[#3D3D3D]">
                 Gentle support, premium purity, and the kind of daily ritual that makes relief feel beautifully simple.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
@@ -759,7 +759,7 @@ const Index = () => {
                   Read Reviews
                 </a>
               </div>
-              <p className="mt-6 text-base text-muted-foreground">
+              <p className="mt-6 text-base text-[#3D3D3D]">
                 Free U.S. shipping over $50 · 30-day guarantee · Responsibly made in the USA
               </p>
             </Reveal>
