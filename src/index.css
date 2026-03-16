@@ -22,7 +22,7 @@ All colors MUST be HSL.
     --warm-beige: 35 29% 89%;
     --surface-sage: 110 28% 90%;
 
-    --background: var(--cream);
+    --background: 0 0% 100%;
     --foreground: var(--plum);
 
     --card: 0 0% 100%;
@@ -32,28 +32,28 @@ All colors MUST be HSL.
     --popover-foreground: var(--plum);
 
     --primary: var(--plum);
-    --primary-foreground: var(--cream);
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: var(--cream-dark);
+    --secondary: 0 0% 97.3%;
     --secondary-foreground: var(--plum);
 
-    --muted: var(--cream-dark);
+    --muted: 0 0% 97.3%;
     --muted-foreground: var(--muted-ink);
 
     --accent: var(--rose);
     --accent-foreground: var(--plum);
 
     --destructive: 0 62% 52%;
-    --destructive-foreground: var(--cream);
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 24 18% 78%;
-    --input: 24 18% 78%;
+    --border: 30 9% 90%;
+    --input: 30 9% 90%;
     --ring: var(--rose-dark);
 
     --radius: 0.75rem;
 
-    --surface-alt: var(--cream-dark);
-    --surface-warm: var(--warm-beige);
+    --surface-alt: 30 17% 97%;
+    --surface-warm: 35 29% 89%;
     --surface-sage-soft: var(--surface-sage);
     --shadow-lift: 0 22px 40px -30px hsl(var(--plum) / 0.28);
     --shadow-soft: 0 14px 30px -24px hsl(var(--plum) / 0.18);
