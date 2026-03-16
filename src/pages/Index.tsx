@@ -1152,8 +1152,8 @@ const Index = () => {
           </div>
         </section>
 
-        <section className="w-full bg-background section-padding relative overflow-hidden">
-          <div className="absolute inset-x-0 bottom-0 h-64 bg-radial-bloom" />
+        <section className="relative w-full overflow-hidden bg-background section-padding">
+          <div className="absolute inset-x-0 bottom-0 h-64 bg-[radial-gradient(ellipse_at_50%_100%,rgba(192,57,43,0.07)_0%,transparent_65%)]" />
           <div className="content-shell relative text-center">
             <Reveal>
               <div className="section-header mb-0">
@@ -1161,20 +1161,17 @@ const Index = () => {
                 <div className="mt-4">
                   <BotanicalDivider className="mx-auto max-w-40" />
                 </div>
-                <h2 className="mt-6 text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">Ready to feel like yourself again?</h2>
-                <p className="mx-auto mt-4 max-w-2xl text-lg text-[#3D3D3D]">
+                <h2 className="mt-6 text-[34px] leading-none text-[#1C1C1C] sm:text-[56px]">Ready to feel like <span className="italic text-[#C0392B]">yourself again?</span></h2>
+                <p className="mx-auto mt-4 max-w-2xl text-[18px] text-[#5C5C6E]">
                   Gentle support, premium purity, and the kind of daily ritual that makes relief feel beautifully simple.
                 </p>
               </div>
-              <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <a href="#offer" className={primaryButton}>
-                  Shop Now <MoveRight className="h-4 w-4" />
-                </a>
-                <a href="#reviews" className={secondaryButton}>
-                  Read Reviews
+              <div className="mt-8 flex justify-center">
+                <a href="#offer" className="inline-flex h-14 w-full max-w-[280px] items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[17px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226]">
+                  Get Relief Today →
                 </a>
               </div>
-              <p className="mt-6 text-base text-[#3D3D3D]">
+              <p className="mt-5 text-[13px] text-[#AEAEAE]">
                 Free U.S. shipping over $50 · 30-day guarantee · Responsibly made in the USA
               </p>
             </Reveal>
@@ -1187,14 +1184,19 @@ const Index = () => {
           <a href="#top" className="flex items-center">
             <img src={logo} alt="HealthLabs Nutra" className="h-14 w-auto" />
           </a>
-          <nav className="flex flex-wrap items-center justify-center gap-5 text-[15px] text-white/72">
+          <nav className="flex flex-wrap items-center justify-center gap-5 text-[13px] text-white/[0.38]">
             {navLinks.map((link) => (
-              <a key={link.href} href={link.href} className="transition hover:text-white">
+              <a key={link.href} href={link.href} className="transition hover:text-white/[0.75]">
                 {link.label}
               </a>
             ))}
           </nav>
-          <div className="text-base text-white/58">
+          <div className="text-[12px] text-white/[0.22]">
+            <p>HealthLabs Nutra is a brand of premium natural health supplements. Made in Canada.</p>
+            <p className="mt-1">© 2026 D-Mannose Powder. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
             <p>HealthLabs Nutra is a brand of premium natural health supplements. Made in Canada.</p>
             <p className="mt-1">© 2026 D-Mannose Powder. All rights reserved.</p>
           </div>
