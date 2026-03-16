@@ -6,7 +6,6 @@ import {
   MoveRight,
   Package,
   RotateCcw,
-  X,
 } from "lucide-react";
 import logo from "@/assets/logo.png";
 
