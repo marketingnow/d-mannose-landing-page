@@ -409,12 +409,12 @@ const Index = () => {
                 const Icon = benefit.icon;
                 return (
                   <Reveal key={benefit.title} delay={index * 70}>
-                    <article className="hover-lift h-full rounded-lg border border-border/60 bg-card p-6">
-                      <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-rose/20 text-rose-dark">
+                    <article className="hover-lift h-full rounded-lg border border-[#E8E4E0] bg-white p-6 border-t-[3px] border-t-[#C0392B]">
+                      <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-[#FDECEA] text-[#C0392B]">
                         <Icon className="h-5 w-5" />
                       </div>
-                      <h3 className="text-[22px] leading-none text-foreground sm:text-[26px]">{benefit.title}</h3>
-                      <p className="mt-3 max-w-md text-base text-muted-foreground">{benefit.description}</p>
+                      <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{benefit.title}</h3>
+                      <p className="mt-3 max-w-md text-base text-[#3D3D3D]">{benefit.description}</p>
                     </article>
                   </Reveal>
                 );
