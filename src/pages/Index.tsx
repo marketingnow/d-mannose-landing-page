@@ -865,7 +865,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section className="section-padding relative overflow-hidden bg-background">
+        <section className="w-full bg-background section-padding relative overflow-hidden">
           <div className="absolute inset-x-0 bottom-0 h-64 bg-radial-bloom" />
           <div className="content-shell relative text-center">
             <Reveal>
