@@ -729,27 +729,27 @@ const Index = () => {
           </div>
         </section>
 
-        <section className="section-padding relative overflow-hidden">
+        <section className="section-padding relative overflow-hidden bg-background">
           <div className="absolute inset-x-0 bottom-0 h-64 bg-radial-bloom" />
           <div className="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
             <Reveal>
-              <span className="fine-label">Final call</span>
+              <span className="fine-label text-[13px]">Final call</span>
               <div className="mt-4">
                 <BotanicalDivider />
               </div>
-              <h2 className="mt-6 text-5xl leading-none sm:text-6xl">Ready to feel like yourself again?</h2>
-              <p className="mx-auto mt-4 max-w-2xl text-base text-muted-foreground sm:text-lg">
+              <h2 className="mt-6 text-[34px] leading-none sm:text-[48px]">Ready to feel like yourself again?</h2>
+              <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
                 Gentle support, premium purity, and the kind of daily ritual that makes relief feel beautifully simple.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <a href="#offer" className={primaryButton}>
+                <a href="#offer" className={`${primaryButton} text-base`}>
                   Shop Now <MoveRight className="h-4 w-4" />
                 </a>
-                <a href="#reviews" className={secondaryButton}>
+                <a href="#reviews" className={`${secondaryButton} text-base`}>
                   Read Reviews
                 </a>
               </div>
-              <p className="mt-6 text-sm text-muted-foreground">
+              <p className="mt-6 text-base text-muted-foreground">
                 Free U.S. shipping over $50 · 30-day guarantee · Responsibly made in the USA
               </p>
             </Reveal>
