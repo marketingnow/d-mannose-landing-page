@@ -690,10 +690,10 @@ const Index = () => {
             <Reveal>
               <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
                 <span className="fine-label text-[13px]">Reviews & FAQ</span>
-                <div className="botanical-divider text-sm text-accent mx-auto max-w-40">✦</div>
+                <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
                 <div className="space-y-3">
-                  <h2 className="text-[34px] leading-none text-foreground sm:text-[48px]">50,000+ happy bladders can't be wrong.</h2>
-                  <p className="text-lg text-muted-foreground mx-auto max-w-2xl">Read what women say after making D-Mannose Powder part of the routine they actually stick with.</p>
+                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">50,000+ happy bladders can't be wrong.</h2>
+                  <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">Read what women say after making D-Mannose Powder part of the routine they actually stick with.</p>
                 </div>
               </div>
             </Reveal>
@@ -701,13 +701,13 @@ const Index = () => {
             <div className="grid gap-5 lg:grid-cols-3">
               {reviewCards.map((review, index) => (
                 <Reveal key={review.name} delay={index * 70}>
-                  <article className="hover-lift h-full rounded-lg border border-border/60 bg-card p-6">
-                    <p className="text-sm tracking-[0.2em] text-terracotta">★★★★★</p>
-                    <p className="mt-4 text-lg italic text-foreground">{review.text}</p>
-                    <div className="mt-5 text-base text-muted-foreground">
+                  <article className="hover-lift h-full rounded-lg border border-[#E8E4E0] bg-white p-6 border-t-[3px] border-t-[#C0392B]">
+                    <p className="text-sm tracking-[0.2em] text-[#C0392B]">★★★★★</p>
+                    <p className="mt-4 text-lg italic text-[#1C1C1C]">{review.text}</p>
+                    <div className="mt-5 text-base text-[#3D3D3D]">
                       <p>{review.name}</p>
                       <p>{review.date}</p>
-                      <p className="mt-1 text-sage-dark">Verified Purchase</p>
+                      <p className="mt-1 text-[#2E8B2E]">Verified Purchase</p>
                     </div>
                   </article>
                 </Reveal>
