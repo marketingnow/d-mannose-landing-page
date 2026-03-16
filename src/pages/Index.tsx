@@ -713,7 +713,7 @@ const Index = () => {
             <Reveal>
               <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
                 <span className="text-[13px] uppercase tracking-[0.28em] text-[#9A9A9A]">The science, simply</span>
-                <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
+                <BotanicalDivider className="mx-auto max-w-40" />
                 <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">
                   How D-Mannose
                   <br />
@@ -726,28 +726,37 @@ const Index = () => {
               {[
                 {
                   step: "01",
+                  icon: GlassWaterIcon,
                   title: "You take it with water",
                   body: "One capsule taken with a full glass of water. D-Mannose is absorbed into your bloodstream within 30–60 minutes, then filtered through your kidneys directly into your urine — exactly where it needs to be working.",
                 },
                 {
                   step: "02",
+                  icon: CellIcon,
                   title: "It outcompetes your bladder cells",
                   body: "E. coli attaches to your bladder wall via a protein called FimH. D-Mannose molecules are structurally identical to the receptors FimH targets — so the bacteria latch onto the D-Mannose instead of your bladder lining. They're blocked before any infection can start.",
                 },
                 {
                   step: "03",
+                  icon: CheckCircleIcon,
                   title: "Bacteria flush out naturally",
                   body: "With E. coli attached to D-Mannose — not your cells — they can't colonise. The next time you urinate, the bacteria are carried out entirely. No antibiotics needed. No side effects. Your gut flora and vaginal microbiome are left completely undisturbed.",
                 },
-              ].map((item, index) => (
-                <Reveal key={item.step} delay={index * 70}>
-                  <div className="hover-lift h-full rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-9 text-left">
-                    <p className="font-display text-[52px] leading-none text-[#C0392B]/70">{item.step}</p>
-                    <h3 className="mt-5 text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{item.title}</h3>
-                    <p className="mt-4 text-base leading-[1.75] text-[#3D3D3D]">{item.body}</p>
-                  </div>
-                </Reveal>
-              ))}
+              ].map((item, index) => {
+                const Icon = item.icon;
+                return (
+                  <Reveal key={item.step} delay={index * 70}>
+                    <div className="hover-lift h-full rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-9 text-left">
+                      <IconCircle className="mb-6">
+                        <Icon />
+                      </IconCircle>
+                      <p className="font-display text-[52px] leading-none text-[#C0392B]/70">{item.step}</p>
+                      <h3 className="mt-5 text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{item.title}</h3>
+                      <p className="mt-4 text-base leading-[1.75] text-[#3D3D3D]">{item.body}</p>
+                    </div>
+                  </Reveal>
+                );
+              })}
             </div>
 
             <Reveal>
