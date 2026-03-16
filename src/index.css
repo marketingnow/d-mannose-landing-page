@@ -76,27 +76,27 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 330 26% 12%;
-    --foreground: var(--cream);
-    --card: 330 24% 15%;
-    --card-foreground: var(--cream);
-    --popover: 330 24% 15%;
-    --popover-foreground: var(--cream);
-    --primary: var(--rose);
-    --primary-foreground: var(--plum);
-    --secondary: 330 16% 21%;
-    --secondary-foreground: var(--cream);
-    --muted: 330 16% 21%;
-    --muted-foreground: 35 18% 76%;
-    --accent: var(--sage);
-    --accent-foreground: var(--plum);
+    --background: 0 0% 11%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 15%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 15%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 6 65% 46%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 20%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 14 85% 50%;
+    --accent-foreground: 0 0% 100%;
     --destructive: 0 62% 44%;
-    --destructive-foreground: var(--cream);
-    --border: 330 14% 28%;
-    --input: 330 14% 28%;
-    --ring: var(--rose);
-    --surface-alt: 330 16% 18%;
-    --surface-warm: 32 14% 22%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 22%;
+    --input: 0 0% 22%;
+    --ring: 6 65% 46%;
+    --surface-alt: 0 0% 15%;
+    --surface-warm: 0 0% 18%;
     --surface-sage-soft: 112 12% 24%;
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
