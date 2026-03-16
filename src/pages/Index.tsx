@@ -311,7 +311,7 @@ const Index = () => {
               </a>
             ))}
           </nav>
-          <a href="#offer" className={`${primaryButton} px-4 py-2.5`}>
+          <a href="#offer" className={`${primaryButton} px-4 py-2.5 text-base`}>
             Shop Now <MoveRight className="h-4 w-4" />
           </a>
         </div>
