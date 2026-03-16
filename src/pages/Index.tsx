@@ -149,6 +149,248 @@ const primaryButton =
 const secondaryButton =
   "inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[4px] border-[1.5px] border-primary bg-transparent px-9 py-3 text-[16px] font-medium tracking-[0.04em] text-primary transition-all duration-200 ease-out hover:bg-primary hover:text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 
+const lineIconProps = {
+  width: 24,
+  height: 24,
+  viewBox: "0 0 24 24",
+  fill: "none",
+  stroke: "#C0392B",
+  strokeWidth: 1.5,
+  strokeLinecap: "round" as const,
+  strokeLinejoin: "round" as const,
+};
+
+function IconCircle({ children, className = "mb-5" }: { children: ReactNode; className?: string }) {
+  return (
+    <div className={`flex h-12 w-12 items-center justify-center rounded-full border border-[#C0392B]/30 bg-[#FDECEA] ${className}`}>
+      {children}
+    </div>
+  );
+}
+
+function BullseyeIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <circle cx="12" cy="12" r="10" />
+      <circle cx="12" cy="12" r="5" />
+      <circle cx="12" cy="12" r="1.5" fill="#C0392B" stroke="none" />
+    </svg>
+  );
+}
+
+function LeafLineIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="M6 14c0-5.5 4.5-8 12-8-0.2 6.8-3.7 11-9.2 11C7.1 17 6 15.9 6 14Z" />
+      <path d="M8 16c2.2-2.3 4.8-4.3 8-6" />
+    </svg>
+  );
+}
+
+function ShieldCheckLineIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="M12 3 5.5 6v5c0 4 2.6 7.3 6.5 9 3.9-1.7 6.5-5 6.5-9V6L12 3Z" />
+      <path d="m9.5 12 1.8 1.8 3.5-3.8" />
+    </svg>
+  );
+}
+
+function FlaskLineIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="M10 3v4.5L5.5 17a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 7.5V3" />
+      <path d="M9 3h6" />
+      <path d="M8.5 14h7" />
+    </svg>
+  );
+}
+
+function DropletPlusIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="M12 3c-2.7 4-5 6.8-5 10a5 5 0 0 0 10 0c0-3.2-2.3-6-5-10Z" />
+      <path d="M12 10v6" />
+      <path d="M9 13h6" />
+    </svg>
+  );
+}
+
+function CycleIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="M7 8a6.5 6.5 0 0 1 10-.8" />
+      <path d="m17 4 .5 3.8L13.8 8" />
+      <path d="M17 16a6.5 6.5 0 0 1-10 .8" />
+      <path d="m7 20-.5-3.8L10.2 16" />
+    </svg>
+  );
+}
+
+function BladderIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="M8 7.5c.4 2-.4 3.3-1.7 4.3A4.8 4.8 0 0 0 12 18a4.8 4.8 0 0 0 5.7-6.2C16.4 10.8 15.6 9.5 16 7.5" />
+      <path d="M12 8v4" />
+      <path d="M4.5 12.2h1.7" />
+      <path d="M17.8 12.2h1.7" />
+      <path d="M6.2 8.9 7.5 10" />
+      <path d="M16.5 10 17.8 8.9" />
+    </svg>
+  );
+}
+
+function FlowerIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <circle cx="12" cy="7.5" r="2.3" />
+      <circle cx="8" cy="10.5" r="2.3" />
+      <circle cx="9.3" cy="15" r="2.3" />
+      <circle cx="14.7" cy="15" r="2.3" />
+      <circle cx="16" cy="10.5" r="2.3" />
+      <circle cx="12" cy="12" r="1.2" fill="#C0392B" stroke="none" />
+    </svg>
+  );
+}
+
+function HeartShieldIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="M12 18s-6-3.6-6-8.1C6 7.7 7.8 6 10 6c1.3 0 2.4.6 3 1.6.6-1 1.7-1.6 3-1.6 2.2 0 4 1.7 4 3.9 0 2.1-1.3 4.1-3.1 5.7" />
+      <path d="M14.2 13.8 17 12.5l2.8 1.3v2.1c0 1.6-1 2.9-2.8 4-1.8-1.1-2.8-2.4-2.8-4v-2.1Z" />
+    </svg>
+  );
+}
+
+function MoonStarIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="M14.5 4.5A7.5 7.5 0 1 0 19.5 17 6.5 6.5 0 1 1 14.5 4.5Z" />
+      <path d="M18.5 5.5v3" />
+      <path d="M17 7h3" />
+    </svg>
+  );
+}
+
+function GlassWaterIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="M7 4h10l-1 14a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2L7 4Z" />
+      <path d="M9.5 12.5h5" />
+      <path d="M14 4 12.5 9" />
+    </svg>
+  );
+}
+
+function CellIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <circle cx="12" cy="12" r="4.5" />
+      <circle cx="7" cy="8" r="1.7" />
+      <circle cx="17" cy="8" r="1.7" />
+      <circle cx="16.5" cy="16.5" r="1.7" />
+      <path d="M8.5 9.2 10 10.3" />
+      <path d="M15.5 9.2 14 10.3" />
+      <path d="M15.2 15 14 13.8" />
+    </svg>
+  );
+}
+
+function CheckCircleIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="m8.8 12.2 2.2 2.2 4.4-4.7" />
+    </svg>
+  );
+}
+
+function JarIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="M8 6h8" />
+      <path d="M9 6V4h6v2" />
+      <rect x="7" y="6" width="10" height="12" rx="2" />
+    </svg>
+  );
+}
+
+function SpoonDotsIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="M8.5 16.5c0 1.4-1 2.5-2.2 2.5S4 17.9 4 16.5 5 14 6.3 14s2.2 1.1 2.2 2.5Z" />
+      <path d="M8 15.5 18.5 7" />
+      <path d="M11 7.5h.01" />
+      <path d="M14 5.5h.01" />
+      <path d="M16.8 4h.01" />
+    </svg>
+  );
+}
+
+function NoSugarIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M8.5 8.5h4l3 3v4h-4l-3-3v-4Z" />
+      <path d="M6 18 18 6" />
+    </svg>
+  );
+}
+
+function CalendarDotsIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <rect x="4" y="6" width="16" height="14" rx="2" />
+      <path d="M8 4v4" />
+      <path d="M16 4v4" />
+      <path d="M4 10h16" />
+      <circle cx="9" cy="13.5" r="0.7" fill="#C0392B" stroke="none" />
+      <circle cx="12" cy="13.5" r="0.7" fill="#C0392B" stroke="none" />
+      <circle cx="15" cy="13.5" r="0.7" fill="#C0392B" stroke="none" />
+      <circle cx="9" cy="16.5" r="0.7" fill="#C0392B" stroke="none" />
+      <circle cx="12" cy="16.5" r="0.7" fill="#C0392B" stroke="none" />
+      <circle cx="15" cy="16.5" r="0.7" fill="#C0392B" stroke="none" />
+    </svg>
+  );
+}
+
+function NoPillsIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <rect x="6" y="9" width="12" height="6" rx="3" />
+      <path d="M12 9v6" />
+      <path d="M7 17 17 7" />
+      <path d="M7 7l10 10" />
+    </svg>
+  );
+}
+
+function TestTubeIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="M10 3h4" />
+      <path d="M11 3v8.5L7.5 17A2 2 0 0 0 9.2 20h5.6a2 2 0 0 0 1.7-3L13 11.5V3" />
+      <path d="M10 14h4" />
+    </svg>
+  );
+}
+
+function RecycleIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...lineIconProps} {...props}>
+      <path d="m12 4 1.8 3.2-1.8 1" />
+      <path d="M12 4 8.8 9h3.2" />
+      <path d="m18.5 12-3.7.1-.8-1.9" />
+      <path d="m18.5 12-2.9 5.1-1.6-2.7" />
+      <path d="m5.5 12 1.9-3.2 2.4.2" />
+      <path d="m5.5 12 3 5 1.6-2.6" />
+    </svg>
+  );
+}
+
+const benefitIcons = [BullseyeIcon, LeafLineIcon, ShieldCheckLineIcon, FlaskLineIcon];
+const featureIcons = [JarIcon, SpoonDotsIcon, LeafLineIcon, NoSugarIcon, CalendarDotsIcon, NoPillsIcon, TestTubeIcon, RecycleIcon];
+
 function Reveal({ children, className = "", delay = 0, immediate = false }: { children: ReactNode; className?: string; delay?: number; immediate?: boolean }) {
   const ref = useRef<HTMLDivElement | null>(null);
   const [visible, setVisible] = useState(false);
