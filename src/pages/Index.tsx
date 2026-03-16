@@ -453,9 +453,9 @@ function Reveal({ children, className = "", delay = 0, immediate = false }: { ch
 function BotanicalDivider({ className = "mx-auto max-w-40" }: { className?: string }) {
   return (
     <div className={`flex items-center gap-3 text-[#C0392B] text-sm ${className}`}>
-      <div className="h-px flex-1 bg-[#E8E4E0]" />
+      <div className="h-px flex-1 bg-[#E0DBDB]" />
       ✦
-      <div className="h-px flex-1 bg-[#E8E4E0]" />
+      <div className="h-px flex-1 bg-[#E0DBDB]" />
     </div>
   );
 }
@@ -491,6 +491,14 @@ function PlaceholderMedia({ label, className = "", tone = "warm" }: { label: str
       <div className="relative flex h-full items-center justify-center p-6 text-center">
         <p className="max-w-xs text-xs uppercase tracking-[0.24em] text-muted-foreground md:text-sm">{label}</p>
       </div>
+    </div>
+  );
+}
+
+function OfferPlaceholder({ label, className = "" }: { label: string; className?: string }) {
+  return (
+    <div className={`flex items-center justify-center rounded-[10px] border border-[#E8E4E0] bg-[#F8F5F2] p-6 text-center ${className}`}>
+      <p className="text-[12px] text-[#9A9A9A]">{label}</p>
     </div>
   );
 }
