@@ -465,14 +465,17 @@ const Index = () => {
           </div>
         </section>
 
-        <section className="section-padding">
+        <section className="section-padding bg-background">
           <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
             <Reveal>
-              <SectionHeading
-                eyebrow="Social proof"
-                title="Real women. Real relief."
-                description="Thousands of women trust this formula when they want something gentle, fast, and easy to keep consistent."
-              />
+              <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
+                <span className="fine-label text-[13px]">Social proof</span>
+                <div className="botanical-divider text-sm text-accent mx-auto max-w-40">✦</div>
+                <div className="space-y-3">
+                  <h2 className="text-[34px] leading-none text-foreground sm:text-[48px]">Real women. Real relief.</h2>
+                  <p className="text-lg text-muted-foreground mx-auto max-w-2xl">Thousands of women trust this formula when they want something gentle, fast, and easy to keep consistent.</p>
+                </div>
+              </div>
             </Reveal>
 
             <div className="grid gap-5 lg:grid-cols-3">
