@@ -717,12 +717,22 @@ const Index = () => {
             <Reveal>
               <div className="mx-auto max-w-4xl space-y-3">
                 {faqs.map((item, index) => (
-                  <FAQItem
-                    key={item.question}
-                    item={item}
-                    isOpen={openFaq === index}
-                    onToggle={() => setOpenFaq(openFaq === index ? null : index)}
-                  />
+                  <div key={item.question} className="overflow-hidden rounded-lg border border-[#E8E4E0] bg-white">
+                    <button
+                      type="button"
+                      onClick={() => setOpenFaq(openFaq === index ? null : index)}
+                      className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
+                      aria-expanded={openFaq === index}
+                    >
+                      <span className="text-[22px] text-[#1C1C1C] sm:text-[26px]">{item.question}</span>
+                      <span className={`text-[#E8521A] text-2xl transition-transform duration-300 ${openFaq === index ? "rotate-45" : ""}`}>+</span>
+                    </button>
+                    <div className={`grid transition-all duration-300 ease-out ${openFaq === index ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}>
+                      <div className="overflow-hidden">
+                        <p className="px-5 pb-5 text-base text-[#3D3D3D]">{item.answer}</p>
+                      </div>
+                    </div>
+                  </div>
                 ))}
               </div>
             </Reveal>
