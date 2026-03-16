@@ -521,7 +521,7 @@ const Index = () => {
                 <Reveal key={feature} delay={index * 70}>
                   <div className="hover-lift flex min-h-36 flex-col items-center justify-center rounded-lg border border-border/60 bg-card p-6 text-center transition-colors hover:bg-rose/10">
                     <Sparkles className="mb-4 h-5 w-5 text-rose-dark" />
-                    <h3 className="text-2xl leading-none text-foreground">{feature}</h3>
+                    <h3 className="text-[22px] leading-none text-foreground sm:text-[26px]">{feature}</h3>
                   </div>
                 </Reveal>
               ))}
