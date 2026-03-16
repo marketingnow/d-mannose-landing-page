@@ -459,7 +459,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="mechanism" style={{ backgroundColor: '#F8F5F2' }} className="section-padding">
+        <section id="mechanism" style={{ backgroundColor: '#F8F5F2' }} className="w-full section-padding">
           <div className="content-shell text-center">
             <Reveal>
               <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
