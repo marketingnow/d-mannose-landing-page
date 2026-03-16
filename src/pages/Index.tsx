@@ -16,9 +16,9 @@ import {
 } from "lucide-react";
 
 const navLinks = [
-  { label: "Benefits", href: "#benefits" },
+  { label: "What It Helps", href: "#conditions" },
+  { label: "How It Works", href: "#mechanism" },
   { label: "Reviews", href: "#reviews" },
-  { label: "Ingredients", href: "#ingredients" },
   { label: "Compare", href: "#compare" },
 ];
 
@@ -280,8 +280,11 @@ const Index = () => {
         }`}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
-          <a href="#top" className="text-2xl leading-none text-[#1C1C1C] sm:text-3xl">
-            D-Mannose <span className="italic text-[#C0392B]">Powder</span>
+          <a href="#top" className="flex items-baseline gap-1 text-2xl leading-none sm:text-3xl">
+            <span className="font-bold text-[#2E8B2E]">Health</span>
+            <span className="font-bold text-[#E8521A]">Labs</span>
+            <span className="text-[14px] font-normal text-[#2E8B2E]">Nutra</span>
+            <span className="ml-1 font-serif italic text-[16px] text-[#C0392B]">— D-Mannose</span>
           </a>
           <nav className="hidden items-center gap-8 md:flex">
             {navLinks.map((link) => (
@@ -891,8 +894,11 @@ const Index = () => {
 
       <footer style={{ backgroundColor: '#1C1C1C' }} className="py-8 text-white">
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 text-center sm:px-6 md:flex-row md:items-center md:justify-between md:text-left lg:px-8">
-          <a href="#top" className="text-2xl leading-none text-white">
-            D-Mannose <span className="italic text-[#C0392B]">Powder</span>
+          <a href="#top" className="flex items-baseline gap-1 text-2xl leading-none">
+            <span className="font-bold text-[#2E8B2E]">Health</span>
+            <span className="font-bold text-[#E8521A]">Labs</span>
+            <span className="text-[14px] font-normal text-[#2E8B2E]">Nutra</span>
+            <span className="ml-1 font-serif italic text-[16px] text-[#C0392B]">— D-Mannose</span>
           </a>
           <nav className="flex flex-wrap items-center justify-center gap-5 text-[15px] text-white/72">
             {navLinks.map((link) => (
@@ -901,7 +907,10 @@ const Index = () => {
               </a>
             ))}
           </nav>
-          <p className="text-base text-white/58">© 2026 D-Mannose Powder. All rights reserved.</p>
+          <div className="text-base text-white/58">
+            <p>HealthLabs Nutra is a brand of premium natural health supplements. Made in Canada.</p>
+            <p className="mt-1">© 2026 D-Mannose Powder. All rights reserved.</p>
+          </div>
         </div>
       </footer>
     </div>
