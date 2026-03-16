@@ -506,11 +506,14 @@ const Index = () => {
         <section id="ingredients" className="section-padding bg-surface-alt">
           <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
             <Reveal>
-              <SectionHeading
-                eyebrow="Ingredients & features"
-                title="Everything you need. Nothing you don't."
-                description="Pure, unfussy support built around one ingredient women actually want to take every day."
-              />
+              <div className="mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
+                <span className="fine-label text-[13px]">Ingredients & features</span>
+                <div className="botanical-divider text-sm text-accent mx-auto max-w-40">✦</div>
+                <div className="space-y-3">
+                  <h2 className="text-[34px] leading-none text-foreground sm:text-[48px]">Everything you need. Nothing you don't.</h2>
+                  <p className="text-lg text-muted-foreground mx-auto max-w-2xl">Pure, unfussy support built around one ingredient women actually want to take every day.</p>
+                </div>
+              </div>
             </Reveal>
 
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
