@@ -115,7 +115,8 @@ All colors MUST be HSL.
     @apply bg-background font-body text-foreground antialiased;
     position: relative;
     min-height: 100vh;
-    line-height: 1.6;
+    font-size: 18px;
+    line-height: 1.85;
   }
 
   body::before {
