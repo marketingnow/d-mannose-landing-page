@@ -517,7 +517,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="benefits" className="section-padding bg-background">
+        <section id="benefits" className="w-full bg-background section-padding">
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
