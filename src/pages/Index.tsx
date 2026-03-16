@@ -363,10 +363,10 @@ const Index = () => {
           </div>
         </section>
 
-        <section style={{ backgroundColor: '#1C1C1C' }} className="py-5">
+        <section style={{ backgroundColor: '#F8F5F2', borderTop: '1px solid #E8E4E0', borderBottom: '1px solid #E8E4E0' }} className="py-5">
           <div className="content-shell flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-            <p className="border-r border-white/10 pr-6 font-body text-[11px] uppercase tracking-[0.12em] text-white/35">As Featured In</p>
-            <div className="flex flex-wrap gap-x-12 gap-y-2 font-display text-[15px] italic text-white/45">
+            <p className="border-r border-[#E8E4E0] pr-6 font-body text-[11px] uppercase tracking-[0.12em] text-[#9A9A9A]">As Featured In</p>
+            <div className="flex flex-wrap gap-x-12 gap-y-2 font-display text-[15px] italic text-[#AEAEAE]">
               {pressLogos.map((logo) => (
                 <span key={logo}>{logo}</span>
               ))}
@@ -374,7 +374,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section className="section-padding bg-surface-alt">
+        <section id="conditions" className="section-padding bg-background">
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
@@ -459,16 +459,16 @@ const Index = () => {
           </div>
         </section>
 
-        <section style={{ backgroundColor: '#1C1C1C' }} className="section-padding">
+        <section id="mechanism" style={{ backgroundColor: '#F8F5F2' }} className="section-padding">
           <div className="content-shell text-center">
             <Reveal>
               <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
-                <span className="text-[13px] uppercase tracking-[0.28em] text-white/40">The science, simply</span>
-                <div className="flex items-center gap-3 text-[rgba(232,165,160,0.5)] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[rgba(232,165,160,0.5)]" />✦<div className="h-px flex-1 bg-[rgba(232,165,160,0.5)]" /></div>
-                <h2 className="text-[34px] leading-none text-white sm:text-[48px]">
+                <span className="text-[13px] uppercase tracking-[0.28em] text-[#9A9A9A]">The science, simply</span>
+                <div className="flex items-center gap-3 text-[#E8521A] text-sm mx-auto max-w-40"><div className="h-px flex-1 bg-[#C0392B]/40" />✦<div className="h-px flex-1 bg-[#C0392B]/40" /></div>
+                <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">
                   How D-Mannose
                   <br />
-                  <span className="italic text-[#E8A5A0]">actually works.</span>
+                  <span className="italic text-[#C0392B]">actually works.</span>
                 </h2>
               </div>
             </Reveal>
@@ -492,24 +492,24 @@ const Index = () => {
                 },
               ].map((item, index) => (
                 <Reveal key={item.step} delay={index * 70}>
-                  <div className="hover-lift h-full rounded-[14px] border border-white/10 bg-white/5 p-9 text-left transition duration-300 ease-out hover:bg-white/[0.07]">
-                    <p className="font-display text-[52px] leading-none text-[#C0392B]/55">{item.step}</p>
-                    <h3 className="mt-5 text-[22px] leading-none text-white sm:text-[26px]">{item.title}</h3>
-                    <p className="mt-4 text-base leading-[1.75] text-white/60">{item.body}</p>
+                  <div className="hover-lift h-full rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-9 text-left">
+                    <p className="font-display text-[52px] leading-none text-[#C0392B]/70">{item.step}</p>
+                    <h3 className="mt-5 text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{item.title}</h3>
+                    <p className="mt-4 text-base leading-[1.75] text-[#3D3D3D]">{item.body}</p>
                   </div>
                 </Reveal>
               ))}
             </div>
 
             <Reveal>
-              <p className="mx-auto mt-10 max-w-[520px] text-base text-white/[0.42]">
+              <p className="mx-auto mt-10 max-w-[520px] text-base text-[#9A9A9A]">
                 Because D-Mannose works through a physical blocking mechanism — not a chemical one — bacteria cannot develop resistance to it the way they do to antibiotics. Ever.
               </p>
             </Reveal>
 
             <Reveal>
               <div className="mt-8 flex justify-center">
-                <a href="#offer" className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[4px] bg-white px-9 py-3 text-[16px] font-medium tracking-[0.04em] text-[#1C1C1C] transition-all duration-200 ease-out hover:bg-white/90">
+                <a href="#offer" className={primaryButton}>
                   Shop Now — $29.99 <MoveRight className="h-4 w-4" />
                 </a>
               </div>
@@ -517,7 +517,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="benefits" className="section-padding bg-surface-alt">
+        <section id="benefits" className="section-padding bg-background">
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
@@ -573,16 +573,16 @@ const Index = () => {
             </div>
 
             <Reveal>
-              <div style={{ backgroundColor: '#1C1C1C' }} className="mt-6 grid overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] text-white lg:grid-cols-[0.95fr_1.05fr]">
+              <div className="mt-6 grid overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] bg-white lg:grid-cols-[0.95fr_1.05fr]">
                 <PlaceholderMedia
                   label="[IMAGE 2 — Dissolving powder GIF/video loop]"
-                  tone="plum"
+                  tone="warm"
                   className="min-h-[18rem] rounded-none border-0"
                 />
                 <div className="flex flex-col justify-center gap-4 p-8 md:p-10">
-                  <span className="fine-label text-[13px] text-white/60">Simple ritual</span>
-                  <h3 className="text-[34px] leading-none sm:text-[48px] text-white">One teaspoon. Total clarity.</h3>
-                  <p className="max-w-xl text-lg text-white/60">
+                  <span className="fine-label text-[13px] text-[#9A9A9A]">Simple ritual</span>
+                  <h3 className="text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">One teaspoon. Total clarity.</h3>
+                  <p className="max-w-xl text-lg text-[#3D3D3D]">
                     Stir into water and carry on. The texture dissolves fast, the routine feels effortless, and the support lands where it matters.
                   </p>
                 </div>
@@ -591,7 +591,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section className="section-padding bg-background">
+        <section className="section-padding bg-surface-alt">
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
@@ -629,7 +629,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="ingredients" className="section-padding bg-surface-alt">
+        <section id="ingredients" className="section-padding bg-background">
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
@@ -682,11 +682,11 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="compare" className="section-padding bg-background">
+        <section id="compare" className="section-padding bg-surface-alt">
           <div className="content-shell grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
             <Reveal>
               <div className="overflow-hidden rounded-[1.25rem] border border-[#E8E4E0] bg-white">
-                <div style={{ backgroundColor: '#1C1C1C' }} className="grid grid-cols-6 px-4 py-4 text-center text-[13px] uppercase tracking-[0.18em] text-white">
+                <div className="grid grid-cols-6 px-4 py-4 text-center text-[13px] uppercase tracking-[0.18em] text-white" style={{ backgroundColor: '#1C1C1C' }}>
                   <span className="text-left">Brand</span>
                   <span>Purity</span>
                   <span>No Fillers</span>
@@ -749,7 +749,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="offer" style={{ backgroundColor: '#1C1C1C' }} className="section-padding text-white">
+        <section id="offer" style={{ backgroundColor: '#FFFFFF', borderTop: '2px solid #C0392B' }} className="section-padding">
           <div className="content-shell grid gap-10 lg:grid-cols-[0.95fr_1.05fr]">
             <Reveal>
               <div className="grid gap-4 sm:grid-cols-2">
@@ -762,28 +762,28 @@ const Index = () => {
             </Reveal>
 
             <Reveal delay={70}>
-              <div className="space-y-6 rounded-[1.5rem] border border-white/15 bg-white/5 p-8">
-                <span className="fine-label text-[13px] text-white/60">Offer</span>
+              <div className="space-y-6 rounded-[1.5rem] border border-[#E8E4E0] bg-white p-8">
+                <span className="fine-label text-[13px] text-[#9A9A9A]">Offer</span>
                 <div className="space-y-4">
-                  <h2 className="text-[34px] leading-none sm:text-[48px] text-white">Pure Relief, Starts Here.</h2>
-                  <StarRow className="text-white" dark />
+                  <h2 className="text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">Pure Relief, Starts Here.</h2>
+                  <StarRow className="text-[#3D3D3D]" />
                 </div>
                 <ul className="space-y-3">
                   {trustBullets.map((bullet) => (
-                    <li key={bullet} className="flex items-center gap-3 text-base text-white/60">
+                    <li key={bullet} className="flex items-center gap-3 text-base text-[#3D3D3D]">
                       <Check className="h-4 w-4 text-[#2E8B2E]" />
                       <span>{bullet}</span>
                     </li>
                   ))}
                 </ul>
                 <div className="space-y-2">
-                  <p className="text-6xl font-light leading-none sm:text-7xl text-white">$29.99</p>
-                  <p className="text-lg text-white/60">Or $23.99/month with Subscribe & Save</p>
+                  <p className="text-[56px] font-light leading-none sm:text-7xl text-[#1C1C1C]">$29.99</p>
+                  <p className="text-lg text-[#9A9A9A]">Or $23.99/month with Subscribe & Save</p>
                 </div>
-                <a href="#top" className="inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-[4px] bg-white px-9 py-3 text-[16px] font-medium tracking-[0.04em] text-[#1C1C1C] transition-all duration-200 ease-out hover:bg-white/90">
+                <a href="#top" className={`${primaryButton} w-full`}>
                   Buy Now — Subscribe & Save 20% <MoveRight className="h-4 w-4" />
                 </a>
-                <div className="grid gap-3 border-t border-white/15 pt-5 text-base text-white/60 sm:grid-cols-2 xl:grid-cols-4">
+                <div className="grid gap-3 border-t border-[#E8E4E0] pt-5 text-base text-[#9A9A9A] sm:grid-cols-2 xl:grid-cols-4">
                   {trustStrip.map((item) => {
                     const Icon = item.icon;
                     return (
@@ -794,14 +794,14 @@ const Index = () => {
                     );
                   })}
                 </div>
-                <div className="flex flex-wrap gap-3 border-t border-white/15 pt-5 text-[13px] uppercase tracking-[0.2em] text-white/55">
+                <div className="flex flex-wrap gap-3 border-t border-[#E8E4E0] pt-5 text-[13px] uppercase tracking-[0.2em] text-[#AEAEAE]">
                   {[
                     "Visa",
                     "Mastercard",
                     "AmEx",
                     "PayPal",
                   ].map((payment) => (
-                    <span key={payment} className="rounded-sm border border-white/15 px-3 py-2">
+                    <span key={payment} className="rounded-sm border border-[#E8E4E0] px-3 py-2">
                       {payment}
                     </span>
                   ))}
