@@ -8,6 +8,7 @@ import {
   RotateCcw,
 } from "lucide-react";
 import logo from "@/assets/logo.png";
+import heroImage1 from "@/assets/hero-image-1.png";
 
 
 const navLinks = [
@@ -581,10 +582,12 @@ const Index = () => {
             </div>
 
             <Reveal immediate delay={120} className="relative hidden md:block">
-              <div className="relative min-h-[560px] rounded-t-[16px] bg-[linear-gradient(160deg,#FFF0EE_0%,#F8F5F2_100%)]">
-                <div className="flex min-h-[560px] items-center justify-center p-10 text-center">
-                  <p className="text-[13px] text-[#C0392B]">📸 IMAGE 1 — Model Shot</p>
-                </div>
+              <div className="relative min-h-[560px] overflow-hidden rounded-t-[16px] bg-[linear-gradient(160deg,#FFF0EE_0%,#F8F5F2_100%)]">
+                <img
+                  src={heroImage1}
+                  alt="Woman holding HealthLabs Nutra D-Mannose bottle"
+                  className="h-[560px] w-full rounded-t-[16px] object-cover"
+                />
 
                 <div className="absolute bottom-8 -left-7 rounded-[12px] border border-[#E8E4E0] bg-white px-5 py-4 shadow-[0_8px_32px_rgba(192,57,43,0.08)]">
                   <p className="text-[11px] uppercase tracking-[0.08em] text-[#9A9A9A]">Fast relief in</p>
