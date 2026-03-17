@@ -8,6 +8,7 @@ import {
   RotateCcw,
 } from "lucide-react";
 import logo from "@/assets/logo.png";
+import heroImage1 from "@/assets/hero-image-1.png";
 
 
 const navLinks = [
