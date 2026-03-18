@@ -554,7 +554,7 @@ const Index = () => {
                     href="#offer"
                     className="inline-flex h-14 w-full items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[17px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226] md:w-[260px]"
                   >
-                    Get Relief Today →
+                    Get Relief Now →
                   </a>
                 </div>
               </Reveal>
