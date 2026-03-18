@@ -63,18 +63,18 @@ export default function OfferSection() {
           </h2>
 
           {/* Stars */}
-          <div style={{ marginBottom: 16, display: "flex", alignItems: "center", gap: 8 }}>
+          <div style={{ marginBottom: 10, display: "flex", alignItems: "center", gap: 8 }}>
             <span style={{ color: "#C0392B", fontSize: 15 }}>★★★★★</span>
             <span style={{ fontSize: 13, color: "#9A9A9A" }}>4.9 out of 5 — 2,847 reviews</span>
           </div>
 
           {/* Description */}
-          <p style={{ fontSize: 15, fontFamily: "'DM Sans', sans-serif", color: "#5C5C6E", lineHeight: 1.75, marginBottom: 24 }}>
+          <p style={{ fontSize: 15, fontFamily: "'DM Sans', sans-serif", color: "#5C5C6E", lineHeight: 1.75, marginBottom: 14 }}>
             Pure D-Mannose at the clinical 2,000mg daily dose. No fillers, no sweeteners, no gut disruption. Just the ingredient that works.
           </p>
 
           {/* Benefit Tags */}
-          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 28 }}>
+          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 18 }}>
             {benefitTags.map((tag) => (
               <span
                 key={tag}
@@ -86,7 +86,7 @@ export default function OfferSection() {
           </div>
 
           {/* Package Selector */}
-          <p style={{ fontSize: 13, fontWeight: 500, color: "#1C1C1C", marginBottom: 12 }}>Select your package</p>
+          <p style={{ fontSize: 13, fontWeight: 500, color: "#1C1C1C", marginBottom: 8 }}>Select your package</p>
 
           {packages.map((pkg, i) => (
             <div
@@ -96,11 +96,11 @@ export default function OfferSection() {
                 display: "flex",
                 alignItems: "center",
                 gap: 16,
-                padding: "16px 20px",
+                padding: "12px 16px",
                 border: selectedPkg === i ? "2px solid #C0392B" : "1.5px solid #E8E4E0",
                 borderRadius: 10,
                 cursor: "pointer",
-                marginBottom: 10,
+                marginBottom: 8,
                 transition: "all 0.2s ease",
                 background: selectedPkg === i ? "rgba(192,57,43,0.03)" : "transparent",
               }}
@@ -163,7 +163,7 @@ export default function OfferSection() {
               borderRadius: 4,
               border: "none",
               cursor: "pointer",
-              marginTop: 20,
+              marginTop: 14,
               transition: "all 0.2s ease",
               textDecoration: "none",
             }}
