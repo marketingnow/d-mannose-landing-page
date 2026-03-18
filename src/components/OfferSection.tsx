@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 const mainImages = [
-  "https://healthlabsnutra.com/d-mannose-26/hero-holding-product.jpg",
+  "https://healthlabsnutra.com/d-mannose-26/offer-caps-1.png",
   "https://healthlabsnutra.com/d-mannose-26/product-flatlay-cranberry.jpg",
   "https://healthlabsnutra.com/d-mannose-26/product-flatlay-linen.jpg",
   "https://healthlabsnutra.com/d-mannose-26/product-lifestyle-shelf.jpg",
