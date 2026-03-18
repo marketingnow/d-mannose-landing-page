@@ -644,7 +644,7 @@ const Index = () => {
             <div className="grid gap-6 max-[600px]:grid-cols-1 min-[601px]:max-[900px]:grid-cols-2 min-[901px]:grid-cols-3">
               {[
                 {
-                  image: "https://healthlabsnutra.com/d-mannose-26/condition-uti.jpg",
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-uti.png",
                   title: "Urinary Tract Infections",
                   description: "Around 85–90% of UTIs are caused by E. coli. D-Mannose targets the exact protein E. coli use to latch onto your bladder wall.",
                   tags: ["Burning on urination", "Frequent urge to go", "Pelvic pressure"],
