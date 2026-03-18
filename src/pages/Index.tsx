@@ -635,7 +635,7 @@ const Index = () => {
               <span style={{ fontSize: '48px', fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontStyle: 'italic', color: '#C0392B', textAlign: 'center', display: 'block', marginBottom: '16px', lineHeight: 1.1 }} className="max-[768px]:!text-[36px]">
                 use it for.
               </span>
-              <p style={{ fontSize: '17px', fontFamily: "'DM Sans', sans-serif", color: '#5C5C6E', lineHeight: 1.8, maxWidth: '640px', margin: '0 auto 56px', textAlign: 'center' }}>
+              <p style={{ fontSize: '17px', fontFamily: "'DM Sans', sans-serif", color: '#5C5C6E', lineHeight: 1.8, maxWidth: '640px', margin: '0 auto 56px', textAlign: 'center' }} className="!text-[#5C5C6E]">
                 D-Mannose is a naturally occurring sugar that works by binding to E. coli bacteria in the urinary tract before they can grip your bladder wall. When you urinate, those bacteria flush out with it. Here's where women find it most helpful.
               </p>
             </div>
