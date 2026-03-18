@@ -641,7 +641,7 @@ const Index = () => {
             </div>
 
             {/* Card Grid */}
-            <div className="grid gap-6 max-[600px]:grid-cols-1 min-[601px]:max-[900px]:grid-cols-2 min-[901px]:grid-cols-3">
+            <div className="grid gap-6 max-[600px]:grid-cols-1 min-[601px]:max-[900px]:grid-cols-2 min-[901px]:grid-cols-3" style={{ alignItems: 'stretch' }}>
               {[
                 {
                   image: "https://healthlabsnutra.com/d-mannose-26/condition-uti.png",
