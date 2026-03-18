@@ -688,7 +688,7 @@ const Index = () => {
               ].map((card, index) => (
                 <Reveal key={card.title} delay={index * 70}>
                   <article
-                    className="overflow-hidden rounded-[14px] border border-[#E8E4E0] bg-white transition-all duration-[250ms] ease-out hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(192,57,43,0.08)]"
+                    className="flex h-full flex-col overflow-hidden rounded-[14px] border border-[#E8E4E0] bg-white transition-all duration-[250ms] ease-out hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(192,57,43,0.08)]"
                   >
                     {/* Image Area */}
                     <div
