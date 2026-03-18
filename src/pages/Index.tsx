@@ -658,7 +658,7 @@ const Index = () => {
                   isIllustration: false,
                 },
                 {
-                  image: "https://healthlabsnutra.com/d-mannose-26/condition-bladder.jpg",
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-bladder.png",
                   title: "Bladder Discomfort & Cystitis",
                   description: "Bladder inflammation causing urgency, burning, and pelvic pain. D-Mannose reduces symptom scores and supports bladder lining integrity.",
                   tags: ["Bladder urgency", "Suprapubic pain", "Incomplete emptying"],
