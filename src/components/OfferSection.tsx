@@ -13,7 +13,6 @@ const packages = [
 const benefitTags = ["✓ Clinically Dosed", "✓ No Fillers", "✓ Vegan", "✓ Lab Tested"];
 
 export default function OfferSection() {
-  const [activeImage, setActiveImage] = useState(mainImages[0]);
   const [selectedPkg, setSelectedPkg] = useState(0);
 
   return (
