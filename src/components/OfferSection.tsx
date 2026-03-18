@@ -74,7 +74,7 @@ export default function OfferSection() {
           </p>
 
           {/* Benefit Tags */}
-          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 28 }}>
+          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 18 }}>
             {benefitTags.map((tag) => (
               <span
                 key={tag}
