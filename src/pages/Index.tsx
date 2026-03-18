@@ -672,7 +672,7 @@ const Index = () => {
                   isIllustration: true,
                 },
                 {
-                  image: "https://healthlabsnutra.com/d-mannose-26/condition-sex.jpg",
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-sex.png",
                   title: "UTI After Sex",
                   description: "Sexual activity is one of the most common UTI triggers. Many women take D-Mannose before and after intercourse as a simple preventive flush.",
                   tags: ["Post-intercourse UTIs", "Preventive routine", "No antibiotics needed"],
