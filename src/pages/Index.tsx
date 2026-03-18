@@ -55,16 +55,15 @@ const testimonials = [
   },
 ];
 const features = [
-  "Pure D-Mannose",
-  "Easy-dissolve powder",
-  "Vegan & non-GMO",
-  "Sugar-free",
-  "30-day supply",
-  "No pills",
-  "Clinically studied",
-  "Eco packaging",
+  "2,000mg Per Serving",
+  "Pure D-Mannose. Nothing Else.",
+  "Non-GMO Sourced",
+  "Third-Party Lab Tested",
+  "Works With Your Body",
+  "Doctor Acknowledged",
+  "Easy Daily Use",
+  "180-Day Money Back",
 ];
-
 
 const reviewCards = [
   {
