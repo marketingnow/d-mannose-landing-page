@@ -626,9 +626,9 @@ const Index = () => {
                   key={url}
                   src={url}
                   alt=""
-                  style={{ height: '22px', width: 'auto', display: 'block', flexShrink: 0, filter: 'brightness(0) invert(1) opacity(0.75)', transition: 'opacity 0.2s ease' }}
+                  style={{ height: '22px', width: 'auto', display: 'block', flexShrink: 0, filter: 'brightness(0) invert(1) opacity(0.9)', transition: 'opacity 0.2s ease' }}
                   onMouseEnter={(e) => { (e.currentTarget as HTMLImageElement).style.filter = 'brightness(0) invert(1) opacity(1)'; }}
-                  onMouseLeave={(e) => { (e.currentTarget as HTMLImageElement).style.filter = 'brightness(0) invert(1) opacity(0.75)'; }}
+                  onMouseLeave={(e) => { (e.currentTarget as HTMLImageElement).style.filter = 'brightness(0) invert(1) opacity(0.9)'; }}
                 />
               ))}
             </div>
