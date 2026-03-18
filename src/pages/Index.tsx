@@ -1167,7 +1167,7 @@ const Index = () => {
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
-                <span className="fine-label text-[13px]">Reviews & FAQ</span>
+                <span className="fine-label text-[13px]">Reviews</span>
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
                   <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Real Women. Real Results. Real Relief.</h2>
