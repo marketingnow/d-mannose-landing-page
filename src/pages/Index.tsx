@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import logo from "@/assets/logo.png";
 import heroImage1 from "@/assets/hero-image-1.png";
+import OfferSection from "@/components/OfferSection";
 
 
 const navLinks = [
