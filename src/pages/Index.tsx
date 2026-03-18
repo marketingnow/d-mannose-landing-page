@@ -84,27 +84,26 @@ const reviewCards = [
 ];
 const faqs = [
   {
-    question: "How much should I take?",
-    answer: "Mix one teaspoon into water once daily, or follow your practitioner’s guidance for short-term support.",
+    question: "How is D-Mannose different from cranberry supplements?",
+    answer: "Cranberry works by making the bladder environment more acidic — it's indirect and inconsistent. D-Mannose works by physically binding to E. coli (the bacteria behind 90% of UTIs) and flushing it out. It's a more direct mechanism, which is why the research on it is stronger.",
   },
   {
-    question: "How soon will I feel relief?",
-    answer: "Many women report feeling a difference within 24–48 hours, though individual timing can vary.",
+    question: "Can I take this if I'm currently on antibiotics?",
+    answer: "Yes. D-Mannose doesn't interfere with antibiotics. Many women take both during an active infection and then continue D-Mannose alone for prevention.",
   },
   {
-    question: "Is it safe to use long-term?",
-    answer: "D-Mannose is commonly used as part of a consistent routine, but long-term use should always align with your healthcare professional’s advice.",
+    question: "How long until I see results?",
+    answer: "During an active UTI, most women notice improvement within 24-48 hours. For prevention, give it 30 days of consistent daily use to feel confident in the protection.",
   },
   {
-    question: "Can I take it while pregnant?",
-    answer: "If you are pregnant or trying to conceive, check with your physician before adding any supplement to your routine.",
+    question: "Is this safe for long-term use?",
+    answer: "D-Mannose is a naturally occurring sugar found in many fruits. It's considered safe for long-term daily use and doesn't carry the risks associated with long-term antibiotic use.",
   },
   {
-    question: "Does it have any taste?",
-    answer: "It has a very light, naturally sweet taste that disappears easily when mixed into water.",
+    question: "What if it doesn't work for me?",
+    answer: "You're covered by our 180-day money back guarantee — the longest in the industry. If you don't break the cycle, you get every penny back. No hoops, no hassle.",
   },
 ];
-
 const pressLogos = ["Mindbodygreen", "Healthline", "Well + Good", "Forbes Health", "Byrdie"];
 const trustBullets = ["100% pure D-mannose", "Zero fillers or binders", "Fast dissolve for easy daily use"];
 const trustStrip = [
