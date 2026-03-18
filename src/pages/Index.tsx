@@ -898,11 +898,7 @@ const Index = () => {
               <Reveal delay={70}>
                 <div className="min-h-[260px] rounded-[12px] border border-[#E8E4E0] bg-[hsl(var(--after-panel))] p-8 border-t-[3px] border-t-[#C0392B]">
                   <span className="fine-label text-[11px] tracking-[0.12em] text-[#2E8B2E]">After</span>
-                  <PlaceholderMedia
-                    label="[IMAGE 7B — After: bright kitchen, golden light]"
-                    tone="sage"
-                    className="mt-4 aspect-[4/3]"
-                  />
+                  <img src="https://healthlabsnutra.com/d-mannose-26/after-1.png" alt="After" className="mt-4" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top', minHeight: '260px', borderRadius: '8px' }} />
                   <p className="mt-4 text-base text-[#3D3D3D]">Clear-headed, comfortable, and back to the routine that feels like you.</p>
                 </div>
               </Reveal>
