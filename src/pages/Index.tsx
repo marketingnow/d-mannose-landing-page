@@ -528,34 +528,28 @@ const Index = () => {
       </header>
 
       <main>
-        <section className="w-full overflow-hidden bg-background pt-[100px] pb-[60px] md:pt-[140px] md:pb-[80px]">
-          <div className="content-shell grid items-center gap-[60px] md:grid-cols-[52%_48%]">
+        <section className="w-full bg-white pt-[100px] pb-[60px] md:pt-[140px] md:pb-[48px]">
+          <div className="content-shell grid items-center gap-14 md:grid-cols-[52%_48%]" style={{ gap: '56px' }}>
             <div>
               <Reveal immediate delay={0}>
-                <div className="mb-5 inline-flex items-center gap-2 rounded-[20px] border border-[#C0392B] bg-[#FDECEA] px-4 py-[6px]">
-                  <span className="h-2 w-2 rounded-full bg-[#C0392B]" aria-hidden="true" />
-                  <span className="text-[13px] font-medium text-[#C0392B]">Trusted by 50,000+ Women</span>
+                <div className="mb-5 inline-flex items-center gap-[10px]">
+                  <span className="text-[18px] tracking-[2px] text-[#C0392B]">★★★★★</span>
+                  <span className="text-[14px] text-[#9A9A9A]" style={{ fontFamily: "'DM Sans', sans-serif" }}>4.9 out of 5 — 2,847 verified reviews</span>
                 </div>
               </Reveal>
 
               <Reveal immediate delay={80}>
-                <div className="mb-6 inline-flex flex-wrap items-center gap-[10px]">
-                  <span className="text-[18px] tracking-[0.111em] text-[#C0392B]">★★★★★</span>
-                  <span className="text-[14px] text-[#9A9A9A]">4.9 out of 5 — 2,847 verified reviews</span>
-                </div>
+                <h1 className="mb-5 text-[40px] font-medium leading-[1.1] text-[#1C1C1C] md:text-[64px]" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
+                  Pure Relief,
+                  <br />
+                  <span className="italic text-[#C0392B]">Naturally Sourced.</span>
+                </h1>
               </Reveal>
 
               <Reveal immediate delay={160}>
-                <div className="mb-5">
-                  <h1 className="mb-5 text-[40px] font-medium leading-[1.1] text-[#1C1C1C] md:text-[64px]">
-                    Pure Relief,
-                    <br />
-                    <span className="italic text-[#C0392B]">Naturally Sourced.</span>
-                  </h1>
-                  <p className="max-w-[460px] text-[16px] leading-[1.85] text-[#5C5C6E] md:text-[18px]">
-                    Plant-based urinary tract support — clinically studied, antibiotic-free, and gentle on your gut. Trusted by women who are done with the cycle of recurring UTIs and endless prescriptions.
-                  </p>
-                </div>
+                <p className="mb-9 max-w-[460px] text-[16px] leading-[1.85] text-[#5C5C6E] md:text-[18px]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
+                  Plant-based urinary tract support — clinically studied, antibiotic-free, and gentle on your gut. Trusted by women who are done with the cycle of recurring UTIs and endless prescriptions.
+                </p>
               </Reveal>
 
               <Reveal immediate delay={240}>
@@ -570,7 +564,7 @@ const Index = () => {
               </Reveal>
 
               <Reveal immediate delay={320}>
-                <div className="flex flex-wrap items-center gap-[6px] text-[13px] text-[#9A9A9A]">
+                <div className="flex flex-wrap items-center gap-2 text-[13px] text-[#AEAEAE]">
                   <span className="text-[#2E8B2E]">✓</span>
                   <span>Free shipping over $40</span>
                   <span>·</span>
@@ -582,17 +576,34 @@ const Index = () => {
             </div>
 
             <Reveal immediate delay={120} className="relative hidden md:block">
-              <div className="relative min-h-[560px] overflow-hidden rounded-t-[16px] bg-[linear-gradient(160deg,#FFF0EE_0%,#F8F5F2_100%)]">
+              <div className="relative min-h-[580px] overflow-visible rounded-t-[16px] bg-[linear-gradient(160deg,#FFF0EE_0%,#F8F5F2_100%)] flex items-end justify-center">
                 <img
                   src={heroImage1}
                   alt="Woman holding HealthLabs Nutra D-Mannose bottle"
-                  className="h-[560px] w-full rounded-t-[16px] object-cover"
+                  className="min-h-[580px] w-full rounded-t-[16px] object-cover object-[center_top]"
                 />
 
-                <div className="absolute bottom-8 -left-7 rounded-[12px] border border-[#E8E4E0] bg-white px-5 py-4 shadow-[0_8px_32px_rgba(192,57,43,0.08)]">
-                  <p className="text-[11px] uppercase tracking-[0.08em] text-[#9A9A9A]">Fast relief in</p>
-                  <p className="mt-2 text-[26px] font-medium leading-none text-[#1C1C1C]">24–48hrs</p>
-                  <p className="mt-3 text-[12px] text-[#2E8B2E]">✓ Clinically studied</p>
+                <div
+                  className="absolute z-10"
+                  style={{
+                    bottom: '-24px',
+                    left: '-28px',
+                    width: '288px',
+                    background: '#FFFFFF',
+                    border: '1px solid #E0E0E0',
+                    borderRadius: '12px',
+                    padding: '18px 20px',
+                    boxShadow: '0 8px 28px rgba(0,0,0,0.07)',
+                  }}
+                >
+                  <span className="mb-2 block text-[13px] tracking-[2px] text-[#C0392B]">★★★★★</span>
+                  <p className="mb-[10px] text-[14px] italic leading-[1.6] text-[#1C1C1C]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
+                    "I haven't had a single UTI in six months. Absolutely life changing."
+                  </p>
+                  <div className="flex items-center gap-[6px]">
+                    <span className="inline-block h-[7px] w-[7px] rounded-full bg-[#2E8B2E]" />
+                    <span className="text-[12px] text-[#9A9A9A]" style={{ fontFamily: "'DM Sans', sans-serif" }}>Sarah M. — Verified Purchase</span>
+                  </div>
                 </div>
               </div>
             </Reveal>
