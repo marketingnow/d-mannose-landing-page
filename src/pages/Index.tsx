@@ -971,7 +971,7 @@ const Index = () => {
                 <span className="fine-label text-[13px]">Ingredients & features</span>
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
-                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Everything you need. Nothing you don't.</h2>
+                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">What Makes Ours Different</h2>
                   <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">Pure, unfussy support built around one ingredient women actually want to take every day.</p>
                 </div>
               </div>
