@@ -3,8 +3,6 @@ import { useState } from "react";
 const productImage = "https://healthlabsnutra.com/d-mannose-26/offer-caps-1.png";
 
 const packages = [
-
-const packages = [
   { name: "1 Bottle — 60 Day Supply", perBottle: "$29.99 per bottle", total: "$29.99", badges: [] },
   { name: "3 Bottles — 180 Day Supply", perBottle: "$23.33 per bottle", total: "$69.99", badges: [{ label: "Free Shipping", bg: "#2E8B2E" }] },
   { name: "6 Bottles — 360 Day Supply", perBottle: "$19.99 per bottle", total: "$119.99", badges: [{ label: "Free Shipping", bg: "#2E8B2E" }, { label: "Best Value", bg: "#C0392B" }] },
