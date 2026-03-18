@@ -1094,58 +1094,68 @@ const Index = () => {
             </Reveal>
 
             <Reveal delay={90}>
-              <div className="mt-12 flex flex-col gap-6 md:flex-row md:justify-center">
-                <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6 md:max-w-[320px]">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[hsl(var(--brand-red-tint))]">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C0392B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M10 3v4.5L5.5 17a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 7.5V3" />
-                      <path d="M9 3h6" />
-                      <path d="M8.5 14h7" />
-                    </svg>
+              <div className="mt-12 grid gap-8 lg:grid-cols-[1fr_1fr]">
+                <div className="flex flex-col gap-6">
+                  <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[hsl(var(--brand-red-tint))]">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C0392B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M10 3v4.5L5.5 17a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 7.5V3" />
+                        <path d="M9 3h6" />
+                        <path d="M8.5 14h7" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p className="text-[15px] font-semibold text-[#1C1C1C]">3rd Party Lab Tested</p>
+                      <p className="mt-1 text-[13px] text-[#9A9A9A]">Every batch certified for purity and potency</p>
+                    </div>
                   </div>
-                  <div>
-                    <p className="text-[15px] font-semibold text-[#1C1C1C]">3rd Party Lab Tested</p>
-                    <p className="mt-1 text-[13px] text-[#9A9A9A]">Every batch certified for purity and potency</p>
+                  <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[hsl(var(--brand-red-tint))]">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C0392B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M6 14c0-5.5 4.5-8 12-8-0.2 6.8-3.7 11-9.2 11C7.1 17 6 15.9 6 14Z" />
+                        <path d="M8 16c2.2-2.3 4.8-4.3 8-6" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p className="text-[15px] font-semibold text-[#1C1C1C]">100% Plant-Based</p>
+                      <p className="mt-1 text-[13px] text-[#9A9A9A]">Vegan, non-GMO, no animal derivatives</p>
+                    </div>
+                  </div>
+                  <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#EDF5ED]">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E8B2E" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                        <circle cx="8" cy="9" r="2" />
+                        <circle cx="16" cy="9" r="2" />
+                        <circle cx="12" cy="7.5" r="2" />
+                        <path d="M4.8 17c.7-1.8 1.9-2.8 3.2-2.8 1 0 1.8.3 2.5 1" />
+                        <path d="M13.5 15.2c.7-.7 1.6-1 2.5-1 1.3 0 2.5 1 3.2 2.8" />
+                        <path d="M9 17c.8-2.2 2-3.2 3-3.2s2.2 1 3 3.2" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p className="text-[15px] font-semibold text-[#1C1C1C]">50,000+ Customers</p>
+                      <p className="mt-1 text-[13px] text-[#9A9A9A]">4.9 average rating across 2,847 reviews</p>
+                    </div>
                   </div>
                 </div>
-                <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6 md:max-w-[320px]">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[hsl(var(--brand-red-tint))]">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C0392B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M6 14c0-5.5 4.5-8 12-8-0.2 6.8-3.7 11-9.2 11C7.1 17 6 15.9 6 14Z" />
-                      <path d="M8 16c2.2-2.3 4.8-4.3 8-6" />
-                    </svg>
-                  </div>
-                  <div>
-                    <p className="text-[15px] font-semibold text-[#1C1C1C]">100% Plant-Based</p>
-                    <p className="mt-1 text-[13px] text-[#9A9A9A]">Vegan, non-GMO, no animal derivatives</p>
-                  </div>
-                </div>
-                <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6 md:max-w-[320px]">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#EDF5ED]">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E8B2E" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                      <circle cx="8" cy="9" r="2" />
-                      <circle cx="16" cy="9" r="2" />
-                      <circle cx="12" cy="7.5" r="2" />
-                      <path d="M4.8 17c.7-1.8 1.9-2.8 3.2-2.8 1 0 1.8.3 2.5 1" />
-                      <path d="M13.5 15.2c.7-.7 1.6-1 2.5-1 1.3 0 2.5 1 3.2 2.8" />
-                      <path d="M9 17c.8-2.2 2-3.2 3-3.2s2.2 1 3 3.2" />
-                    </svg>
-                  </div>
-                  <div>
-                    <p className="text-[15px] font-semibold text-[#1C1C1C]">50,000+ Customers</p>
-                    <p className="mt-1 text-[13px] text-[#9A9A9A]">4.9 average rating across 2,847 reviews</p>
-                  </div>
-                </div>
-              </div>
 
-              <div className="mt-10 text-center">
-                <a
-                  href="#offer"
-                  className="inline-flex h-[52px] w-[240px] items-center justify-center rounded-[4px] bg-primary text-[16px] font-medium tracking-[0.04em] text-primary-foreground transition-all duration-200 hover:-translate-y-[1px] hover:bg-[hsl(var(--brand-red-dark))]"
-                >
-                  Get Relief Today →
-                </a>
-                <p className="mt-3 text-center text-[13px] text-[#AEAEAE]">Free shipping over $40 · 30-day guarantee</p>
+                <div className="flex flex-col justify-center rounded-[12px] border border-[#E8E4E0] bg-white p-8">
+                  <h3 className="text-[26px] font-medium leading-[1.2] text-[#1C1C1C]" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
+                    Stop Managing UTIs. Start Preventing Them.
+                  </h3>
+                  <p className="mt-4 text-[15px] leading-[1.75] text-[#5C5C6E]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
+                    Antibiotics treat the infection in front of you. D-Mannose stops the next one from starting. That's the difference between managing a cycle and actually breaking it.
+                  </p>
+                  <div className="mt-6">
+                    <a
+                      href="#offer"
+                      className="inline-flex h-[52px] w-[240px] items-center justify-center rounded-[4px] bg-primary text-[16px] font-medium tracking-[0.04em] text-primary-foreground transition-all duration-200 hover:-translate-y-[1px] hover:bg-[hsl(var(--brand-red-dark))]"
+                    >
+                      Get Relief Now →
+                    </a>
+                    <p className="mt-3 text-[13px] text-[#AEAEAE]">Free shipping on 3+ bottles · 180-day guarantee</p>
+                  </div>
+                </div>
               </div>
             </Reveal>
           </div>
