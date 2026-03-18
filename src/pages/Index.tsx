@@ -901,7 +901,7 @@ const Index = () => {
                 <div style={{ display: 'flex', flexDirection: 'column', borderLeft: '1px solid #E8E4E0' }}>
                   <img src="https://healthlabsnutra.com/d-mannose-26/after-1.png" alt="After" style={{ width: '100%', flex: 1, objectFit: 'cover', objectPosition: 'center center', minHeight: '260px', display: 'block' }} />
                   <div className="px-5 py-4">
-                    <p className="text-base text-[#3D3D3D]">Clear-headed, comfortable, and back to the routine that feels like you.</p>
+                    <p className="text-base text-[#3D3D3D]">Months without a single UTI. No antibiotics. No side effects. Back to normal — date nights, travel, workouts — without the anxiety of 'what if it comes back.'</p>
                   </div>
                 </div>
               </div>
