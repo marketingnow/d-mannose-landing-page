@@ -933,7 +933,7 @@ const Index = () => {
                 <span className="fine-label text-[13px]">Social proof</span>
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
-                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Real women. Real relief.</h2>
+                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">50,000+ Women Have Finally Broken The Cycle</h2>
                   <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">Thousands of women trust this formula when they want something gentle, fast, and easy to keep consistent.</p>
                 </div>
               </div>
