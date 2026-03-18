@@ -610,10 +610,11 @@ const Index = () => {
           </div>
         </section>
 
-        <section style={{ backgroundColor: '#F8F5F2', borderTop: '1px solid #E8E4E0', borderBottom: '1px solid #E8E4E0' }} className="w-full py-5">
-          <div className="content-shell flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-            <p className="border-r border-[#E8E4E0] pr-6 font-body text-[11px] uppercase tracking-[0.12em] text-[#9A9A9A]">As Featured In</p>
-            <div className="flex flex-wrap items-center gap-x-12 gap-y-2" style={{ padding: '0 48px' }}>
+        <section style={{ backgroundColor: '#C0392B', width: '100%', padding: '24px 40px', minHeight: '72px' }}>
+          <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'flex', alignItems: 'center', flexDirection: 'row', flexWrap: 'nowrap', gap: 0 }}>
+            <p style={{ fontSize: '10px', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'rgba(255,255,255,0.6)', whiteSpace: 'nowrap', flexShrink: 0, marginRight: '28px', fontFamily: "'DM Sans', sans-serif" }}>As Featured In</p>
+            <div style={{ display: 'block', width: '1px', height: '28px', background: 'rgba(255,255,255,0.25)', flexShrink: 0, marginRight: '40px' }} />
+            <div style={{ display: 'flex', alignItems: 'center', flexDirection: 'row', flexWrap: 'nowrap', gap: '40px', flex: 1 }}>
               {[
                 'https://healthlabsnutra.com/d-mannose-26/Womens-Health.png',
                 'https://healthlabsnutra.com/d-mannose-26/Cosmopolitan.png',
@@ -625,10 +626,9 @@ const Index = () => {
                   key={url}
                   src={url}
                   alt=""
-                  className="block transition-opacity duration-200"
-                  style={{ height: '28px', width: 'auto', objectFit: 'contain', filter: 'grayscale(100%) brightness(0) opacity(0.45)' }}
-                  onMouseEnter={(e) => { (e.currentTarget as HTMLImageElement).style.filter = 'grayscale(100%) brightness(0) opacity(0.75)'; }}
-                  onMouseLeave={(e) => { (e.currentTarget as HTMLImageElement).style.filter = 'grayscale(100%) brightness(0) opacity(0.45)'; }}
+                  style={{ height: '22px', width: 'auto', display: 'block', flexShrink: 0, filter: 'brightness(0) invert(1) opacity(0.75)', transition: 'opacity 0.2s ease' }}
+                  onMouseEnter={(e) => { (e.currentTarget as HTMLImageElement).style.filter = 'brightness(0) invert(1) opacity(1)'; }}
+                  onMouseLeave={(e) => { (e.currentTarget as HTMLImageElement).style.filter = 'brightness(0) invert(1) opacity(0.75)'; }}
                 />
               ))}
             </div>
