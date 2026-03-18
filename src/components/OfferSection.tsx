@@ -1,13 +1,6 @@
 import { useState } from "react";
 
-const mainImages = [
-  "https://healthlabsnutra.com/d-mannose-26/offer-caps-1.png",
-  "https://healthlabsnutra.com/d-mannose-26/product-flatlay-cranberry.jpg",
-  "https://healthlabsnutra.com/d-mannose-26/product-flatlay-linen.jpg",
-  "https://healthlabsnutra.com/d-mannose-26/product-lifestyle-shelf.jpg",
-];
-
-const thumbnails = mainImages.slice(1);
+const productImage = "https://healthlabsnutra.com/d-mannose-26/offer-caps-1.png";
 
 const packages = [
   { name: "1 Bottle — 60 Day Supply", perBottle: "$29.99 per bottle", total: "$29.99", badges: [] },
@@ -18,7 +11,6 @@ const packages = [
 const benefitTags = ["✓ Clinically Dosed", "✓ No Fillers", "✓ Vegan", "✓ Lab Tested"];
 
 export default function OfferSection() {
-  const [activeImage, setActiveImage] = useState(mainImages[0]);
   const [selectedPkg, setSelectedPkg] = useState(0);
 
   return (
@@ -41,27 +33,20 @@ export default function OfferSection() {
         {/* LEFT — Images */}
         <div className="offer-images">
           <img
-            src={activeImage}
+            src={productImage}
             alt="Product"
-            style={{ width: "100%", borderRadius: 16, objectFit: "cover", display: "block" }}
+            style={{ width: "100%", minHeight: 560, borderRadius: 16, objectFit: "cover", objectPosition: "center", display: "block" }}
           />
-          <div style={{ display: "flex", gap: 10, marginTop: 12 }}>
-            {thumbnails.map((src) => (
-              <img
-                key={src}
-                src={src}
-                alt="Thumbnail"
-                onClick={() => setActiveImage(src)}
-                style={{
-                  width: "30%",
-                  borderRadius: 10,
-                  objectFit: "cover",
-                  cursor: "pointer",
-                  border: activeImage === src ? "2px solid #C0392B" : "2px solid transparent",
-                  display: "block",
-                }}
-              />
-            ))}
+          {/* Testimonial Card */}
+          <div style={{ background: "#FFFFFF", border: "1px solid #E8E4E0", borderRadius: 12, padding: "20px 22px", marginTop: 16 }}>
+            <div style={{ color: "#C0392B", fontSize: 13, marginBottom: 8 }}>★★★★★</div>
+            <p style={{ fontSize: 14, fontFamily: "'DM Sans', sans-serif", fontStyle: "italic", color: "#1C1C1C", lineHeight: 1.6, marginBottom: 10 }}>
+              "I haven't had a single UTI in six months. I take it every morning and it has completely changed my life."
+            </p>
+            <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
+              <div style={{ width: 7, height: 7, borderRadius: "50%", background: "#2E8B2E" }} />
+              <span style={{ fontSize: 12, color: "#9A9A9A" }}>Sarah M. — Verified Purchase</span>
+            </div>
           </div>
         </div>
 
