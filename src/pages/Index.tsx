@@ -67,22 +67,21 @@ const features = [
 
 const reviewCards = [
   {
-    name: "Jenna M.",
-    date: "March 2, 2026",
-    text: "I noticed a difference within two days. The powder dissolves instantly and actually makes me feel in control again.",
+    name: "Diana R. — Verified Purchase",
+    date: "",
+    text: "I've spent thousands on doctor visits, urgent care, and prescriptions over the last three years. This bottle costs less than one urgent care copay. I'm mad it took me this long to find it.",
   },
   {
-    name: "Rachel T.",
-    date: "February 18, 2026",
-    text: "Beautiful packaging, but more importantly it works. I love that there are no fillers or giant capsules.",
+    name: "Ashley W. — Verified Purchase",
+    date: "",
+    text: "I started taking D-Mannose before and after intimacy like I read to do. No infections in 7 months. Genuinely life changing.",
   },
   {
-    name: "Camila R.",
-    date: "January 27, 2026",
-    text: "I subscribed after one jar. It is now a permanent part of my travel and morning routine.",
+    name: "Monica L. — Verified Purchase",
+    date: "",
+    text: "I was on a low-dose antibiotic EVERY DAY for a year as 'prevention.' My gut was a mess. My doctor finally suggested I try D-Mannose instead. I haven't touched an antibiotic in 5 months. My digestion is better. My energy is better. I feel like myself again.",
   },
 ];
-
 const faqs = [
   {
     question: "How much should I take?",
