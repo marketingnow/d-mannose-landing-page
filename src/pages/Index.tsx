@@ -621,93 +621,158 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="conditions" className="w-full bg-background section-padding">
-          <div className="content-shell">
-            <Reveal>
-              <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
-                <span className="text-[13px] uppercase tracking-[0.28em] text-[#C0392B]">Conditions it supports</span>
-                <BotanicalDivider className="mx-auto max-w-40" />
-                <div className="space-y-4">
-                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">
-                    Six conditions women
-                    <br />
-                    <span className="italic text-[#C0392B]">use it for.</span>
-                  </h2>
-                  <p className="mx-auto max-w-[700px] text-lg leading-[1.85] text-[#3D3D3D]">
-                    D-Mannose is a naturally occurring sugar — found in cranberries, apples, and your own body — that works by binding to E. coli bacteria in the urinary tract before they can grip your bladder wall. When you urinate, those bacteria flush out with it. Here's where women find it most helpful.
-                  </p>
-                </div>
-              </div>
-            </Reveal>
+        <section id="conditions" className="w-full" style={{ background: '#FFFFFF', padding: '100px 0' }}>
+          <div style={{ maxWidth: '1100px', margin: '0 auto', padding: '0 40px' }} className="max-[768px]:!px-6 max-[768px]:!py-16">
+            {/* Section Header */}
+            <div className="text-center">
+              <span style={{ fontSize: '12px', fontFamily: "'DM Sans', sans-serif", textTransform: 'uppercase', letterSpacing: '0.12em', color: '#9A9A9A', display: 'block', marginBottom: '12px' }}>
+                Conditions it supports
+              </span>
+              <BotanicalDivider className="mx-auto max-w-40" />
+              <h2 style={{ fontSize: '48px', fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, color: '#1C1C1C', textAlign: 'center', display: 'block', lineHeight: 1.1, marginTop: '20px' }} className="max-[768px]:!text-[36px]">
+                Six conditions women
+              </h2>
+              <span style={{ fontSize: '48px', fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontStyle: 'italic', color: '#C0392B', textAlign: 'center', display: 'block', marginBottom: '16px', lineHeight: 1.1 }} className="max-[768px]:!text-[36px]">
+                use it for.
+              </span>
+              <p style={{ fontSize: '17px', fontFamily: "'DM Sans', sans-serif", color: '#5C5C6E', lineHeight: 1.8, maxWidth: '640px', margin: '0 auto 56px', textAlign: 'center' }}>
+                D-Mannose is a naturally occurring sugar that works by binding to E. coli bacteria in the urinary tract before they can grip your bladder wall. When you urinate, those bacteria flush out with it. Here's where women find it most helpful.
+              </p>
+            </div>
 
-            <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            {/* Card Grid */}
+            <div className="grid gap-6 max-[600px]:grid-cols-1 min-[601px]:max-[900px]:grid-cols-2 min-[901px]:grid-cols-3">
               {[
                 {
-                  icon: DropletPlusIcon,
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-uti.jpg",
                   title: "Urinary Tract Infections",
-                  body: "Around 85–90% of UTIs are caused by E. coli. D-Mannose targets the exact protein — FimH — that E. coli use to latch onto your bladder wall. The bacteria bind to D-Mannose instead, get carried into the urine, and flush out naturally. It supports both active UTI recovery and prevention of new ones.",
-                  tags: ["Burning on urination", "Frequent urge to go", "Cloudy or dark urine", "Pelvic pressure"],
+                  description: "Around 85–90% of UTIs are caused by E. coli. D-Mannose targets the exact protein E. coli use to latch onto your bladder wall.",
+                  tags: ["Burning on urination", "Frequent urge to go", "Pelvic pressure"],
+                  isIllustration: false,
                 },
                 {
-                  icon: CycleIcon,
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-recurrent.jpg",
                   title: "Recurrent UTIs",
-                  body: "If you get 2+ UTIs in six months or 3+ in a year, you're not alone — 40% of women experience a repeat within six months of their first. Multiple clinical trials show D-Mannose taken daily significantly reduces recurrence, with results comparable to low-dose antibiotic prophylaxis — without the resistance risk or gut disruption.",
-                  tags: ["Repeat infections", "Antibiotic resistance worry", "Gut microbiome disruption"],
+                  description: "40% of women experience a repeat UTI within six months. D-Mannose taken daily significantly reduces recurrence without resistance risk.",
+                  tags: ["Repeat infections", "Antibiotic resistance", "Gut disruption"],
+                  isIllustration: false,
                 },
                 {
-                  icon: BladderIcon,
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-bladder.jpg",
                   title: "Bladder Discomfort & Cystitis",
-                  body: "Acute cystitis — bladder inflammation with urgency, burning, and pelvic pain — disrupts life fast. Research shows D-Mannose significantly reduces cystitis symptom scores. It also supports the bladder lining structurally, stimulating collagen and proteoglycan production — the materials your bladder wall is built from.",
-                  tags: ["Bladder urgency", "Suprapubic pain", "Incomplete emptying", "Frequency"],
+                  description: "Bladder inflammation causing urgency, burning, and pelvic pain. D-Mannose reduces symptom scores and supports bladder lining integrity.",
+                  tags: ["Bladder urgency", "Suprapubic pain", "Incomplete emptying"],
+                  isIllustration: false,
                 },
                 {
-                  icon: FlowerIcon,
-                  title: "Vaginal & Urethral Bacteria",
-                  body: "The same E. coli strains that cause UTIs can colonise vaginal mucus, where they lie dormant and re-enter the urinary tract — a key reason UTIs keep recurring. Research confirms E. coli bind to D-Mannose in vaginal tissue the same way they do in the bladder, disrupting this cycle at the source.",
-                  tags: ["Bacterial colonisation", "Recurring vaginal symptoms", "Post-antibiotic rebalancing"],
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-vaginal.png",
+                  title: "Down There Discomfort",
+                  description: "E. coli colonise vaginal tissue and re-enter the urinary tract — a key reason UTIs keep recurring. D-Mannose disrupts this cycle at the source.",
+                  tags: ["Bacterial colonisation", "Recurring symptoms", "Vaginal bacteria"],
+                  isIllustration: true,
                 },
                 {
-                  icon: HeartShieldIcon,
-                  title: "Honeymoon Cystitis",
-                  body: "Sexual activity is one of the most common UTI triggers — bacteria transfer easily to the urethra during sex. Many women take D-Mannose before and after intercourse as a proactive flush. A simple, antibiotic-free option that many gynaecologists and urologists now recommend for this exact pattern.",
-                  tags: ["Post-intercourse UTIs", "Frequent sexual activity", "Preventive routine"],
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-sex.jpg",
+                  title: "UTI After Sex",
+                  description: "Sexual activity is one of the most common UTI triggers. Many women take D-Mannose before and after intercourse as a simple preventive flush.",
+                  tags: ["Post-intercourse UTIs", "Preventive routine", "No antibiotics needed"],
+                  isIllustration: false,
                 },
                 {
-                  icon: MoonStarIcon,
-                  title: "Perimenopause & Menopause",
-                  body: "Declining oestrogen thins the urethral and vaginal lining, making bacterial adhesion far easier — which is why UTIs spike dramatically during and after menopause. D-Mannose works independently of hormonal changes and complements vaginal oestrogen therapy and HRT well.",
-                  tags: ["Menopause-related UTIs", "Thinning urethral tissue", "Works alongside HRT"],
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-menopause.jpg",
+                  title: "Menopause & UTIs",
+                  description: "Declining oestrogen thins the urethral lining, making bacterial adhesion easier. D-Mannose works independently of hormonal changes.",
+                  tags: ["Menopause-related UTIs", "Nighttime urgency", "Works alongside HRT"],
+                  isIllustration: false,
                 },
-              ].map((item, index) => {
-                const Icon = item.icon;
-                return (
-                  <Reveal key={item.title} delay={index * 70}>
-                    <article className="hover-lift rounded-[14px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-8">
-                      <IconCircle>
-                        <Icon />
-                      </IconCircle>
-                      <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{item.title}</h3>
-                      <p className="mt-4 text-base leading-[1.85] text-[#3D3D3D]">{item.body}</p>
-                      <div className="mt-6 flex flex-wrap gap-2.5">
-                        {item.tags.map((tag) => (
-                          <span key={tag} className="rounded-full bg-[#FDECEA] px-3 py-1.5 text-[13px] leading-none text-[#1C1C1C]">
+              ].map((card, index) => (
+                <Reveal key={card.title} delay={index * 70}>
+                  <article
+                    className="overflow-hidden rounded-[14px] border border-[#E8E4E0] bg-white transition-all duration-[250ms] ease-out hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(192,57,43,0.08)]"
+                  >
+                    {/* Image Area */}
+                    <div
+                      className="relative overflow-hidden max-[600px]:h-[200px]"
+                      style={{
+                        height: '220px',
+                        ...(card.isIllustration ? { background: '#FFF5F5' } : {}),
+                      }}
+                    >
+                      <img
+                        src={card.image}
+                        alt={card.title}
+                        className="h-full w-full"
+                        style={{
+                          objectFit: card.isIllustration ? 'contain' : 'cover',
+                          objectPosition: 'center',
+                          ...(card.isIllustration ? { padding: '16px' } : {}),
+                        }}
+                      />
+                      {!card.isIllustration && (
+                        <div
+                          className="pointer-events-none absolute bottom-0 left-0 right-0"
+                          style={{
+                            height: '80px',
+                            background: 'linear-gradient(to top, rgba(0,0,0,0.45) 0%, transparent 100%)',
+                          }}
+                        />
+                      )}
+                    </div>
+
+                    {/* Text Area */}
+                    <div className="bg-white max-[600px]:p-[16px_18px_18px]" style={{ padding: '20px 22px 22px' }}>
+                      <h3
+                        className="max-[600px]:!text-[20px]"
+                        style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: '22px', fontWeight: 500, color: '#1C1C1C', marginBottom: '8px', lineHeight: 1.2 }}
+                      >
+                        {card.title}
+                      </h3>
+                      <p
+                        className="max-[600px]:!text-[13px]"
+                        style={{ fontFamily: "'DM Sans', sans-serif", fontSize: '14px', color: '#5C5C6E', lineHeight: 1.7, marginBottom: '12px' }}
+                      >
+                        {card.description}
+                      </p>
+                      <div className="flex flex-wrap gap-1.5">
+                        {card.tags.map((tag) => (
+                          <span
+                            key={tag}
+                            className="max-[600px]:!text-[10px]"
+                            style={{
+                              background: '#FDECEA',
+                              color: '#C0392B',
+                              fontSize: '11px',
+                              fontWeight: 500,
+                              borderRadius: '20px',
+                              padding: '3px 10px',
+                              whiteSpace: 'nowrap',
+                            }}
+                          >
                             {tag}
                           </span>
                         ))}
                       </div>
-                    </article>
-                  </Reveal>
-                );
-              })}
+                    </div>
+                  </article>
+                </Reveal>
+              ))}
             </div>
 
-            <Reveal>
-              <div className="mt-8 rounded-[10px] border border-[#2E8B2E] bg-[rgba(46,139,46,0.08)] px-6 py-5">
-                <p className="text-[14px] leading-[1.75] text-[#2E8B2E]">
-                  A note on the evidence: D-Mannose has well-established anti-adhesive properties against E. coli — responsible for the vast majority of UTIs. Multiple clinical trials, systematic reviews, and meta-analyses support its use for UTI prevention and symptom relief. Results are most consistently positive for recurrent UTI prevention. If you have an active infection, consult your healthcare provider. This product is a dietary supplement and is not intended to diagnose, treat, cure, or prevent any disease.
-                </p>
-              </div>
-            </Reveal>
+            {/* Disclaimer */}
+            <div
+              style={{
+                marginTop: '40px',
+                background: 'rgba(46,139,46,0.06)',
+                border: '1px solid rgba(46,139,46,0.25)',
+                borderRadius: '10px',
+                padding: '20px 24px',
+                fontSize: '13px',
+                color: '#4A7A4A',
+                lineHeight: 1.75,
+              }}
+            >
+              A note on the evidence: D-Mannose has well-established anti-adhesive properties against E. coli — responsible for the vast majority of UTIs. Multiple clinical trials, systematic reviews, and meta-analyses support its use for UTI prevention and symptom relief. If you have an active infection, consult your healthcare provider. This product is a dietary supplement and is not intended to diagnose, treat, cure, or prevent any disease.
+            </div>
           </div>
         </section>
 
