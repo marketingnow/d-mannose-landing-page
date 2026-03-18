@@ -64,8 +64,8 @@ All colors MUST be HSL.
     --surface-alt: 9 58% 96%;
     --surface-warm: 35 29% 89%;
     --surface-sage-soft: var(--surface-sage);
-    --shadow-lift: 0 12px 40px rgba(192,57,43,0.08);
-    --shadow-lift-strong: 0 16px 40px rgba(192,57,43,0.08);
+    --shadow-lift: 0 12px 40px rgba(200,86,78,0.08);
+    --shadow-lift-strong: 0 16px 40px rgba(200,86,78,0.08);
     --shadow-soft: 0 14px 30px -24px rgba(0,0,0,0.12);
     --shadow-nav: 0 2px 20px rgba(0,0,0,0.06);
 
