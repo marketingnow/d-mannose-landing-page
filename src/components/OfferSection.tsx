@@ -1,13 +1,8 @@
 import { useState } from "react";
 
-const mainImages = [
-  "https://healthlabsnutra.com/d-mannose-26/offer-caps-1.png",
-  "https://healthlabsnutra.com/d-mannose-26/product-flatlay-cranberry.jpg",
-  "https://healthlabsnutra.com/d-mannose-26/product-flatlay-linen.jpg",
-  "https://healthlabsnutra.com/d-mannose-26/product-lifestyle-shelf.jpg",
-];
+const productImage = "https://healthlabsnutra.com/d-mannose-26/offer-caps-1.png";
 
-const thumbnails = mainImages.slice(1);
+const packages = [
 
 const packages = [
   { name: "1 Bottle — 60 Day Supply", perBottle: "$29.99 per bottle", total: "$29.99", badges: [] },
