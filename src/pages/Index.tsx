@@ -895,7 +895,7 @@ const Index = () => {
                 <div style={{ display: 'flex', flexDirection: 'column' }}>
                   <img src="https://healthlabsnutra.com/d-mannose-26/before-1.png" alt="Before" style={{ width: '100%', flex: 1, objectFit: 'cover', objectPosition: 'center center', minHeight: '260px', display: 'block' }} />
                   <div className="px-5 py-4">
-                    <p className="text-base text-[#3D3D3D]">That dragging, uneasy feeling that throws your whole day off balance.</p>
+                    <p className="text-base text-[#3D3D3D]">Burning. Urgency. Another doctor visit. Another round of antibiotics. Two weeks of relief… then it starts again.</p>
                   </div>
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', borderLeft: '1px solid #E8E4E0' }}>
