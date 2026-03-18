@@ -1242,7 +1242,7 @@ const Index = () => {
                 </a>
               </div>
               <p className="mt-5 text-[13px] text-[#AEAEAE]">
-                Free U.S. shipping over $50 · 30-day guarantee · Responsibly made in the USA
+                180-day money back guarantee · Free shipping on 3 and 6 bottle orders · Ships from Canada
               </p>
             </Reveal>
           </div>
