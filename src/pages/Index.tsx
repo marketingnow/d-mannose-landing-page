@@ -692,7 +692,7 @@ const Index = () => {
                   >
                     {/* Image Area */}
                     <div
-                      className="relative overflow-hidden max-[600px]:h-[200px]"
+                      className="relative shrink-0 overflow-hidden max-[600px]:h-[200px]"
                       style={{
                         height: '220px',
                         ...(card.isIllustration ? { background: '#FFF5F5' } : {}),
@@ -701,11 +701,11 @@ const Index = () => {
                       <img
                         src={card.image}
                         alt={card.title}
-                        className="h-full w-full"
+                        className="block h-full w-full"
                         style={{
                           objectFit: card.isIllustration ? 'contain' : 'cover',
                           objectPosition: 'center',
-                          ...(card.isIllustration ? { padding: '16px' } : {}),
+                          ...(card.isIllustration ? { width: '85%', margin: '0 auto' } : {}),
                         }}
                       />
                       {!card.isIllustration && (
@@ -713,7 +713,7 @@ const Index = () => {
                           className="pointer-events-none absolute bottom-0 left-0 right-0"
                           style={{
                             height: '80px',
-                            background: 'linear-gradient(to top, rgba(0,0,0,0.45) 0%, transparent 100%)',
+                            background: 'linear-gradient(to top, rgba(0,0,0,0.3) 0%, transparent 60%)',
                           }}
                         />
                       )}
