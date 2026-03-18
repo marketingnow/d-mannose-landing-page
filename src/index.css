@@ -10,29 +10,29 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --brand-red: 6 65% 46%;
-    --brand-red-dark: 6 65% 40%;
+    --brand-red: 5 47% 55%;
+    --brand-red-dark: 5 46% 48%;
     --brand-orange: 14 85% 50%;
     --brand-green: 120 52% 36%;
-    --brand-red-tint: 6 80% 95%;
+    --brand-red-tint: 9 58% 96%;
     --charcoal: 0 0% 11%;
     --dark-body: 0 0% 24%;
     --cream: 37 62% 95%;
     --cream-dark: 40 49% 89%;
-    --rose: 6 65% 46%;
-    --rose-dark: 6 65% 40%;
+    --rose: 5 47% 55%;
+    --rose-dark: 5 46% 48%;
     --sage: 120 52% 36%;
     --sage-dark: 120 52% 36%;
     --plum: 0 0% 11%;
-    --terracotta: 6 65% 46%;
-    --muted-ink: 0 0% 24%;
+    --terracotta: 5 47% 55%;
+    --muted-ink: 30 6% 27%;
     --warm-beige: 35 29% 89%;
     --surface-sage: 110 28% 90%;
     --before-panel: 23 39% 94%;
     --after-panel: 105 21% 93%;
 
-    --background: 0 0% 100%;
-    --foreground: 0 0% 11%;
+    --background: 30 33% 97%;
+    --foreground: 30 6% 27%;
 
     --card: 0 0% 100%;
     --card-foreground: 0 0% 11%;
@@ -40,14 +40,14 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 11%;
 
-    --primary: 6 65% 46%;
+    --primary: 5 47% 55%;
     --primary-foreground: 0 0% 100%;
 
     --secondary: 0 0% 97.3%;
     --secondary-foreground: 0 0% 11%;
 
     --muted: 0 0% 97.3%;
-    --muted-foreground: 0 0% 24%;
+    --muted-foreground: 30 6% 27%;
 
     --accent: 14 85% 50%;
     --accent-foreground: 0 0% 11%;
@@ -57,15 +57,15 @@ All colors MUST be HSL.
 
     --border: 30 9% 90%;
     --input: 30 9% 90%;
-    --ring: 6 65% 40%;
+    --ring: 5 46% 48%;
 
     --radius: 0.75rem;
 
-    --surface-alt: 30 17% 97%;
+    --surface-alt: 9 58% 96%;
     --surface-warm: 35 29% 89%;
     --surface-sage-soft: var(--surface-sage);
-    --shadow-lift: 0 12px 40px rgba(192,57,43,0.08);
-    --shadow-lift-strong: 0 16px 40px rgba(192,57,43,0.08);
+    --shadow-lift: 0 12px 40px rgba(200,86,78,0.08);
+    --shadow-lift-strong: 0 16px 40px rgba(200,86,78,0.08);
     --shadow-soft: 0 14px 30px -24px rgba(0,0,0,0.12);
     --shadow-nav: 0 2px 20px rgba(0,0,0,0.06);
 
@@ -86,7 +86,7 @@ All colors MUST be HSL.
     --card-foreground: 0 0% 100%;
     --popover: 0 0% 15%;
     --popover-foreground: 0 0% 100%;
-    --primary: 6 65% 46%;
+    --primary: 5 47% 55%;
     --primary-foreground: 0 0% 100%;
     --secondary: 0 0% 20%;
     --secondary-foreground: 0 0% 100%;
@@ -98,7 +98,7 @@ All colors MUST be HSL.
     --destructive-foreground: 0 0% 100%;
     --border: 0 0% 22%;
     --input: 0 0% 22%;
-    --ring: 6 65% 46%;
+    --ring: 5 47% 55%;
     --surface-alt: 0 0% 15%;
     --surface-warm: 0 0% 18%;
     --surface-sage-soft: 112 12% 24%;
@@ -189,7 +189,7 @@ All colors MUST be HSL.
 
   .hover-lift:hover {
     transform: translateY(-4px);
-    box-shadow: 0 16px 40px rgba(192, 57, 43, 0.07);
+    box-shadow: 0 16px 40px rgba(200, 86, 78, 0.07);
   }
 
   .feature-tile {
@@ -200,7 +200,7 @@ All colors MUST be HSL.
     transform: translateY(-4px);
     background: hsl(var(--brand-red-tint));
     border-color: hsl(var(--brand-red));
-    box-shadow: 0 16px 40px rgba(192, 57, 43, 0.07);
+    box-shadow: 0 16px 40px rgba(200, 86, 78, 0.07);
   }
 
   .botanical-divider {

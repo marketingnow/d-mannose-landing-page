@@ -5,7 +5,7 @@ const productImage = "https://healthlabsnutra.com/d-mannose-26/offer-caps-1.png"
 const packages = [
   { name: "1 Bottle — 60 Day Supply", perBottle: "$29.99 per bottle", total: "$29.99", badges: [] },
   { name: "3 Bottles — 180 Day Supply", perBottle: "$23.33 per bottle", total: "$69.99", badges: [{ label: "Free Shipping", bg: "#2E8B2E" }] },
-  { name: "6 Bottles — 360 Day Supply", perBottle: "$19.99 per bottle", total: "$119.99", badges: [{ label: "Free Shipping", bg: "#2E8B2E" }, { label: "Best Value", bg: "#C0392B" }] },
+  { name: "6 Bottles — 360 Day Supply", perBottle: "$19.99 per bottle", total: "$119.99", badges: [{ label: "Free Shipping", bg: "#2E8B2E" }, { label: "Best Value", bg: "#C8564E" }] },
 ];
 
 const benefitTags = ["✓ Clinically Dosed", "✓ No Fillers", "✓ Vegan", "✓ Lab Tested"];
@@ -16,7 +16,7 @@ export default function OfferSection() {
   return (
     <section
       id="offer"
-      style={{ backgroundColor: "#FFFFFF", borderTop: "3px solid #C0392B", width: "100%" }}
+      style={{ backgroundColor: "#FAF8F6", borderTop: "3px solid #C8564E", width: "100%" }}
     >
       <div
         style={{
@@ -35,11 +35,11 @@ export default function OfferSection() {
           <img
             src={productImage}
             alt="Product"
-            style={{ width: "100%", height: "auto", maxHeight: 480, borderRadius: 16, objectFit: "contain", objectPosition: "center", background: "#F8F5F2", display: "block" }}
+            style={{ width: "100%", height: "auto", maxHeight: 480, borderRadius: 16, objectFit: "contain", objectPosition: "center", background: "#FBF0EE", display: "block" }}
           />
           {/* Testimonial Card */}
-          <div style={{ background: "#FFFFFF", border: "1px solid #E8E4E0", borderRadius: 12, padding: "20px 22px", marginTop: 16 }}>
-            <div style={{ color: "#C0392B", fontSize: 13, marginBottom: 8 }}>★★★★★</div>
+          <div style={{ background: "#FAF8F6", border: "1px solid #E8E4E0", borderRadius: 12, padding: "20px 22px", marginTop: 16 }}>
+            <div style={{ color: "#C8564E", fontSize: 13, marginBottom: 8 }}>★★★★★</div>
             <p style={{ fontSize: 14, fontFamily: "'DM Sans', sans-serif", fontStyle: "italic", color: "#1C1C1C", lineHeight: 1.6, marginBottom: 10 }}>
               "Three months in and not a single UTI. I used to get them every few weeks. This is the first thing that actually worked."
             </p>
@@ -64,12 +64,12 @@ export default function OfferSection() {
 
           {/* Stars */}
           <div style={{ marginBottom: 10, display: "flex", alignItems: "center", gap: 8 }}>
-            <span style={{ color: "#C0392B", fontSize: 15 }}>★★★★★</span>
+            <span style={{ color: "#C8564E", fontSize: 15 }}>★★★★★</span>
             <span style={{ fontSize: 13, color: "#9A9A9A" }}>4.9 out of 5 — 2,847 reviews</span>
           </div>
 
           {/* Description */}
-          <p style={{ fontSize: 15, fontFamily: "'DM Sans', sans-serif", color: "#5C5C6E", lineHeight: 1.75, marginBottom: 14 }}>
+          <p style={{ fontSize: 15, fontFamily: "'DM Sans', sans-serif", color: "#4A4540", lineHeight: 1.75, marginBottom: 14 }}>
             Pure D-Mannose at the clinical 2,000mg daily dose. No fillers, no sweeteners, no gut disruption. Just the ingredient that works.
           </p>
 
@@ -78,7 +78,7 @@ export default function OfferSection() {
             {benefitTags.map((tag) => (
               <span
                 key={tag}
-                style={{ background: "#FDECEA", color: "#C0392B", fontSize: 12, fontWeight: 500, borderRadius: 20, padding: "4px 12px" }}
+                style={{ background: "#FDE9E6", color: "#C8564E", fontSize: 12, fontWeight: 500, borderRadius: 20, padding: "4px 12px" }}
               >
                 {tag}
               </span>
@@ -97,12 +97,12 @@ export default function OfferSection() {
                 alignItems: "center",
                 gap: 16,
                 padding: "12px 16px",
-                border: selectedPkg === i ? "2px solid #C0392B" : "1.5px solid #E8E4E0",
+                border: selectedPkg === i ? "2px solid #C8564E" : "1.5px solid #E8E4E0",
                 borderRadius: 10,
                 cursor: "pointer",
                 marginBottom: 8,
                 transition: "all 0.2s ease",
-                background: selectedPkg === i ? "rgba(192,57,43,0.03)" : "transparent",
+                background: selectedPkg === i ? "rgba(200,86,78,0.03)" : "transparent",
               }}
             >
               {/* Radio */}
@@ -112,14 +112,14 @@ export default function OfferSection() {
                   height: 20,
                   minWidth: 20,
                   borderRadius: "50%",
-                  border: selectedPkg === i ? "1.5px solid #C0392B" : "1.5px solid #E8E4E0",
+                  border: selectedPkg === i ? "1.5px solid #C8564E" : "1.5px solid #E8E4E0",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
                 }}
               >
                 {selectedPkg === i && (
-                  <div style={{ width: 10, height: 10, borderRadius: "50%", background: "#C0392B" }} />
+                  <div style={{ width: 10, height: 10, borderRadius: "50%", background: "#C8564E" }} />
                 )}
               </div>
 
@@ -154,7 +154,7 @@ export default function OfferSection() {
               justifyContent: "center",
               width: "100%",
               height: 56,
-              background: "#C0392B",
+              background: "#C8564E",
               color: "#fff",
               fontSize: 17,
               fontFamily: "'DM Sans', sans-serif",
@@ -189,7 +189,7 @@ export default function OfferSection() {
 
       <style>{`
         .offer-cta-btn:hover {
-          background: #A93226 !important;
+          background: #B44B43 !important;
           transform: translateY(-1px);
         }
         @media (max-width: 768px) {
