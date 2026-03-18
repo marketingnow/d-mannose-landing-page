@@ -163,7 +163,7 @@ export default function OfferSection() {
               borderRadius: 4,
               border: "none",
               cursor: "pointer",
-              marginTop: 20,
+              marginTop: 14,
               transition: "all 0.2s ease",
               textDecoration: "none",
             }}
