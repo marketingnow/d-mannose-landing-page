@@ -644,21 +644,21 @@ const Index = () => {
             <div className="grid gap-6 max-[600px]:grid-cols-1 min-[601px]:max-[900px]:grid-cols-2 min-[901px]:grid-cols-3">
               {[
                 {
-                  image: "https://healthlabsnutra.com/d-mannose-26/condition-uti.jpg",
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-uti.png",
                   title: "Urinary Tract Infections",
                   description: "Around 85–90% of UTIs are caused by E. coli. D-Mannose targets the exact protein E. coli use to latch onto your bladder wall.",
                   tags: ["Burning on urination", "Frequent urge to go", "Pelvic pressure"],
                   isIllustration: false,
                 },
                 {
-                  image: "https://healthlabsnutra.com/d-mannose-26/condition-recurrent.jpg",
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-recurrent.png",
                   title: "Recurrent UTIs",
                   description: "40% of women experience a repeat UTI within six months. D-Mannose taken daily significantly reduces recurrence without resistance risk.",
                   tags: ["Repeat infections", "Antibiotic resistance", "Gut disruption"],
                   isIllustration: false,
                 },
                 {
-                  image: "https://healthlabsnutra.com/d-mannose-26/condition-bladder.jpg",
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-bladder.png",
                   title: "Bladder Discomfort & Cystitis",
                   description: "Bladder inflammation causing urgency, burning, and pelvic pain. D-Mannose reduces symptom scores and supports bladder lining integrity.",
                   tags: ["Bladder urgency", "Suprapubic pain", "Incomplete emptying"],
@@ -672,14 +672,14 @@ const Index = () => {
                   isIllustration: true,
                 },
                 {
-                  image: "https://healthlabsnutra.com/d-mannose-26/condition-sex.jpg",
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-sex.png",
                   title: "UTI After Sex",
                   description: "Sexual activity is one of the most common UTI triggers. Many women take D-Mannose before and after intercourse as a simple preventive flush.",
                   tags: ["Post-intercourse UTIs", "Preventive routine", "No antibiotics needed"],
                   isIllustration: false,
                 },
                 {
-                  image: "https://healthlabsnutra.com/d-mannose-26/condition-menopause.jpg",
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-menopause.png",
                   title: "Menopause & UTIs",
                   description: "Declining oestrogen thins the urethral lining, making bacterial adhesion easier. D-Mannose works independently of hormonal changes.",
                   tags: ["Menopause-related UTIs", "Nighttime urgency", "Works alongside HRT"],
