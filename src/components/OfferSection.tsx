@@ -35,17 +35,17 @@ export default function OfferSection() {
           <img
             src={productImage}
             alt="Product"
-            style={{ width: "100%", minHeight: 560, borderRadius: 16, objectFit: "cover", objectPosition: "center", display: "block" }}
+            style={{ width: "100%", height: "auto", maxHeight: 480, borderRadius: 16, objectFit: "contain", objectPosition: "center", background: "#F8F5F2", display: "block" }}
           />
           {/* Testimonial Card */}
           <div style={{ background: "#FFFFFF", border: "1px solid #E8E4E0", borderRadius: 12, padding: "20px 22px", marginTop: 16 }}>
             <div style={{ color: "#C0392B", fontSize: 13, marginBottom: 8 }}>★★★★★</div>
             <p style={{ fontSize: 14, fontFamily: "'DM Sans', sans-serif", fontStyle: "italic", color: "#1C1C1C", lineHeight: 1.6, marginBottom: 10 }}>
-              "I haven't had a single UTI in six months. I take it every morning and it has completely changed my life."
+              "Three months in and not a single UTI. I used to get them every few weeks. This is the first thing that actually worked."
             </p>
             <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
               <div style={{ width: 7, height: 7, borderRadius: "50%", background: "#2E8B2E" }} />
-              <span style={{ fontSize: 12, color: "#9A9A9A" }}>Sarah M. — Verified Purchase</span>
+              <span style={{ fontSize: 12, color: "#9A9A9A" }}>Rachel K. — Verified Purchase</span>
             </div>
           </div>
         </div>
