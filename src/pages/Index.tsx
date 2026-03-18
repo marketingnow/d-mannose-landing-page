@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import logo from "@/assets/logo.png";
 import heroImage1 from "@/assets/hero-image-1.png";
+import OfferSection from "@/components/OfferSection";
 
 
 const navLinks = [
@@ -1206,60 +1207,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="offer" style={{ backgroundColor: '#FFFFFF', borderTop: '3px solid #C0392B' }} className="w-full section-padding">
-          <div className="content-shell grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">
-            <Reveal>
-              <div className="grid gap-4 sm:grid-cols-2">
-                <OfferPlaceholder label="[IMAGE 10 — Product on shelf/bedside]" className="aspect-[2/1] sm:col-span-2" />
-                <OfferPlaceholder label="[PRODUCT STUDIO — White background product shot]" className="aspect-square" />
-                <OfferPlaceholder label="[IMAGE 8 — Powder on ceramic spoon close-up]" className="aspect-square" />
-                <OfferPlaceholder label="[IMAGE 3 — Cranberry botanical flatlay]" className="aspect-square" />
-                <OfferPlaceholder label="[IMAGE 9 — Morning routine lifestyle]" className="aspect-square" />
-              </div>
-            </Reveal>
-
-            <Reveal delay={70}>
-              <div className="space-y-6 rounded-[12px] border border-[#E8E4E0] bg-white p-8">
-                <span className="text-[12px] uppercase tracking-[0.12em] text-[#9A9A9A]">Offer</span>
-                <div className="space-y-4">
-                  <h2 className="text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">Pure Relief, <span className="italic text-[#C0392B]">Starts Here.</span></h2>
-                  <StarRow />
-                </div>
-                <ul className="space-y-3">
-                  {trustBullets.map((bullet) => (
-                    <li key={bullet} className="flex items-center gap-3 text-base text-[#3D3D3D]">
-                      <Check className="h-4 w-4 text-[#2E8B2E]" />
-                      <span>{bullet}</span>
-                    </li>
-                  ))}
-                </ul>
-                <div className="space-y-2">
-                  <p className="font-display text-[56px] font-light leading-none text-[#1C1C1C]">$29.99</p>
-                  <p className="text-[14px] text-[#9A9A9A]">Or $23.99/month with Subscribe & Save</p>
-                </div>
-                <a href="#top" className="inline-flex h-14 w-full items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[17px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226]">
-                  Buy Now — Subscribe & Save 20% →
-                </a>
-                <div className="flex flex-wrap gap-4 border-t border-[#E8E4E0] pt-4 text-[13px] text-[#AEAEAE]">
-                  {trustStrip.map((item) => {
-                    const Icon = item.icon;
-                    return (
-                      <div key={item.label} className="flex items-center gap-2">
-                        <Icon className="h-4 w-4 text-[#2E8B2E]" />
-                        <span>{item.label}</span>
-                      </div>
-                    );
-                  })}
-                </div>
-                <div className="flex flex-wrap gap-4 border-t border-[#E8E4E0] pt-4 text-[12px] text-[#CBCBCB]">
-                  {["Visa", "Mastercard", "AmEx", "PayPal"].map((payment) => (
-                    <span key={payment}>{payment}</span>
-                  ))}
-                </div>
-              </div>
-            </Reveal>
-          </div>
-        </section>
+        <OfferSection />
 
         <section id="reviews" className="w-full bg-surface-alt section-padding">
           <div className="content-shell">
