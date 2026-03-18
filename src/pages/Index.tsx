@@ -536,9 +536,9 @@ const Index = () => {
 
               <Reveal immediate delay={80}>
                 <h1 className="mb-5 text-[40px] font-medium leading-[1.1] text-[#1C1C1C] md:text-[64px]" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
-                  Pure Relief,
+                  Finally — A Way To Stop UTIs
                   <br />
-                  <span className="italic text-[#C0392B]">Naturally Sourced.</span>
+                  <span className="italic text-[#C0392B]">From Coming Back.</span>
                 </h1>
               </Reveal>
 
