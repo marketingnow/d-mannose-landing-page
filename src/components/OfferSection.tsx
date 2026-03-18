@@ -86,7 +86,7 @@ export default function OfferSection() {
           </div>
 
           {/* Package Selector */}
-          <p style={{ fontSize: 13, fontWeight: 500, color: "#1C1C1C", marginBottom: 12 }}>Select your package</p>
+          <p style={{ fontSize: 13, fontWeight: 500, color: "#1C1C1C", marginBottom: 8 }}>Select your package</p>
 
           {packages.map((pkg, i) => (
             <div
