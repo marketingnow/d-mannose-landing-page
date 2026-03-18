@@ -1193,7 +1193,12 @@ const Index = () => {
             </div>
 
             <Reveal>
-              <div className="mx-auto mt-8 max-w-4xl">
+              <div className="mx-auto mt-16 max-w-4xl">
+                <div className="mx-auto mb-8 flex max-w-3xl flex-col gap-4 items-center text-center">
+                  <span className="fine-label text-[13px]">FAQ</span>
+                  <BotanicalDivider className="mx-auto max-w-40" />
+                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Questions Women Ask Before They Switch</h2>
+                </div>
                 {faqs.map((item, index) => (
                   <div key={item.question} className="border-b border-[#E8E4E0] py-[22px] last:border-b-0">
                     <button
