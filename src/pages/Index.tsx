@@ -123,7 +123,7 @@ const lineIconProps = {
   height: 24,
   viewBox: "0 0 24 24",
   fill: "none",
-  stroke: "#C0392B",
+  stroke: "#C8564E",
   strokeWidth: 1.5,
   strokeLinecap: "round" as const,
   strokeLinejoin: "round" as const,
@@ -131,7 +131,7 @@ const lineIconProps = {
 
 function IconCircle({ children, className = "mb-5" }: { children: ReactNode; className?: string }) {
   return (
-    <div className={`flex h-12 w-12 items-center justify-center rounded-full border border-[#C0392B]/30 bg-[#FDECEA] ${className}`}>
+    <div className={`flex h-12 w-12 items-center justify-center rounded-full border border-[#C8564E]/30 bg-[#FDE9E6] ${className}`}>
       {children}
     </div>
   );
@@ -142,7 +142,7 @@ function BullseyeIcon(props: SVGProps<SVGSVGElement>) {
     <svg {...lineIconProps} {...props}>
       <circle cx="12" cy="12" r="10" />
       <circle cx="12" cy="12" r="5" />
-      <circle cx="12" cy="12" r="1.5" fill="#C0392B" stroke="none" />
+      <circle cx="12" cy="12" r="1.5" fill="#C8564E" stroke="none" />
     </svg>
   );
 }
@@ -217,7 +217,7 @@ function FlowerIcon(props: SVGProps<SVGSVGElement>) {
       <circle cx="9.3" cy="15" r="2.3" />
       <circle cx="14.7" cy="15" r="2.3" />
       <circle cx="16" cy="10.5" r="2.3" />
-      <circle cx="12" cy="12" r="1.2" fill="#C0392B" stroke="none" />
+      <circle cx="12" cy="12" r="1.2" fill="#C8564E" stroke="none" />
     </svg>
   );
 }
@@ -313,12 +313,12 @@ function CalendarDotsIcon(props: SVGProps<SVGSVGElement>) {
       <path d="M8 4v4" />
       <path d="M16 4v4" />
       <path d="M4 10h16" />
-      <circle cx="9" cy="13.5" r="0.7" fill="#C0392B" stroke="none" />
-      <circle cx="12" cy="13.5" r="0.7" fill="#C0392B" stroke="none" />
-      <circle cx="15" cy="13.5" r="0.7" fill="#C0392B" stroke="none" />
-      <circle cx="9" cy="16.5" r="0.7" fill="#C0392B" stroke="none" />
-      <circle cx="12" cy="16.5" r="0.7" fill="#C0392B" stroke="none" />
-      <circle cx="15" cy="16.5" r="0.7" fill="#C0392B" stroke="none" />
+      <circle cx="9" cy="13.5" r="0.7" fill="#C8564E" stroke="none" />
+      <circle cx="12" cy="13.5" r="0.7" fill="#C8564E" stroke="none" />
+      <circle cx="15" cy="13.5" r="0.7" fill="#C8564E" stroke="none" />
+      <circle cx="9" cy="16.5" r="0.7" fill="#C8564E" stroke="none" />
+      <circle cx="12" cy="16.5" r="0.7" fill="#C8564E" stroke="none" />
+      <circle cx="15" cy="16.5" r="0.7" fill="#C8564E" stroke="none" />
     </svg>
   );
 }
@@ -422,7 +422,7 @@ function Reveal({ children, className = "", delay = 0, immediate = false }: { ch
 
 function BotanicalDivider({ className = "mx-auto max-w-40" }: { className?: string }) {
   return (
-    <div className={`flex items-center gap-3 text-[#C0392B] text-sm ${className}`}>
+    <div className={`flex items-center gap-3 text-[#C8564E] text-sm ${className}`}>
       <div className="h-px flex-1 bg-[#E0DBDB]" />
       ✦
       <div className="h-px flex-1 bg-[#E0DBDB]" />
@@ -441,7 +441,7 @@ function SectionHeading({ eyebrow, title, description, align = "center", dark = 
       <BotanicalDivider className={dividerClass} />
       <div className="space-y-3">
         <h2 className={`text-[34px] leading-none sm:text-[48px] ${dark ? 'text-white' : 'text-[#1C1C1C]'}`}>{title}</h2>
-        <p className={`text-lg ${dark ? 'text-white/65' : 'text-[#3D3D3D]'} ${descriptionClass}`}>{description}</p>
+        <p className={`text-lg ${dark ? 'text-white/65' : 'text-[#4A4540]'} ${descriptionClass}`}>{description}</p>
       </div>
     </div>
   );
@@ -467,7 +467,7 @@ function PlaceholderMedia({ label, className = "", tone = "warm" }: { label: str
 
 function OfferPlaceholder({ label, className = "" }: { label: string; className?: string }) {
   return (
-    <div className={`flex items-center justify-center rounded-[10px] border border-[#E8E4E0] bg-[#F8F5F2] p-6 text-center ${className}`}>
+    <div className={`flex items-center justify-center rounded-[10px] border border-[#E8E4E0] bg-[#FBF0EE] p-6 text-center ${className}`}>
       <p className="text-[12px] text-[#9A9A9A]">{label}</p>
     </div>
   );
@@ -476,8 +476,8 @@ function OfferPlaceholder({ label, className = "" }: { label: string; className?
 function StarRow({ className = "", dark = false }: { className?: string; dark?: boolean }) {
   return (
     <div className={`flex items-center gap-3 ${className}`}>
-      <span className="text-sm tracking-[0.2em] text-[#C0392B]">★★★★★</span>
-      <span className={`text-base ${dark ? 'text-white/60' : 'text-[#3D3D3D]'}`}>4.9 out of 5 — 2,847 reviews</span>
+      <span className="text-sm tracking-[0.2em] text-[#C8564E]">★★★★★</span>
+      <span className={`text-base ${dark ? 'text-white/60' : 'text-[#4A4540]'}`}>4.9 out of 5 — 2,847 reviews</span>
     </div>
   );
 }
@@ -499,7 +499,7 @@ const Index = () => {
     <div id="top" className="min-h-screen bg-background text-foreground">
       <header
         style={{
-          backgroundColor: 'rgba(255,255,255,0.92)',
+          backgroundColor: 'rgba(250,248,246,0.92)',
           boxShadow: scrolled ? 'var(--shadow-nav)' : 'none',
         }}
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 backdrop-blur-xl ${
@@ -524,12 +524,12 @@ const Index = () => {
       </header>
 
       <main>
-        <section className="w-full bg-white pt-[100px] pb-[60px] md:pt-[140px] md:pb-[48px]">
+        <section className="w-full bg-[#FAF8F6] pt-[100px] pb-[60px] md:pt-[140px] md:pb-[48px]">
           <div className="content-shell grid items-center gap-14 md:grid-cols-[52%_48%]" style={{ gap: '56px' }}>
             <div>
               <Reveal immediate delay={0}>
                 <div className="mb-5 inline-flex items-center gap-[10px]">
-                  <span className="text-[18px] tracking-[2px] text-[#C0392B]">★★★★★</span>
+                  <span className="text-[18px] tracking-[2px] text-[#C8564E]">★★★★★</span>
                   <span className="text-[14px] text-[#9A9A9A]" style={{ fontFamily: "'DM Sans', sans-serif" }}>Trusted by 50,000+ Women</span>
                 </div>
               </Reveal>
@@ -538,12 +538,12 @@ const Index = () => {
                 <h1 className="mb-5 text-[40px] font-medium leading-[1.1] text-[#1C1C1C] md:text-[64px]" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
                   Finally — A Way To Stop UTIs
                   <br />
-                  <span className="italic text-[#C0392B]">From Coming Back.</span>
+                  <span className="italic text-[#C8564E]">From Coming Back.</span>
                 </h1>
               </Reveal>
 
               <Reveal immediate delay={160}>
-                <p className="mb-9 max-w-[460px] text-[16px] leading-[1.85] text-[#5C5C6E] md:text-[18px]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
+                <p className="mb-9 max-w-[460px] text-[16px] leading-[1.85] text-[#4A4540] md:text-[18px]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
                   D-Mannose works differently than anything your doctor has prescribed. Here's why women who struggle with recurring UTIs are switching — and never looking back.
                 </p>
               </Reveal>
@@ -552,7 +552,7 @@ const Index = () => {
                 <div className="mb-4">
                   <a
                     href="#offer"
-                    className="inline-flex h-14 w-full items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[17px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226] md:w-[260px]"
+                    className="inline-flex h-14 w-full items-center justify-center rounded-[4px] bg-[#C8564E] px-9 text-[17px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#B44B43] md:w-[260px]"
                   >
                     Get Relief Now →
                   </a>
@@ -568,7 +568,7 @@ const Index = () => {
             </div>
 
             <Reveal immediate delay={120} className="relative hidden md:block">
-              <div className="relative min-h-[580px] overflow-visible rounded-t-[16px] bg-[linear-gradient(160deg,#FFF0EE_0%,#F8F5F2_100%)] flex items-end justify-center">
+              <div className="relative min-h-[580px] overflow-visible rounded-t-[16px] bg-[linear-gradient(160deg,#FDE9E6_0%,#FBF0EE_100%)] flex items-end justify-center">
                 <img
                   src={heroImage1}
                   alt="Woman holding HealthLabs Nutra D-Mannose bottle"
@@ -581,14 +581,14 @@ const Index = () => {
                     bottom: '-24px',
                     left: '-28px',
                     width: '288px',
-                    background: '#FFFFFF',
+                    background: '#FAF8F6',
                     border: '1px solid #E0E0E0',
                     borderRadius: '12px',
                     padding: '18px 20px',
                     boxShadow: '0 8px 28px rgba(0,0,0,0.07)',
                   }}
                 >
-                  <span className="mb-2 block text-[13px] tracking-[2px] text-[#C0392B]">★★★★★</span>
+                  <span className="mb-2 block text-[13px] tracking-[2px] text-[#C8564E]">★★★★★</span>
                   <p className="mb-[10px] text-[14px] italic leading-[1.6] text-[#1C1C1C]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
                     "I haven't had a single UTI in six months. Absolutely life changing."
                   </p>
@@ -602,7 +602,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section style={{ backgroundColor: '#C0392B', width: '100%', padding: '24px 40px', minHeight: '72px' }}>
+        <section style={{ backgroundColor: '#C8564E', width: '100%', padding: '24px 40px', minHeight: '72px' }}>
           <div style={{ maxWidth: '1200px', margin: '0 auto', display: 'flex', alignItems: 'center', flexDirection: 'row', flexWrap: 'nowrap', gap: 0, justifyContent: 'space-between' }}>
             <p style={{ fontSize: '12px', textTransform: 'uppercase', letterSpacing: '0.16em', color: 'rgba(255,255,255,0.85)', whiteSpace: 'nowrap', flexShrink: 0, marginRight: '28px', fontFamily: "'DM Sans', sans-serif", fontWeight: 500 }}>As Featured In</p>
             <div style={{ display: 'block', width: '1px', height: '28px', background: 'rgba(255,255,255,0.25)', flexShrink: 0, marginRight: '40px' }} />
@@ -627,7 +627,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="conditions" className="w-full" style={{ background: '#FFFFFF', padding: '100px 0' }}>
+        <section id="conditions" className="w-full" style={{ background: '#FAF8F6', padding: '100px 0' }}>
           <div style={{ maxWidth: '1100px', margin: '0 auto', padding: '0 40px' }} className="max-[768px]:!px-6 max-[768px]:!py-16">
             {/* Section Header */}
             <div className="text-center">
@@ -638,10 +638,10 @@ const Index = () => {
               <h2 style={{ fontSize: '48px', fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, color: '#1C1C1C', textAlign: 'center', display: 'block', lineHeight: 1.1, marginTop: '20px' }} className="max-[768px]:!text-[36px]">
                 Six conditions women
               </h2>
-              <span style={{ fontSize: '48px', fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontStyle: 'italic', color: '#C0392B', textAlign: 'center', display: 'block', marginBottom: '16px', lineHeight: 1.1 }} className="max-[768px]:!text-[36px]">
+              <span style={{ fontSize: '48px', fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontStyle: 'italic', color: '#C8564E', textAlign: 'center', display: 'block', marginBottom: '16px', lineHeight: 1.1 }} className="max-[768px]:!text-[36px]">
                 use it for.
               </span>
-              <p style={{ fontSize: '17px', fontFamily: "'DM Sans', sans-serif", color: '#5C5C6E', lineHeight: 1.8, maxWidth: '640px', margin: '0 auto 56px', textAlign: 'center' }} className="!text-[#5C5C6E]">
+              <p style={{ fontSize: '17px', fontFamily: "'DM Sans', sans-serif", color: '#4A4540', lineHeight: 1.8, maxWidth: '640px', margin: '0 auto 56px', textAlign: 'center' }}>
                 D-Mannose is a naturally occurring sugar that works by binding to E. coli bacteria in the urinary tract before they can grip your bladder wall. When you urinate, those bacteria flush out with it. Here's where women find it most helpful.
               </p>
             </div>
@@ -694,14 +694,14 @@ const Index = () => {
               ].map((card, index) => (
                 <Reveal key={card.title} delay={index * 70}>
                   <article
-                    className="flex h-full flex-col overflow-hidden rounded-[14px] border border-[#E8E4E0] bg-white transition-all duration-[250ms] ease-out hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(192,57,43,0.08)]"
+                    className="flex h-full flex-col overflow-hidden rounded-[14px] border border-[#E8E4E0] bg-[#FAF8F6] transition-all duration-[250ms] ease-out hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(200,86,78,0.08)]"
                   >
                     {/* Image Area */}
                     <div
                       className="relative shrink-0 overflow-hidden max-[600px]:h-[200px]"
                       style={{
                         height: '220px',
-                        ...(card.isIllustration ? { background: '#FFF5F5' } : {}),
+                        ...(card.isIllustration ? { background: '#FFF3F0' } : {}),
                       }}
                     >
                       <img
@@ -726,7 +726,7 @@ const Index = () => {
                     </div>
 
                     {/* Text Area */}
-                    <div className="flex-1 bg-white max-[600px]:p-[16px_18px_18px]" style={{ padding: '20px 22px 22px' }}>
+                    <div className="flex-1 bg-[#FAF8F6] max-[600px]:p-[16px_18px_18px]" style={{ padding: '20px 22px 22px' }}>
                       <h3
                         className="max-[600px]:!text-[20px]"
                         style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: '22px', fontWeight: 500, color: '#1C1C1C', marginBottom: '8px', lineHeight: 1.2 }}
@@ -735,7 +735,7 @@ const Index = () => {
                       </h3>
                       <p
                         className="max-[600px]:!text-[13px]"
-                        style={{ fontFamily: "'DM Sans', sans-serif", fontSize: '14px', color: '#5C5C6E', lineHeight: 1.7, marginBottom: '12px' }}
+                        style={{ fontFamily: "'DM Sans', sans-serif", fontSize: '14px', color: '#4A4540', lineHeight: 1.7, marginBottom: '12px' }}
                       >
                         {card.description}
                       </p>
@@ -745,8 +745,8 @@ const Index = () => {
                             key={tag}
                             className="max-[600px]:!text-[10px]"
                             style={{
-                              background: '#FDECEA',
-                              color: '#C0392B',
+                              background: '#FDE9E6',
+                              color: '#C8564E',
                               fontSize: '11px',
                               fontWeight: 500,
                               borderRadius: '20px',
@@ -782,7 +782,7 @@ const Index = () => {
           </div>
         </section>
 
-        <section id="mechanism" style={{ backgroundColor: '#F8F5F2' }} className="w-full section-padding">
+        <section id="mechanism" style={{ backgroundColor: '#FBF0EE' }} className="w-full section-padding">
           <div className="content-shell text-center">
             <Reveal>
               <div className="section-header mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
@@ -791,7 +791,7 @@ const Index = () => {
                 <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">
                   How D-Mannose
                   <br />
-                  <span className="italic text-[#C0392B]">actually works.</span>
+                  <span className="italic text-[#C8564E]">actually works.</span>
                 </h2>
               </div>
             </Reveal>
@@ -820,13 +820,13 @@ const Index = () => {
                 const Icon = item.icon;
                 return (
                   <Reveal key={item.step} delay={index * 70}>
-                    <div className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] border-t-[3px] border-t-[#C0392B] bg-white p-8 text-left">
+                    <div className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] border-t-[3px] border-t-[#C8564E] bg-[#FAF8F6] p-8 text-left">
                       <IconCircle className="mb-4">
                         <Icon />
                       </IconCircle>
-                      <p className="mb-4 font-display text-[52px] leading-none text-[#C0392B]/65">{item.step}</p>
+                      <p className="mb-4 font-display text-[52px] leading-none text-[#C8564E]/65">{item.step}</p>
                       <h3 className="text-[22px] leading-none text-[#1C1C1C]">{item.title}</h3>
-                      <p className="mt-4 text-[16px] leading-[1.75] text-[#3D3D3D]">{item.body}</p>
+                      <p className="mt-4 text-[16px] leading-[1.75] text-[#4A4540]">{item.body}</p>
                     </div>
                   </Reveal>
                 );
@@ -841,7 +841,7 @@ const Index = () => {
 
             <Reveal>
               <div className="flex justify-center">
-                <a href="#offer" className="inline-flex h-14 items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[16px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226]">
+                <a href="#offer" className="inline-flex h-14 items-center justify-center rounded-[4px] bg-[#C8564E] px-9 text-[16px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#B44B43]">
                   Shop Now — $29.99 →
                 </a>
               </div>
@@ -857,7 +857,7 @@ const Index = () => {
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
                   <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Why D-Mannose Works When Everything Else Hasn't</h2>
-                  <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">A refined daily ritual made for women who want fast comfort, clean ingredients, and no compromises.</p>
+                  <p className="text-lg text-[#4A4540] mx-auto max-w-2xl">A refined daily ritual made for women who want fast comfort, clean ingredients, and no compromises.</p>
                 </div>
               </div>
             </Reveal>
@@ -867,12 +867,12 @@ const Index = () => {
                 const Icon = benefitIcons[index];
                 return (
                   <Reveal key={benefit.title} delay={index * 70}>
-                    <article className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] bg-white p-8">
+                    <article className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] bg-[#FAF8F6] p-8">
                       <IconCircle>
                         <Icon />
                       </IconCircle>
                       <h3 className="text-[22px] leading-none text-[#1C1C1C] sm:text-[26px]">{benefit.title}</h3>
-                      <p className="mt-3 max-w-md text-base text-[#3D3D3D]">{benefit.description}</p>
+                      <p className="mt-3 max-w-md text-base text-[#4A4540]">{benefit.description}</p>
                     </article>
                   </Reveal>
                 );
@@ -882,9 +882,9 @@ const Index = () => {
             <Reveal>
               <div className="mt-6 text-center">
                 <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: '42px', fontWeight: 500, color: '#1C1C1C', marginBottom: '12px' }} className="max-md:!text-[30px]">
-                  If the left looks familiar — <em style={{ color: '#C0392B', fontStyle: 'italic' }}>keep reading.</em>
+                  If the left looks familiar — <em style={{ color: '#C8564E', fontStyle: 'italic' }}>keep reading.</em>
                 </h2>
-                <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: '17px', color: '#5C5C6E', lineHeight: 1.8, maxWidth: '580px', margin: '0 auto 40px' }}>
+                <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: '17px', color: '#4A4540', lineHeight: 1.8, maxWidth: '580px', margin: '0 auto 40px' }}>
                   That constant discomfort, the interrupted sleep, the frustration of UTIs coming back. Stop them before they even start.
                 </p>
               </div>
@@ -895,20 +895,20 @@ const Index = () => {
                 <div style={{ display: 'flex', flexDirection: 'column' }}>
                   <img src="https://healthlabsnutra.com/d-mannose-26/before-1.png" alt="Before" style={{ width: '100%', flex: 1, objectFit: 'cover', objectPosition: 'center center', minHeight: '260px', display: 'block' }} />
                   <div className="px-5 py-4">
-                    <p className="text-base text-[#3D3D3D]">Burning. Urgency. Another doctor visit. Another round of antibiotics. Two weeks of relief… then it starts again.</p>
+                    <p className="text-base text-[#4A4540]">Burning. Urgency. Another doctor visit. Another round of antibiotics. Two weeks of relief… then it starts again.</p>
                   </div>
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', borderLeft: '1px solid #E8E4E0' }}>
                   <img src="https://healthlabsnutra.com/d-mannose-26/after-1.png" alt="After" style={{ width: '100%', flex: 1, objectFit: 'cover', objectPosition: 'center center', minHeight: '260px', display: 'block' }} />
                   <div className="px-5 py-4">
-                    <p className="text-base text-[#3D3D3D]">Months without a single UTI. No antibiotics. No side effects. Back to normal — date nights, travel, workouts — without the anxiety of 'what if it comes back.'</p>
+                    <p className="text-base text-[#4A4540]">Months without a single UTI. No antibiotics. No side effects. Back to normal — date nights, travel, workouts — without the anxiety of 'what if it comes back.'</p>
                   </div>
                 </div>
               </div>
             </Reveal>
 
             <Reveal>
-              <div className="mt-6 grid overflow-hidden rounded-[12px] border border-[#E8E4E0] bg-white lg:grid-cols-[0.95fr_1.05fr]">
+              <div className="mt-6 grid overflow-hidden rounded-[12px] border border-[#E8E4E0] bg-[#FAF8F6] lg:grid-cols-[0.95fr_1.05fr]">
                 <PlaceholderMedia
                   label="[IMAGE 2 — Dissolving powder GIF/video loop]"
                   tone="warm"
@@ -917,7 +917,7 @@ const Index = () => {
                 <div className="flex flex-col justify-center gap-4 p-8 md:p-10">
                   <span className="fine-label text-[13px] text-[#9A9A9A]">Simple ritual</span>
                   <h3 className="text-[34px] leading-none sm:text-[48px] text-[#1C1C1C]">One teaspoon. Total clarity.</h3>
-                  <p className="max-w-xl text-lg text-[#3D3D3D]">
+                  <p className="max-w-xl text-lg text-[#4A4540]">
                     Stir into water and carry on. The texture dissolves fast, the routine feels effortless, and the support lands where it matters.
                   </p>
                 </div>
@@ -934,7 +934,7 @@ const Index = () => {
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
                   <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">50,000+ Women Have Finally Broken The Cycle</h2>
-                  <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">Thousands of women trust this formula when they want something gentle, fast, and easy to keep consistent.</p>
+                  <p className="text-lg text-[#4A4540] mx-auto max-w-2xl">Thousands of women trust this formula when they want something gentle, fast, and easy to keep consistent.</p>
                 </div>
               </div>
             </Reveal>
@@ -942,18 +942,18 @@ const Index = () => {
             <div className="grid gap-6 lg:grid-cols-3">
               {testimonials.map((testimonial, index) => (
                 <Reveal key={testimonial.name} delay={index * 70}>
-                  <article className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] bg-white p-8">
+                  <article className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] bg-[#FAF8F6] p-8">
                     <div className="mb-5 flex items-center gap-4">
-                      <div className="flex h-14 w-14 items-center justify-center overflow-hidden rounded-full border-2 border-[#C0392B] bg-[#FDECEA] text-[0.56rem] uppercase tracking-[0.16em] text-muted-foreground">
+                      <div className="flex h-14 w-14 items-center justify-center overflow-hidden rounded-full border-2 border-[#C8564E] bg-[#FDE9E6] text-[0.56rem] uppercase tracking-[0.16em] text-muted-foreground">
                         <span className="px-2 text-center">{testimonial.customer}</span>
                       </div>
                       <div>
-                        <p className="mb-2 text-[14px] tracking-[0.14em] text-[#C0392B]">★★★★★</p>
+                        <p className="mb-2 text-[14px] tracking-[0.14em] text-[#C8564E]">★★★★★</p>
                         <p className="flex items-center gap-1 text-[12px] text-[#2E8B2E]"><span>✓</span><span>Verified Purchase</span></p>
                       </div>
                     </div>
                     <p className="flex text-[16px] italic leading-[1.75] text-[#1C1C1C]">
-                      <span className="mr-1 inline-block font-display text-[44px] leading-[0] text-[#C0392B] align-[-14px]">“</span>
+                      <span className="mr-1 inline-block font-display text-[44px] leading-[0] text-[#C8564E] align-[-14px]">"</span>
                       <span>{testimonial.quote}</span>
                     </p>
                     <p className="mt-5 text-[14px] font-medium text-[#1C1C1C]">{testimonial.name}</p>
@@ -972,7 +972,7 @@ const Index = () => {
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
                   <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">What Makes Ours Different</h2>
-                  <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">Pure, unfussy support built around one ingredient women actually want to take every day.</p>
+                  <p className="text-lg text-[#4A4540] mx-auto max-w-2xl">Pure, unfussy support built around one ingredient women actually want to take every day.</p>
                 </div>
               </div>
             </Reveal>
@@ -982,7 +982,7 @@ const Index = () => {
                 const Icon = featureIcons[index];
                 return (
                   <Reveal key={feature} delay={index * 70}>
-                    <div className="feature-tile flex min-h-36 flex-col items-center justify-center rounded-[10px] border border-[#E8E4E0] bg-white p-5 text-center">
+                    <div className="feature-tile flex min-h-36 flex-col items-center justify-center rounded-[10px] border border-[#E8E4E0] bg-[#FAF8F6] p-5 text-center">
                       <IconCircle className="mb-4">
                         <Icon />
                       </IconCircle>
@@ -1013,7 +1013,7 @@ const Index = () => {
             <Reveal>
               <div className="mx-auto mt-6 max-w-2xl space-y-4 text-center">
                 <p className="text-6xl leading-none text-[#1C1C1C] sm:text-7xl">$29.99</p>
-                <p className="text-lg text-[#3D3D3D]">30-day supply of clean, fast-dissolving urinary tract support.</p>
+                <p className="text-lg text-[#4A4540]">30-day supply of clean, fast-dissolving urinary tract support.</p>
                 <a href="#offer" className={primaryButton}>
                   Shop Now <MoveRight className="h-4 w-4" />
                 </a>
@@ -1035,7 +1035,7 @@ const Index = () => {
                 <h2 className="mt-1 text-[36px] font-medium italic leading-none text-primary md:text-[48px]">
                   Antibiotics To D-Mannose
                 </h2>
-                <p className="mx-auto mt-4 mb-14 max-w-[580px] text-[17px] leading-[1.75] text-[#5C5C6E]">
+                <p className="mx-auto mt-4 mb-14 max-w-[580px] text-[17px] leading-[1.75] text-[#4A4540]">
                   See how the two approaches actually stack up
                 </p>
               </div>
@@ -1044,44 +1044,44 @@ const Index = () => {
             <Reveal delay={40}>
               <p className="mb-2 text-center text-[12px] text-[#AEAEAE] md:hidden">← Scroll to compare →</p>
               <div className="overflow-x-auto [-webkit-overflow-scrolling:touch]">
-                <div className="min-w-[600px] overflow-hidden rounded-[16px] border border-[#E8E4E0] bg-white shadow-[0_4px_32px_rgba(0,0,0,0.06)]">
-                  <table className="w-full table-fixed border-collapse bg-white">
+                <div className="min-w-[600px] overflow-hidden rounded-[16px] border border-[#E8E4E0] bg-[#FAF8F6] shadow-[0_4px_32px_rgba(0,0,0,0.06)]">
+                  <table className="w-full table-fixed border-collapse bg-[#FAF8F6]">
                     <colgroup>
                       <col className="w-[40%]" />
                       <col className="w-[30%]" />
                       <col className="w-[30%]" />
                     </colgroup>
                     <thead>
-                      <tr className="border-b-2 border-[#E8E4E0] bg-white">
-                        <th className="bg-[#F8F5F2] px-5 py-6 text-left align-bottom text-[14px] font-medium text-[#1C1C1C]">Category</th>
-                        <th className="border-l-[3px] border-r-[3px] border-t-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-6 text-center align-bottom text-[15px] font-bold text-primary">D-Mannose</th>
-                        <th className="px-5 py-6 text-center align-bottom text-[14px] font-semibold text-[#3D3D3D]">Antibiotics</th>
+                      <tr className="border-b-2 border-[#E8E4E0] bg-[#FAF8F6]">
+                        <th className="bg-[#FBF0EE] px-5 py-6 text-left align-bottom text-[14px] font-medium text-[#1C1C1C]">Category</th>
+                        <th className="border-l-[3px] border-r-[3px] border-t-[3px] border-[#C8564E] bg-[rgba(200,86,78,0.04)] px-5 py-6 text-center align-bottom text-[15px] font-bold text-primary">D-Mannose</th>
+                        <th className="px-5 py-6 text-center align-bottom text-[14px] font-semibold text-[#4A4540]">Antibiotics</th>
                       </tr>
                     </thead>
                     <tbody>
-                      <tr className="bg-white">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Prevents recurrence</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                      <tr className="bg-[#FAF8F6]">
+                        <td className="border-b border-r border-[#E8E4E0] bg-[#FBF0EE] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Prevents recurrence</td>
+                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C8564E] bg-[rgba(200,86,78,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
                         <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[14px] text-primary font-bold">✕</td>
                       </tr>
-                      <tr className="bg-[#FAFAFA]">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Preserves gut microbiome</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                      <tr className="bg-[#F5F3F1]">
+                        <td className="border-b border-r border-[#E8E4E0] bg-[#FBF0EE] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Preserves gut microbiome</td>
+                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C8564E] bg-[rgba(200,86,78,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
                         <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[14px] text-primary font-bold">✕</td>
                       </tr>
-                      <tr className="bg-white">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">No yeast infection risk</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                      <tr className="bg-[#FAF8F6]">
+                        <td className="border-b border-r border-[#E8E4E0] bg-[#FBF0EE] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">No yeast infection risk</td>
+                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C8564E] bg-[rgba(200,86,78,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
                         <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[14px] text-primary font-bold">✕</td>
                       </tr>
-                      <tr className="bg-[#FAFAFA]">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">No resistance buildup</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                      <tr className="bg-[#F5F3F1]">
+                        <td className="border-b border-r border-[#E8E4E0] bg-[#FBF0EE] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">No resistance buildup</td>
+                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C8564E] bg-[rgba(200,86,78,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
                         <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[14px] text-primary font-bold">✕</td>
                       </tr>
-                      <tr className="bg-white">
-                        <td className="border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Works within 24-48 hrs</td>
-                        <td className="border-l-[3px] border-r-[3px] border-b-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                      <tr className="bg-[#FAF8F6]">
+                        <td className="border-r border-[#E8E4E0] bg-[#FBF0EE] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Works within 24-48 hrs</td>
+                        <td className="border-l-[3px] border-r-[3px] border-b-[3px] border-[#C8564E] bg-[rgba(200,86,78,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
                         <td className="px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
                       </tr>
                     </tbody>
@@ -1096,9 +1096,9 @@ const Index = () => {
             <Reveal delay={90}>
               <div className="mt-12 grid gap-8 lg:grid-cols-[1fr_1fr]">
                 <div className="flex flex-col gap-6">
-                  <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6">
+                  <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-[#FAF8F6] px-7 py-6">
                     <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[hsl(var(--brand-red-tint))]">
-                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C0392B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8564E" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M10 3v4.5L5.5 17a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 7.5V3" />
                         <path d="M9 3h6" />
                         <path d="M8.5 14h7" />
@@ -1109,9 +1109,9 @@ const Index = () => {
                       <p className="mt-1 text-[13px] text-[#9A9A9A]">Every batch certified for purity and potency</p>
                     </div>
                   </div>
-                  <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6">
+                  <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-[#FAF8F6] px-7 py-6">
                     <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[hsl(var(--brand-red-tint))]">
-                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C0392B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8564E" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M6 14c0-5.5 4.5-8 12-8-0.2 6.8-3.7 11-9.2 11C7.1 17 6 15.9 6 14Z" />
                         <path d="M8 16c2.2-2.3 4.8-4.3 8-6" />
                       </svg>
@@ -1121,7 +1121,7 @@ const Index = () => {
                       <p className="mt-1 text-[13px] text-[#9A9A9A]">Vegan, non-GMO, no animal derivatives</p>
                     </div>
                   </div>
-                  <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6">
+                  <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-[#FAF8F6] px-7 py-6">
                     <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#EDF5ED]">
                       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E8B2E" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                         <circle cx="8" cy="9" r="2" />
@@ -1139,11 +1139,11 @@ const Index = () => {
                   </div>
                 </div>
 
-                <div className="flex flex-col justify-center rounded-[12px] border border-[#E8E4E0] bg-white p-8">
+                <div className="flex flex-col justify-center rounded-[12px] border border-[#E8E4E0] bg-[#FAF8F6] p-8">
                   <h3 className="text-[26px] font-medium leading-[1.2] text-[#1C1C1C]" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
                     Stop Managing UTIs. Start Preventing Them.
                   </h3>
-                  <p className="mt-4 text-[15px] leading-[1.75] text-[#5C5C6E]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
+                  <p className="mt-4 text-[15px] leading-[1.75] text-[#4A4540]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
                     Antibiotics treat the infection in front of you. D-Mannose stops the next one from starting. That's the difference between managing a cycle and actually breaking it.
                   </p>
                   <div className="mt-6">
@@ -1171,7 +1171,7 @@ const Index = () => {
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
                   <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Real Women. Real Results. Real Relief.</h2>
-                  <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">These aren't cherry-picked. This is what breaking the cycle actually looks like.</p>
+                  <p className="text-lg text-[#4A4540] mx-auto max-w-2xl">These aren't cherry-picked. This is what breaking the cycle actually looks like.</p>
                 </div>
               </div>
             </Reveal>
@@ -1179,10 +1179,10 @@ const Index = () => {
             <div className="grid gap-6 lg:grid-cols-3">
               {reviewCards.map((review, index) => (
                 <Reveal key={review.name} delay={index * 70}>
-                  <article className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] bg-white p-8">
-                    <p className="mb-3 text-[13px] tracking-[0.14em] text-[#C0392B]">★★★★★</p>
+                  <article className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] bg-[#FAF8F6] p-8">
+                    <p className="mb-3 text-[13px] tracking-[0.14em] text-[#C8564E]">★★★★★</p>
                     <p className="mb-[14px] text-[15px] italic leading-[1.75] text-[#1C1C1C]">{review.text}</p>
-                    <div className="text-[#3D3D3D]">
+                    <div className="text-[#4A4540]">
                       <p className="text-[13px] font-medium text-[#1C1C1C]">{review.name}</p>
                       <p className="text-[12px] text-[#9A9A9A]">{review.date}</p>
                       <p className="mt-1 text-[12px] text-[#2E8B2E]">Verified Purchase</p>
@@ -1212,7 +1212,7 @@ const Index = () => {
                     </button>
                     <div className={`grid transition-all duration-300 ease-out ${openFaq === index ? "grid-rows-[1fr] pt-4" : "grid-rows-[0fr]"}`}>
                       <div className="overflow-hidden">
-                        <p className="text-[16px] leading-[1.8] text-[#3D3D3D]">{item.answer}</p>
+                        <p className="text-[16px] leading-[1.8] text-[#4A4540]">{item.answer}</p>
                       </div>
                     </div>
                   </div>
@@ -1223,7 +1223,7 @@ const Index = () => {
         </section>
 
         <section className="relative w-full overflow-hidden bg-background section-padding">
-          <div className="absolute inset-x-0 bottom-0 h-64 bg-[radial-gradient(ellipse_at_50%_100%,rgba(192,57,43,0.07)_0%,transparent_65%)]" />
+          <div className="absolute inset-x-0 bottom-0 h-64 bg-[radial-gradient(ellipse_at_50%_100%,rgba(200,86,78,0.07)_0%,transparent_65%)]" />
           <div className="content-shell relative text-center">
             <Reveal>
               <div className="section-header mb-0">
@@ -1231,13 +1231,13 @@ const Index = () => {
                 <div className="mt-4">
                   <BotanicalDivider className="mx-auto max-w-40" />
                 </div>
-                <h2 className="mt-6 text-[34px] leading-none text-[#1C1C1C] sm:text-[56px]">Ready To Finally <span className="italic text-[#C0392B]">Break The Cycle?</span></h2>
-                <p className="mx-auto mt-4 max-w-2xl text-[18px] text-[#5C5C6E]">
+                <h2 className="mt-6 text-[34px] leading-none text-[#1C1C1C] sm:text-[56px]">Ready To Finally <span className="italic text-[#C8564E]">Break The Cycle?</span></h2>
+                <p className="mx-auto mt-4 max-w-2xl text-[18px] text-[#4A4540]">
                   Join 50,000+ women who stopped managing UTIs and started preventing them. Backed by our 180-day money back guarantee — the longest in the industry. If it doesn't work, you pay nothing.
                 </p>
               </div>
               <div className="mt-8 flex justify-center">
-                <a href="#offer" className="inline-flex h-14 w-full max-w-[280px] items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[17px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226]">
+                <a href="#offer" className="inline-flex h-14 w-full max-w-[280px] items-center justify-center rounded-[4px] bg-[#C8564E] px-9 text-[17px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#B44B43]">
                   Get Relief Now →
                 </a>
               </div>
