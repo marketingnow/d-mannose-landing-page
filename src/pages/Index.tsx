@@ -562,11 +562,7 @@ const Index = () => {
               <Reveal immediate delay={320}>
                 <div className="flex flex-wrap items-center gap-2 text-[13px] text-[#AEAEAE]">
                   <span className="text-[#2E8B2E]">✓</span>
-                  <span>Free shipping over $40</span>
-                  <span>·</span>
-                  <span>30-day guarantee</span>
-                  <span>·</span>
-                  <span>No subscription required</span>
+                  <span>180-Day Money Back Guarantee — If It Doesn't Work, You Pay Nothing</span>
                 </div>
               </Reveal>
             </div>
