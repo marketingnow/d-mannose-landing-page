@@ -613,9 +613,23 @@ const Index = () => {
         <section style={{ backgroundColor: '#F8F5F2', borderTop: '1px solid #E8E4E0', borderBottom: '1px solid #E8E4E0' }} className="w-full py-5">
           <div className="content-shell flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <p className="border-r border-[#E8E4E0] pr-6 font-body text-[11px] uppercase tracking-[0.12em] text-[#9A9A9A]">As Featured In</p>
-            <div className="flex flex-wrap gap-x-12 gap-y-2 font-display text-[15px] italic text-[#AEAEAE]">
-              {pressLogos.map((logo) => (
-                <span key={logo}>{logo}</span>
+            <div className="flex flex-wrap items-center gap-x-12 gap-y-2" style={{ padding: '0 48px' }}>
+              {[
+                'https://healthlabsnutra.com/d-mannose-26/Womens-Health.png',
+                'https://healthlabsnutra.com/d-mannose-26/Cosmopolitan.png',
+                'https://healthlabsnutra.com/d-mannose-26/Healthline.svg.png',
+                'https://healthlabsnutra.com/d-mannose-26/Prevention.png',
+                'https://healthlabsnutra.com/d-mannose-26/Shape.png',
+              ].map((url) => (
+                <img
+                  key={url}
+                  src={url}
+                  alt=""
+                  className="block transition-opacity duration-200"
+                  style={{ height: '28px', width: 'auto', objectFit: 'contain', filter: 'grayscale(100%) brightness(0) opacity(0.45)' }}
+                  onMouseEnter={(e) => { (e.currentTarget as HTMLImageElement).style.filter = 'grayscale(100%) brightness(0) opacity(0.75)'; }}
+                  onMouseLeave={(e) => { (e.currentTarget as HTMLImageElement).style.filter = 'grayscale(100%) brightness(0) opacity(0.45)'; }}
+                />
               ))}
             </div>
           </div>
