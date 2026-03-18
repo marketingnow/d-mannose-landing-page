@@ -96,11 +96,11 @@ export default function OfferSection() {
                 display: "flex",
                 alignItems: "center",
                 gap: 16,
-                padding: "16px 20px",
+                padding: "12px 16px",
                 border: selectedPkg === i ? "2px solid #C0392B" : "1.5px solid #E8E4E0",
                 borderRadius: 10,
                 cursor: "pointer",
-                marginBottom: 10,
+                marginBottom: 8,
                 transition: "all 0.2s ease",
                 background: selectedPkg === i ? "rgba(192,57,43,0.03)" : "transparent",
               }}
