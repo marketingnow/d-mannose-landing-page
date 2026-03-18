@@ -189,7 +189,7 @@ All colors MUST be HSL.
 
   .hover-lift:hover {
     transform: translateY(-4px);
-    box-shadow: 0 16px 40px rgba(192, 57, 43, 0.07);
+    box-shadow: 0 16px 40px rgba(200, 86, 78, 0.07);
   }
 
   .feature-tile {
@@ -200,7 +200,7 @@ All colors MUST be HSL.
     transform: translateY(-4px);
     background: hsl(var(--brand-red-tint));
     border-color: hsl(var(--brand-red));
-    box-shadow: 0 16px 40px rgba(192, 57, 43, 0.07);
+    box-shadow: 0 16px 40px rgba(200, 86, 78, 0.07);
   }
 
   .botanical-divider {
