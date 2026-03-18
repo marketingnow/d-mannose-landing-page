@@ -1231,9 +1231,9 @@ const Index = () => {
                 <div className="mt-4">
                   <BotanicalDivider className="mx-auto max-w-40" />
                 </div>
-                <h2 className="mt-6 text-[34px] leading-none text-[#1C1C1C] sm:text-[56px]">Ready to feel like <span className="italic text-[#C0392B]">yourself again?</span></h2>
+                <h2 className="mt-6 text-[34px] leading-none text-[#1C1C1C] sm:text-[56px]">Ready To Finally <span className="italic text-[#C0392B]">Break The Cycle?</span></h2>
                 <p className="mx-auto mt-4 max-w-2xl text-[18px] text-[#5C5C6E]">
-                  Gentle support, premium purity, and the kind of daily ritual that makes relief feel beautifully simple.
+                  Join 50,000+ women who stopped managing UTIs and started preventing them. Backed by our 180-day money back guarantee — the longest in the industry. If it doesn't work, you pay nothing.
                 </p>
               </div>
               <div className="mt-8 flex justify-center">
