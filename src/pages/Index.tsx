@@ -21,23 +21,22 @@ const navLinks = [
 
 const benefits = [
   {
-    title: "Supports Bladder Flush",
-    description: "Helps your body gently clear what it doesn't need with targeted urinary tract support.",
+    title: "Stops Bacteria From Sticking",
+    description: "Most UTI treatments kill bacteria after the infection starts. D-Mannose works upstream — it coats the bladder wall so E. coli can't attach in the first place. No attachment, no infection.",
   },
   {
-    title: "Gentle on Your Gut",
-    description: "A soothing daily ritual without the harshness, heaviness, or unnecessary extras.",
+    title: "Breaks The Recurring Cycle",
+    description: "If you've had more than two UTIs in a year, antibiotics aren't solving the root problem. D-Mannose addresses why it keeps coming back — not just the symptom in front of you right now.",
   },
   {
-    title: "Fast-Acting Formula",
-    description: "Designed for women who want calming support now, not weeks from now.",
+    title: "No Antibiotics. No Side Effects.",
+    description: "No wiping out your gut microbiome. No yeast infections from antibiotics. No building resistance. Just a simple sugar molecule your body already knows how to handle.",
   },
   {
-    title: "3rd-Party Lab Tested",
-    description: "Purity-verified and carefully screened so every scoop feels considered and clean.",
+    title: "Fast-Acting Relief",
+    description: "Most women feel a difference within 24-48 hours. Because when bacteria can't cling to your bladder wall, your body clears them fast — the way it was designed to.",
   },
 ];
-
 const testimonials = [
   {
     customer: "[CUSTOMER A — Stock portrait photos]",
