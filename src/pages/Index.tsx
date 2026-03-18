@@ -651,7 +651,7 @@ const Index = () => {
                   isIllustration: false,
                 },
                 {
-                  image: "https://healthlabsnutra.com/d-mannose-26/condition-recurrent.jpg",
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-recurrent.png",
                   title: "Recurrent UTIs",
                   description: "40% of women experience a repeat UTI within six months. D-Mannose taken daily significantly reduces recurrence without resistance risk.",
                   tags: ["Repeat infections", "Antibiotic resistance", "Gut disruption"],
