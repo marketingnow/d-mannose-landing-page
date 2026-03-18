@@ -544,7 +544,7 @@ const Index = () => {
 
               <Reveal immediate delay={160}>
                 <p className="mb-9 max-w-[460px] text-[16px] leading-[1.85] text-[#5C5C6E] md:text-[18px]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
-                  Plant-based urinary tract support — clinically studied, antibiotic-free, and gentle on your gut. Trusted by women who are done with the cycle of recurring UTIs and endless prescriptions.
+                  D-Mannose works differently than anything your doctor has prescribed. Here's why women who struggle with recurring UTIs are switching — and never looking back.
                 </p>
               </Reveal>
 
