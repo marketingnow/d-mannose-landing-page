@@ -635,13 +635,13 @@ const Index = () => {
               <span style={{ fontSize: '48px', fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontStyle: 'italic', color: '#C0392B', textAlign: 'center', display: 'block', marginBottom: '16px', lineHeight: 1.1 }} className="max-[768px]:!text-[36px]">
                 use it for.
               </span>
-              <p style={{ fontSize: '17px', fontFamily: "'DM Sans', sans-serif", color: '#5C5C6E', lineHeight: 1.8, maxWidth: '640px', margin: '0 auto 56px', textAlign: 'center' }}>
+              <p style={{ fontSize: '17px', fontFamily: "'DM Sans', sans-serif", color: '#5C5C6E', lineHeight: 1.8, maxWidth: '640px', margin: '0 auto 56px', textAlign: 'center' }} className="!text-[#5C5C6E]">
                 D-Mannose is a naturally occurring sugar that works by binding to E. coli bacteria in the urinary tract before they can grip your bladder wall. When you urinate, those bacteria flush out with it. Here's where women find it most helpful.
               </p>
             </div>
 
             {/* Card Grid */}
-            <div className="grid gap-6 max-[600px]:grid-cols-1 min-[601px]:max-[900px]:grid-cols-2 min-[901px]:grid-cols-3">
+            <div className="grid gap-6 max-[600px]:grid-cols-1 min-[601px]:max-[900px]:grid-cols-2 min-[901px]:grid-cols-3" style={{ alignItems: 'stretch' }}>
               {[
                 {
                   image: "https://healthlabsnutra.com/d-mannose-26/condition-uti.png",
@@ -688,11 +688,11 @@ const Index = () => {
               ].map((card, index) => (
                 <Reveal key={card.title} delay={index * 70}>
                   <article
-                    className="overflow-hidden rounded-[14px] border border-[#E8E4E0] bg-white transition-all duration-[250ms] ease-out hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(192,57,43,0.08)]"
+                    className="flex h-full flex-col overflow-hidden rounded-[14px] border border-[#E8E4E0] bg-white transition-all duration-[250ms] ease-out hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(192,57,43,0.08)]"
                   >
                     {/* Image Area */}
                     <div
-                      className="relative overflow-hidden max-[600px]:h-[200px]"
+                      className="relative shrink-0 overflow-hidden max-[600px]:h-[200px]"
                       style={{
                         height: '220px',
                         ...(card.isIllustration ? { background: '#FFF5F5' } : {}),
@@ -701,11 +701,11 @@ const Index = () => {
                       <img
                         src={card.image}
                         alt={card.title}
-                        className="h-full w-full"
+                        className="block h-full w-full"
                         style={{
                           objectFit: card.isIllustration ? 'contain' : 'cover',
                           objectPosition: 'center',
-                          ...(card.isIllustration ? { padding: '16px' } : {}),
+                          ...(card.isIllustration ? { width: '85%', margin: '0 auto' } : {}),
                         }}
                       />
                       {!card.isIllustration && (
@@ -713,14 +713,14 @@ const Index = () => {
                           className="pointer-events-none absolute bottom-0 left-0 right-0"
                           style={{
                             height: '80px',
-                            background: 'linear-gradient(to top, rgba(0,0,0,0.45) 0%, transparent 100%)',
+                            background: 'linear-gradient(to top, rgba(0,0,0,0.3) 0%, transparent 60%)',
                           }}
                         />
                       )}
                     </div>
 
                     {/* Text Area */}
-                    <div className="bg-white max-[600px]:p-[16px_18px_18px]" style={{ padding: '20px 22px 22px' }}>
+                    <div className="flex-1 bg-white max-[600px]:p-[16px_18px_18px]" style={{ padding: '20px 22px 22px' }}>
                       <h3
                         className="max-[600px]:!text-[20px]"
                         style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: '22px', fontWeight: 500, color: '#1C1C1C', marginBottom: '8px', lineHeight: 1.2 }}
