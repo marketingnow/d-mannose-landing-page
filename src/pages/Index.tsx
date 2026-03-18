@@ -679,7 +679,7 @@ const Index = () => {
                   isIllustration: false,
                 },
                 {
-                  image: "https://healthlabsnutra.com/d-mannose-26/condition-menopause.jpg",
+                  image: "https://healthlabsnutra.com/d-mannose-26/condition-menopause.png",
                   title: "Menopause & UTIs",
                   description: "Declining oestrogen thins the urethral lining, making bacterial adhesion easier. D-Mannose works independently of hormonal changes.",
                   tags: ["Menopause-related UTIs", "Nighttime urgency", "Works alongside HRT"],
