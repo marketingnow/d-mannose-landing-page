@@ -21,101 +21,96 @@ const navLinks = [
 
 const benefits = [
   {
-    title: "Supports Bladder Flush",
-    description: "Helps your body gently clear what it doesn't need with targeted urinary tract support.",
+    title: "Stops Bacteria From Sticking",
+    description: "Most UTI treatments kill bacteria after the infection starts. D-Mannose works upstream — it coats the bladder wall so E. coli can't attach in the first place. No attachment, no infection.",
   },
   {
-    title: "Gentle on Your Gut",
-    description: "A soothing daily ritual without the harshness, heaviness, or unnecessary extras.",
+    title: "Breaks The Recurring Cycle",
+    description: "If you've had more than two UTIs in a year, antibiotics aren't solving the root problem. D-Mannose addresses why it keeps coming back — not just the symptom in front of you right now.",
   },
   {
-    title: "Fast-Acting Formula",
-    description: "Designed for women who want calming support now, not weeks from now.",
+    title: "No Antibiotics. No Side Effects.",
+    description: "No wiping out your gut microbiome. No yeast infections from antibiotics. No building resistance. Just a simple sugar molecule your body already knows how to handle.",
   },
   {
-    title: "3rd-Party Lab Tested",
-    description: "Purity-verified and carefully screened so every scoop feels considered and clean.",
+    title: "Fast-Acting Relief",
+    description: "Most women feel a difference within 24-48 hours. Because when bacteria can't cling to your bladder wall, your body clears them fast — the way it was designed to.",
   },
 ];
-
 const testimonials = [
   {
     customer: "[CUSTOMER A — Stock portrait photos]",
-    name: "Alicia, 31",
-    quote: "I keep it on my counter and reach for it the second I feel off. It works fast and feels incredibly clean.",
+    name: "Sarah M., 42 — Colorado",
+    quote: "I had 6 UTIs in 12 months. My doctor just kept giving me antibiotics and I kept getting yeast infections from them. A friend told me about D-Mannose and I was skeptical. That was 8 months ago. I haven't had a single UTI since. I actually cried when I realized the cycle was finally broken.",
   },
   {
     customer: "[CUSTOMER B — Stock portrait photos]",
-    name: "Morgan, 42",
-    quote: "No pills, no weird aftertaste, no stomach drama. Just relief that actually fits my routine.",
+    name: "Jennifer K., 38 — New York",
+    quote: "I travel for work constantly and UTIs were destroying my life. I was terrified every trip. I've been taking this for 4 months and I've had zero infections. Zero. I take it before long flights now as a precaution and it just works. Why did no one tell me about this sooner?",
   },
   {
     customer: "[CUSTOMER C — Stock portrait photos]",
-    name: "Priya, 36",
-    quote: "This is the first urinary tract supplement that feels premium, gentle, and dependable all at once.",
+    name: "Rachel T., 51 — Texas",
+    quote: "My gynecologist actually recommended I look into D-Mannose after my fourth UTI in a year. I wish she had mentioned it the first time. Three months in, no recurrence. My gut health is better too since I'm off the constant antibiotics cycle.",
   },
 ];
-
 const features = [
-  "Pure D-Mannose",
-  "Easy-dissolve powder",
-  "Vegan & non-GMO",
-  "Sugar-free",
-  "30-day supply",
-  "No pills",
-  "Clinically studied",
-  "Eco packaging",
+  "2,000mg Per Serving",
+  "Pure D-Mannose. Nothing Else.",
+  "Non-GMO Sourced",
+  "Third-Party Lab Tested",
+  "Works With Your Body",
+  "Doctor Acknowledged",
+  "Easy Daily Use",
+  "180-Day Money Back",
 ];
-
 
 const reviewCards = [
   {
-    name: "Jenna M.",
-    date: "March 2, 2026",
-    text: "I noticed a difference within two days. The powder dissolves instantly and actually makes me feel in control again.",
+    name: "Diana R. — Verified Purchase",
+    date: "",
+    text: "I've spent thousands on doctor visits, urgent care, and prescriptions over the last three years. This bottle costs less than one urgent care copay. I'm mad it took me this long to find it.",
   },
   {
-    name: "Rachel T.",
-    date: "February 18, 2026",
-    text: "Beautiful packaging, but more importantly it works. I love that there are no fillers or giant capsules.",
+    name: "Ashley W. — Verified Purchase",
+    date: "",
+    text: "I started taking D-Mannose before and after intimacy like I read to do. No infections in 7 months. Genuinely life changing.",
   },
   {
-    name: "Camila R.",
-    date: "January 27, 2026",
-    text: "I subscribed after one jar. It is now a permanent part of my travel and morning routine.",
+    name: "Monica L. — Verified Purchase",
+    date: "",
+    text: "I was on a low-dose antibiotic EVERY DAY for a year as 'prevention.' My gut was a mess. My doctor finally suggested I try D-Mannose instead. I haven't touched an antibiotic in 5 months. My digestion is better. My energy is better. I feel like myself again.",
   },
 ];
-
 const faqs = [
   {
-    question: "How much should I take?",
-    answer: "Mix one teaspoon into water once daily, or follow your practitioner’s guidance for short-term support.",
+    question: "How is D-Mannose different from cranberry supplements?",
+    answer: "Cranberry works by making the bladder environment more acidic — it's indirect and inconsistent. D-Mannose works by physically binding to E. coli (the bacteria behind 90% of UTIs) and flushing it out. It's a more direct mechanism, which is why the research on it is stronger.",
   },
   {
-    question: "How soon will I feel relief?",
-    answer: "Many women report feeling a difference within 24–48 hours, though individual timing can vary.",
+    question: "Can I take this if I'm currently on antibiotics?",
+    answer: "Yes. D-Mannose doesn't interfere with antibiotics. Many women take both during an active infection and then continue D-Mannose alone for prevention.",
   },
   {
-    question: "Is it safe to use long-term?",
-    answer: "D-Mannose is commonly used as part of a consistent routine, but long-term use should always align with your healthcare professional’s advice.",
+    question: "How long until I see results?",
+    answer: "During an active UTI, most women notice improvement within 24-48 hours. For prevention, give it 30 days of consistent daily use to feel confident in the protection.",
   },
   {
-    question: "Can I take it while pregnant?",
-    answer: "If you are pregnant or trying to conceive, check with your physician before adding any supplement to your routine.",
+    question: "Is this safe for long-term use?",
+    answer: "D-Mannose is a naturally occurring sugar found in many fruits. It's considered safe for long-term daily use and doesn't carry the risks associated with long-term antibiotic use.",
   },
   {
-    question: "Does it have any taste?",
-    answer: "It has a very light, naturally sweet taste that disappears easily when mixed into water.",
+    question: "What if it doesn't work for me?",
+    answer: "You're covered by our 180-day money back guarantee — the longest in the industry. If you don't break the cycle, you get every penny back. No hoops, no hassle.",
   },
 ];
-
 const pressLogos = ["Mindbodygreen", "Healthline", "Well + Good", "Forbes Health", "Byrdie"];
 const trustBullets = ["100% pure D-mannose", "Zero fillers or binders", "Fast dissolve for easy daily use"];
 const trustStrip = [
   { icon: Lock, label: "Secure" },
   { icon: Package, label: "Ships 24hrs" },
   { icon: RotateCcw, label: "Free returns" },
-  { icon: BadgeCheck, label: "30-day guarantee" },
+  { icon: BadgeCheck, label: "180-day guarantee" },
 ];
 
 const primaryButton =
@@ -535,21 +530,21 @@ const Index = () => {
               <Reveal immediate delay={0}>
                 <div className="mb-5 inline-flex items-center gap-[10px]">
                   <span className="text-[18px] tracking-[2px] text-[#C0392B]">★★★★★</span>
-                  <span className="text-[14px] text-[#9A9A9A]" style={{ fontFamily: "'DM Sans', sans-serif" }}>4.9 out of 5 — 2,847 verified reviews</span>
+                  <span className="text-[14px] text-[#9A9A9A]" style={{ fontFamily: "'DM Sans', sans-serif" }}>Trusted by 50,000+ Women</span>
                 </div>
               </Reveal>
 
               <Reveal immediate delay={80}>
                 <h1 className="mb-5 text-[40px] font-medium leading-[1.1] text-[#1C1C1C] md:text-[64px]" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
-                  Pure Relief,
+                  Finally — A Way To Stop UTIs
                   <br />
-                  <span className="italic text-[#C0392B]">Naturally Sourced.</span>
+                  <span className="italic text-[#C0392B]">From Coming Back.</span>
                 </h1>
               </Reveal>
 
               <Reveal immediate delay={160}>
                 <p className="mb-9 max-w-[460px] text-[16px] leading-[1.85] text-[#5C5C6E] md:text-[18px]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
-                  Plant-based urinary tract support — clinically studied, antibiotic-free, and gentle on your gut. Trusted by women who are done with the cycle of recurring UTIs and endless prescriptions.
+                  D-Mannose works differently than anything your doctor has prescribed. Here's why women who struggle with recurring UTIs are switching — and never looking back.
                 </p>
               </Reveal>
 
@@ -559,7 +554,7 @@ const Index = () => {
                     href="#offer"
                     className="inline-flex h-14 w-full items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[17px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226] md:w-[260px]"
                   >
-                    Get Relief Today →
+                    Get Relief Now →
                   </a>
                 </div>
               </Reveal>
@@ -567,11 +562,7 @@ const Index = () => {
               <Reveal immediate delay={320}>
                 <div className="flex flex-wrap items-center gap-2 text-[13px] text-[#AEAEAE]">
                   <span className="text-[#2E8B2E]">✓</span>
-                  <span>Free shipping over $40</span>
-                  <span>·</span>
-                  <span>30-day guarantee</span>
-                  <span>·</span>
-                  <span>No subscription required</span>
+                  <span>180-Day Money Back Guarantee — If It Doesn't Work, You Pay Nothing</span>
                 </div>
               </Reveal>
             </div>
@@ -865,7 +856,7 @@ const Index = () => {
                 <span className="fine-label text-[13px]">Benefits</span>
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
-                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Why D-Mannose?</h2>
+                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Why D-Mannose Works When Everything Else Hasn't</h2>
                   <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">A refined daily ritual made for women who want fast comfort, clean ingredients, and no compromises.</p>
                 </div>
               </div>
@@ -904,13 +895,13 @@ const Index = () => {
                 <div style={{ display: 'flex', flexDirection: 'column' }}>
                   <img src="https://healthlabsnutra.com/d-mannose-26/before-1.png" alt="Before" style={{ width: '100%', flex: 1, objectFit: 'cover', objectPosition: 'center center', minHeight: '260px', display: 'block' }} />
                   <div className="px-5 py-4">
-                    <p className="text-base text-[#3D3D3D]">That dragging, uneasy feeling that throws your whole day off balance.</p>
+                    <p className="text-base text-[#3D3D3D]">Burning. Urgency. Another doctor visit. Another round of antibiotics. Two weeks of relief… then it starts again.</p>
                   </div>
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', borderLeft: '1px solid #E8E4E0' }}>
                   <img src="https://healthlabsnutra.com/d-mannose-26/after-1.png" alt="After" style={{ width: '100%', flex: 1, objectFit: 'cover', objectPosition: 'center center', minHeight: '260px', display: 'block' }} />
                   <div className="px-5 py-4">
-                    <p className="text-base text-[#3D3D3D]">Clear-headed, comfortable, and back to the routine that feels like you.</p>
+                    <p className="text-base text-[#3D3D3D]">Months without a single UTI. No antibiotics. No side effects. Back to normal — date nights, travel, workouts — without the anxiety of 'what if it comes back.'</p>
                   </div>
                 </div>
               </div>
@@ -942,7 +933,7 @@ const Index = () => {
                 <span className="fine-label text-[13px]">Social proof</span>
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
-                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Real women. Real relief.</h2>
+                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">50,000+ Women Have Finally Broken The Cycle</h2>
                   <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">Thousands of women trust this formula when they want something gentle, fast, and easy to keep consistent.</p>
                 </div>
               </div>
@@ -980,7 +971,7 @@ const Index = () => {
                 <span className="fine-label text-[13px]">Ingredients & features</span>
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
-                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Everything you need. Nothing you don't.</h2>
+                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">What Makes Ours Different</h2>
                   <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">Pure, unfussy support built around one ingredient women actually want to take every day.</p>
                 </div>
               </div>
@@ -1039,13 +1030,13 @@ const Index = () => {
                   Why HealthLabs Nutra
                 </span>
                 <h2 className="text-[36px] font-medium leading-none text-[#1C1C1C] md:text-[48px]">
-                  Pure. Dosed Correctly.
+                  Why Women Are Switching From
                 </h2>
                 <h2 className="mt-1 text-[36px] font-medium italic leading-none text-primary md:text-[48px]">
-                  Simply More Effective.
+                  Antibiotics To D-Mannose
                 </h2>
                 <p className="mx-auto mt-4 mb-14 max-w-[580px] text-[17px] leading-[1.75] text-[#5C5C6E]">
-                  Most D-Mannose products cut corners with fillers, underdosing, and zero testing. Here's how we compare.
+                  See how the two approaches actually stack up
                 </p>
               </div>
             </Reveal>
@@ -1053,92 +1044,45 @@ const Index = () => {
             <Reveal delay={40}>
               <p className="mb-2 text-center text-[12px] text-[#AEAEAE] md:hidden">← Scroll to compare →</p>
               <div className="overflow-x-auto [-webkit-overflow-scrolling:touch]">
-                <div className="min-w-[900px] overflow-hidden rounded-[16px] border border-[#E8E4E0] bg-white shadow-[0_4px_32px_rgba(0,0,0,0.06)]">
+                <div className="min-w-[600px] overflow-hidden rounded-[16px] border border-[#E8E4E0] bg-white shadow-[0_4px_32px_rgba(0,0,0,0.06)]">
                   <table className="w-full table-fixed border-collapse bg-white">
                     <colgroup>
-                      <col className="w-[26%]" />
-                      <col className="w-[37%]" />
-                      <col className="w-[18.5%]" />
-                      <col className="w-[18.5%]" />
+                      <col className="w-[40%]" />
+                      <col className="w-[30%]" />
+                      <col className="w-[30%]" />
                     </colgroup>
                     <thead>
                       <tr className="border-b-2 border-[#E8E4E0] bg-white">
-                        <th className="bg-[#F8F5F2] px-5 py-6 align-bottom" />
-                        <th className="border-l-[3px] border-r-[3px] border-t-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-6 align-bottom">
-                          <div className="text-center">
-                            <div className="mx-auto mb-3 flex h-[100px] w-[100px] items-center justify-center rounded-[12px] border border-[rgba(192,57,43,0.2)] bg-[hsl(var(--brand-red-tint))] px-3 text-center text-[11px] text-primary">
-                              📸 Product Image
-                            </div>
-                            <span className="block text-[15px] font-bold text-primary">HealthLabs Nutra</span>
-                            <span className="mt-0.5 block text-[12px] text-[#9A9A9A]">D-Mannose 1000mg</span>
-                          </div>
-                        </th>
-                        <th className="px-5 py-6 align-bottom">
-                          <div className="text-center">
-                            <div className="mx-auto mb-3 flex h-[70px] w-[70px] items-center justify-center rounded-[8px] border border-[#E8E4E0] bg-[#F8F5F2] px-2 text-center text-[10px] text-[#AEAEAE]">
-                              📸 Product Image
-                            </div>
-                            <span className="block text-[14px] font-semibold text-[#3D3D3D]">Generic Brand</span>
-                          </div>
-                        </th>
-                        <th className="px-5 py-6 align-bottom">
-                          <div className="text-center">
-                            <div className="mx-auto mb-3 flex h-[70px] w-[70px] items-center justify-center rounded-[8px] border border-[#E8E4E0] bg-[#F8F5F2] px-2 text-center text-[10px] text-[#AEAEAE]">
-                              📸 Product Image
-                            </div>
-                            <span className="block text-[14px] font-semibold text-[#3D3D3D]">Budget Brand</span>
-                          </div>
-                        </th>
+                        <th className="bg-[#F8F5F2] px-5 py-6 text-left align-bottom text-[14px] font-medium text-[#1C1C1C]">Category</th>
+                        <th className="border-l-[3px] border-r-[3px] border-t-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-6 text-center align-bottom text-[15px] font-bold text-primary">D-Mannose</th>
+                        <th className="px-5 py-6 text-center align-bottom text-[14px] font-semibold text-[#3D3D3D]">Antibiotics</th>
                       </tr>
                     </thead>
                     <tbody>
                       <tr className="bg-white">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Dosage</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">1,000mg per capsule</span> — the clinical dose</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> 500mg or less per serving</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Dose not disclosed</td>
+                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Prevents recurrence</td>
+                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[14px] text-primary font-bold">✕</td>
                       </tr>
                       <tr className="bg-[#FAFAFA]">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Purity</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">100% pure D-Mannose</span> — nothing added</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Blended with fillers and flow agents</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Undisclosed blend</td>
+                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Preserves gut microbiome</td>
+                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[14px] text-primary font-bold">✕</td>
                       </tr>
                       <tr className="bg-white">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Lab Testing</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">3rd party certified</span> — every batch</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> No independent testing</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> No certificate of analysis</td>
+                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">No yeast infection risk</td>
+                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[14px] text-primary font-bold">✕</td>
                       </tr>
                       <tr className="bg-[#FAFAFA]">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Gut Impact</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">Zero gut disruption</span> — microbiome intact</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> May contain additives affecting digestion</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Unknown ingredients, unknown impact</td>
+                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">No resistance buildup</td>
+                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[14px] text-primary font-bold">✕</td>
                       </tr>
                       <tr className="bg-white">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Suitable For</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">Vegan, non-GMO, allergen-free</span></td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> May contain dairy or gelatin capsule</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Not certified vegan or non-GMO</td>
-                      </tr>
-                      <tr className="bg-[#FAFAFA]">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Antibiotic Alternative</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">Clinically studied</span> — comparable to prophylactic antibiotics</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Insufficient dose for clinical effect</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> No clinical evidence at their dose</td>
-                      </tr>
-                      <tr className="bg-white">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Resistance Risk</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">Zero</span> — mechanical action, no chemical resistance possible</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Unknown — often taken alongside antibiotics</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Unknown</td>
-                      </tr>
-                      <tr className="bg-[#FAFAFA]">
-                        <td className="border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Guarantee</td>
-                        <td className="border-l-[3px] border-r-[3px] border-b-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">30-day money-back guarantee</span></td>
-                        <td className="px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> No guarantee</td>
-                        <td className="px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> No guarantee</td>
+                        <td className="border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Works within 24-48 hrs</td>
+                        <td className="border-l-[3px] border-r-[3px] border-b-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                        <td className="px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
                       </tr>
                     </tbody>
                   </table>
@@ -1150,58 +1094,68 @@ const Index = () => {
             </Reveal>
 
             <Reveal delay={90}>
-              <div className="mt-12 flex flex-col gap-6 md:flex-row md:justify-center">
-                <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6 md:max-w-[320px]">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[hsl(var(--brand-red-tint))]">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C0392B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M10 3v4.5L5.5 17a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 7.5V3" />
-                      <path d="M9 3h6" />
-                      <path d="M8.5 14h7" />
-                    </svg>
+              <div className="mt-12 grid gap-8 lg:grid-cols-[1fr_1fr]">
+                <div className="flex flex-col gap-6">
+                  <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[hsl(var(--brand-red-tint))]">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C0392B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M10 3v4.5L5.5 17a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 7.5V3" />
+                        <path d="M9 3h6" />
+                        <path d="M8.5 14h7" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p className="text-[15px] font-semibold text-[#1C1C1C]">3rd Party Lab Tested</p>
+                      <p className="mt-1 text-[13px] text-[#9A9A9A]">Every batch certified for purity and potency</p>
+                    </div>
                   </div>
-                  <div>
-                    <p className="text-[15px] font-semibold text-[#1C1C1C]">3rd Party Lab Tested</p>
-                    <p className="mt-1 text-[13px] text-[#9A9A9A]">Every batch certified for purity and potency</p>
+                  <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[hsl(var(--brand-red-tint))]">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C0392B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M6 14c0-5.5 4.5-8 12-8-0.2 6.8-3.7 11-9.2 11C7.1 17 6 15.9 6 14Z" />
+                        <path d="M8 16c2.2-2.3 4.8-4.3 8-6" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p className="text-[15px] font-semibold text-[#1C1C1C]">100% Plant-Based</p>
+                      <p className="mt-1 text-[13px] text-[#9A9A9A]">Vegan, non-GMO, no animal derivatives</p>
+                    </div>
+                  </div>
+                  <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#EDF5ED]">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E8B2E" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                        <circle cx="8" cy="9" r="2" />
+                        <circle cx="16" cy="9" r="2" />
+                        <circle cx="12" cy="7.5" r="2" />
+                        <path d="M4.8 17c.7-1.8 1.9-2.8 3.2-2.8 1 0 1.8.3 2.5 1" />
+                        <path d="M13.5 15.2c.7-.7 1.6-1 2.5-1 1.3 0 2.5 1 3.2 2.8" />
+                        <path d="M9 17c.8-2.2 2-3.2 3-3.2s2.2 1 3 3.2" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p className="text-[15px] font-semibold text-[#1C1C1C]">50,000+ Customers</p>
+                      <p className="mt-1 text-[13px] text-[#9A9A9A]">4.9 average rating across 2,847 reviews</p>
+                    </div>
                   </div>
                 </div>
-                <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6 md:max-w-[320px]">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[hsl(var(--brand-red-tint))]">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C0392B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M6 14c0-5.5 4.5-8 12-8-0.2 6.8-3.7 11-9.2 11C7.1 17 6 15.9 6 14Z" />
-                      <path d="M8 16c2.2-2.3 4.8-4.3 8-6" />
-                    </svg>
-                  </div>
-                  <div>
-                    <p className="text-[15px] font-semibold text-[#1C1C1C]">100% Plant-Based</p>
-                    <p className="mt-1 text-[13px] text-[#9A9A9A]">Vegan, non-GMO, no animal derivatives</p>
-                  </div>
-                </div>
-                <div className="flex flex-1 items-center gap-4 rounded-[12px] border border-[#E8E4E0] bg-white px-7 py-6 md:max-w-[320px]">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#EDF5ED]">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E8B2E" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                      <circle cx="8" cy="9" r="2" />
-                      <circle cx="16" cy="9" r="2" />
-                      <circle cx="12" cy="7.5" r="2" />
-                      <path d="M4.8 17c.7-1.8 1.9-2.8 3.2-2.8 1 0 1.8.3 2.5 1" />
-                      <path d="M13.5 15.2c.7-.7 1.6-1 2.5-1 1.3 0 2.5 1 3.2 2.8" />
-                      <path d="M9 17c.8-2.2 2-3.2 3-3.2s2.2 1 3 3.2" />
-                    </svg>
-                  </div>
-                  <div>
-                    <p className="text-[15px] font-semibold text-[#1C1C1C]">50,000+ Customers</p>
-                    <p className="mt-1 text-[13px] text-[#9A9A9A]">4.9 average rating across 2,847 reviews</p>
-                  </div>
-                </div>
-              </div>
 
-              <div className="mt-10 text-center">
-                <a
-                  href="#offer"
-                  className="inline-flex h-[52px] w-[240px] items-center justify-center rounded-[4px] bg-primary text-[16px] font-medium tracking-[0.04em] text-primary-foreground transition-all duration-200 hover:-translate-y-[1px] hover:bg-[hsl(var(--brand-red-dark))]"
-                >
-                  Get Relief Today →
-                </a>
-                <p className="mt-3 text-center text-[13px] text-[#AEAEAE]">Free shipping over $40 · 30-day guarantee</p>
+                <div className="flex flex-col justify-center rounded-[12px] border border-[#E8E4E0] bg-white p-8">
+                  <h3 className="text-[26px] font-medium leading-[1.2] text-[#1C1C1C]" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
+                    Stop Managing UTIs. Start Preventing Them.
+                  </h3>
+                  <p className="mt-4 text-[15px] leading-[1.75] text-[#5C5C6E]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
+                    Antibiotics treat the infection in front of you. D-Mannose stops the next one from starting. That's the difference between managing a cycle and actually breaking it.
+                  </p>
+                  <div className="mt-6">
+                    <a
+                      href="#offer"
+                      className="inline-flex h-[52px] w-[240px] items-center justify-center rounded-[4px] bg-primary text-[16px] font-medium tracking-[0.04em] text-primary-foreground transition-all duration-200 hover:-translate-y-[1px] hover:bg-[hsl(var(--brand-red-dark))]"
+                    >
+                      Get Relief Now →
+                    </a>
+                    <p className="mt-3 text-[13px] text-[#AEAEAE]">Free shipping on 3+ bottles · 180-day guarantee</p>
+                  </div>
+                </div>
               </div>
             </Reveal>
           </div>
@@ -1213,11 +1167,11 @@ const Index = () => {
           <div className="content-shell">
             <Reveal>
               <div className="section-header mx-auto flex max-w-3xl flex-col gap-4 items-center text-center">
-                <span className="fine-label text-[13px]">Reviews & FAQ</span>
+                <span className="fine-label text-[13px]">Reviews</span>
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
-                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">50,000+ happy bladders can't be wrong.</h2>
-                  <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">Read what women say after making D-Mannose Powder part of the routine they actually stick with.</p>
+                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Real Women. Real Results. Real Relief.</h2>
+                  <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">These aren't cherry-picked. This is what breaking the cycle actually looks like.</p>
                 </div>
               </div>
             </Reveal>
@@ -1239,7 +1193,12 @@ const Index = () => {
             </div>
 
             <Reveal>
-              <div className="mx-auto mt-8 max-w-4xl">
+              <div className="mx-auto mt-16 max-w-4xl">
+                <div className="mx-auto mb-8 flex max-w-3xl flex-col gap-4 items-center text-center">
+                  <span className="fine-label text-[13px]">FAQ</span>
+                  <BotanicalDivider className="mx-auto max-w-40" />
+                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Questions Women Ask Before They Switch</h2>
+                </div>
                 {faqs.map((item, index) => (
                   <div key={item.question} className="border-b border-[#E8E4E0] py-[22px] last:border-b-0">
                     <button
@@ -1272,18 +1231,18 @@ const Index = () => {
                 <div className="mt-4">
                   <BotanicalDivider className="mx-auto max-w-40" />
                 </div>
-                <h2 className="mt-6 text-[34px] leading-none text-[#1C1C1C] sm:text-[56px]">Ready to feel like <span className="italic text-[#C0392B]">yourself again?</span></h2>
+                <h2 className="mt-6 text-[34px] leading-none text-[#1C1C1C] sm:text-[56px]">Ready To Finally <span className="italic text-[#C0392B]">Break The Cycle?</span></h2>
                 <p className="mx-auto mt-4 max-w-2xl text-[18px] text-[#5C5C6E]">
-                  Gentle support, premium purity, and the kind of daily ritual that makes relief feel beautifully simple.
+                  Join 50,000+ women who stopped managing UTIs and started preventing them. Backed by our 180-day money back guarantee — the longest in the industry. If it doesn't work, you pay nothing.
                 </p>
               </div>
               <div className="mt-8 flex justify-center">
                 <a href="#offer" className="inline-flex h-14 w-full max-w-[280px] items-center justify-center rounded-[4px] bg-[#C0392B] px-9 text-[17px] font-medium tracking-[0.04em] text-white transition-all duration-200 ease-out hover:-translate-y-px hover:bg-[#A93226]">
-                  Get Relief Today →
+                  Get Relief Now →
                 </a>
               </div>
               <p className="mt-5 text-[13px] text-[#AEAEAE]">
-                Free U.S. shipping over $50 · 30-day guarantee · Responsibly made in the USA
+                180-day money back guarantee · Free shipping on 3 and 6 bottle orders · Ships from Canada
               </p>
             </Reveal>
           </div>

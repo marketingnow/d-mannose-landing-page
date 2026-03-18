@@ -175,9 +175,9 @@ export default function OfferSection() {
           {/* Trust Strip */}
           <div style={{ display: "flex", alignItems: "center", gap: 20, flexWrap: "wrap", marginTop: 16, borderTop: "1px solid #F0EDED", paddingTop: 16, fontSize: 12, color: "#AEAEAE" }}>
             <span>🔒 Secure checkout</span>
-            <span>↩ 30-day money-back guarantee</span>
+            <span>↩ 180-day guarantee</span>
             <span>📦 Ships in 24hrs</span>
-            <span>✓ Lab tested & verified</span>
+            <span>✓ Lab verified</span>
           </div>
 
           {/* Payment Icons */}
