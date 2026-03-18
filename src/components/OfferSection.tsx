@@ -69,7 +69,7 @@ export default function OfferSection() {
           </div>
 
           {/* Description */}
-          <p style={{ fontSize: 15, fontFamily: "'DM Sans', sans-serif", color: "#5C5C6E", lineHeight: 1.75, marginBottom: 24 }}>
+          <p style={{ fontSize: 15, fontFamily: "'DM Sans', sans-serif", color: "#5C5C6E", lineHeight: 1.75, marginBottom: 14 }}>
             Pure D-Mannose at the clinical 2,000mg daily dose. No fillers, no sweeteners, no gut disruption. Just the ingredient that works.
           </p>
 
