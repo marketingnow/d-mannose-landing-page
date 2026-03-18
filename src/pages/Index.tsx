@@ -1044,92 +1044,45 @@ const Index = () => {
             <Reveal delay={40}>
               <p className="mb-2 text-center text-[12px] text-[#AEAEAE] md:hidden">← Scroll to compare →</p>
               <div className="overflow-x-auto [-webkit-overflow-scrolling:touch]">
-                <div className="min-w-[900px] overflow-hidden rounded-[16px] border border-[#E8E4E0] bg-white shadow-[0_4px_32px_rgba(0,0,0,0.06)]">
+                <div className="min-w-[600px] overflow-hidden rounded-[16px] border border-[#E8E4E0] bg-white shadow-[0_4px_32px_rgba(0,0,0,0.06)]">
                   <table className="w-full table-fixed border-collapse bg-white">
                     <colgroup>
-                      <col className="w-[26%]" />
-                      <col className="w-[37%]" />
-                      <col className="w-[18.5%]" />
-                      <col className="w-[18.5%]" />
+                      <col className="w-[40%]" />
+                      <col className="w-[30%]" />
+                      <col className="w-[30%]" />
                     </colgroup>
                     <thead>
                       <tr className="border-b-2 border-[#E8E4E0] bg-white">
-                        <th className="bg-[#F8F5F2] px-5 py-6 align-bottom" />
-                        <th className="border-l-[3px] border-r-[3px] border-t-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-6 align-bottom">
-                          <div className="text-center">
-                            <div className="mx-auto mb-3 flex h-[100px] w-[100px] items-center justify-center rounded-[12px] border border-[rgba(192,57,43,0.2)] bg-[hsl(var(--brand-red-tint))] px-3 text-center text-[11px] text-primary">
-                              📸 Product Image
-                            </div>
-                            <span className="block text-[15px] font-bold text-primary">HealthLabs Nutra</span>
-                            <span className="mt-0.5 block text-[12px] text-[#9A9A9A]">D-Mannose 1000mg</span>
-                          </div>
-                        </th>
-                        <th className="px-5 py-6 align-bottom">
-                          <div className="text-center">
-                            <div className="mx-auto mb-3 flex h-[70px] w-[70px] items-center justify-center rounded-[8px] border border-[#E8E4E0] bg-[#F8F5F2] px-2 text-center text-[10px] text-[#AEAEAE]">
-                              📸 Product Image
-                            </div>
-                            <span className="block text-[14px] font-semibold text-[#3D3D3D]">Generic Brand</span>
-                          </div>
-                        </th>
-                        <th className="px-5 py-6 align-bottom">
-                          <div className="text-center">
-                            <div className="mx-auto mb-3 flex h-[70px] w-[70px] items-center justify-center rounded-[8px] border border-[#E8E4E0] bg-[#F8F5F2] px-2 text-center text-[10px] text-[#AEAEAE]">
-                              📸 Product Image
-                            </div>
-                            <span className="block text-[14px] font-semibold text-[#3D3D3D]">Budget Brand</span>
-                          </div>
-                        </th>
+                        <th className="bg-[#F8F5F2] px-5 py-6 text-left align-bottom text-[14px] font-medium text-[#1C1C1C]">Category</th>
+                        <th className="border-l-[3px] border-r-[3px] border-t-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-6 text-center align-bottom text-[15px] font-bold text-primary">D-Mannose</th>
+                        <th className="px-5 py-6 text-center align-bottom text-[14px] font-semibold text-[#3D3D3D]">Antibiotics</th>
                       </tr>
                     </thead>
                     <tbody>
                       <tr className="bg-white">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Dosage</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">1,000mg per capsule</span> — the clinical dose</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> 500mg or less per serving</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Dose not disclosed</td>
+                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Prevents recurrence</td>
+                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[14px] text-primary font-bold">✕</td>
                       </tr>
                       <tr className="bg-[#FAFAFA]">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Purity</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">100% pure D-Mannose</span> — nothing added</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Blended with fillers and flow agents</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Undisclosed blend</td>
+                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Preserves gut microbiome</td>
+                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[14px] text-primary font-bold">✕</td>
                       </tr>
                       <tr className="bg-white">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Lab Testing</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">3rd party certified</span> — every batch</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> No independent testing</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> No certificate of analysis</td>
+                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">No yeast infection risk</td>
+                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[14px] text-primary font-bold">✕</td>
                       </tr>
                       <tr className="bg-[#FAFAFA]">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Gut Impact</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">Zero gut disruption</span> — microbiome intact</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> May contain additives affecting digestion</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Unknown ingredients, unknown impact</td>
+                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">No resistance buildup</td>
+                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[14px] text-primary font-bold">✕</td>
                       </tr>
                       <tr className="bg-white">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Suitable For</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">Vegan, non-GMO, allergen-free</span></td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> May contain dairy or gelatin capsule</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Not certified vegan or non-GMO</td>
-                      </tr>
-                      <tr className="bg-[#FAFAFA]">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Antibiotic Alternative</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">Clinically studied</span> — comparable to prophylactic antibiotics</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Insufficient dose for clinical effect</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> No clinical evidence at their dose</td>
-                      </tr>
-                      <tr className="bg-white">
-                        <td className="border-b border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Resistance Risk</td>
-                        <td className="border-b border-l-[3px] border-r-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">Zero</span> — mechanical action, no chemical resistance possible</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Unknown — often taken alongside antibiotics</td>
-                        <td className="border-b border-[#F0EDED] px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> Unknown</td>
-                      </tr>
-                      <tr className="bg-[#FAFAFA]">
-                        <td className="border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Guarantee</td>
-                        <td className="border-l-[3px] border-r-[3px] border-b-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] leading-[1.5] text-[#1C1C1C]"><span className="font-bold text-[#2E8B2E]">✓</span> <span className="font-semibold">30-day money-back guarantee</span></td>
-                        <td className="px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> No guarantee</td>
-                        <td className="px-5 py-4 text-center align-middle text-[13px] leading-[1.5] text-[#9A9A9A]"><span className="font-bold text-primary">✗</span> No guarantee</td>
+                        <td className="border-r border-[#E8E4E0] bg-[#F8F5F2] px-5 py-4 text-left align-middle text-[14px] font-medium text-[#1C1C1C]">Works within 24-48 hrs</td>
+                        <td className="border-l-[3px] border-r-[3px] border-b-[3px] border-[#C0392B] bg-[rgba(192,57,43,0.04)] px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
+                        <td className="px-5 py-4 text-center align-middle text-[14px] text-[#2E8B2E] font-bold">✓</td>
                       </tr>
                     </tbody>
                   </table>
