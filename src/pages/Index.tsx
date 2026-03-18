@@ -530,7 +530,7 @@ const Index = () => {
               <Reveal immediate delay={0}>
                 <div className="mb-5 inline-flex items-center gap-[10px]">
                   <span className="text-[18px] tracking-[2px] text-[#C0392B]">★★★★★</span>
-                  <span className="text-[14px] text-[#9A9A9A]" style={{ fontFamily: "'DM Sans', sans-serif" }}>4.9 out of 5 — 2,847 verified reviews</span>
+                  <span className="text-[14px] text-[#9A9A9A]" style={{ fontFamily: "'DM Sans', sans-serif" }}>Trusted by 50,000+ Women</span>
                 </div>
               </Reveal>
 
