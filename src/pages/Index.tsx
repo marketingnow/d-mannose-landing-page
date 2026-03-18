@@ -720,7 +720,7 @@ const Index = () => {
                     </div>
 
                     {/* Text Area */}
-                    <div className="bg-white max-[600px]:p-[16px_18px_18px]" style={{ padding: '20px 22px 22px' }}>
+                    <div className="flex-1 bg-white max-[600px]:p-[16px_18px_18px]" style={{ padding: '20px 22px 22px' }}>
                       <h3
                         className="max-[600px]:!text-[20px]"
                         style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: '22px', fontWeight: 500, color: '#1C1C1C', marginBottom: '8px', lineHeight: 1.2 }}
