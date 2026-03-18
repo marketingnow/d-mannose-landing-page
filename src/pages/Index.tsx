@@ -40,21 +40,20 @@ const benefits = [
 const testimonials = [
   {
     customer: "[CUSTOMER A — Stock portrait photos]",
-    name: "Alicia, 31",
-    quote: "I keep it on my counter and reach for it the second I feel off. It works fast and feels incredibly clean.",
+    name: "Sarah M., 42 — Colorado",
+    quote: "I had 6 UTIs in 12 months. My doctor just kept giving me antibiotics and I kept getting yeast infections from them. A friend told me about D-Mannose and I was skeptical. That was 8 months ago. I haven't had a single UTI since. I actually cried when I realized the cycle was finally broken.",
   },
   {
     customer: "[CUSTOMER B — Stock portrait photos]",
-    name: "Morgan, 42",
-    quote: "No pills, no weird aftertaste, no stomach drama. Just relief that actually fits my routine.",
+    name: "Jennifer K., 38 — New York",
+    quote: "I travel for work constantly and UTIs were destroying my life. I was terrified every trip. I've been taking this for 4 months and I've had zero infections. Zero. I take it before long flights now as a precaution and it just works. Why did no one tell me about this sooner?",
   },
   {
     customer: "[CUSTOMER C — Stock portrait photos]",
-    name: "Priya, 36",
-    quote: "This is the first urinary tract supplement that feels premium, gentle, and dependable all at once.",
+    name: "Rachel T., 51 — Texas",
+    quote: "My gynecologist actually recommended I look into D-Mannose after my fourth UTI in a year. I wish she had mentioned it the first time. Three months in, no recurrence. My gut health is better too since I'm off the constant antibiotics cycle.",
   },
 ];
-
 const features = [
   "Pure D-Mannose",
   "Easy-dissolve powder",
