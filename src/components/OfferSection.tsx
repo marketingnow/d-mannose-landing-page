@@ -63,7 +63,7 @@ export default function OfferSection() {
           </h2>
 
           {/* Stars */}
-          <div style={{ marginBottom: 16, display: "flex", alignItems: "center", gap: 8 }}>
+          <div style={{ marginBottom: 10, display: "flex", alignItems: "center", gap: 8 }}>
             <span style={{ color: "#C0392B", fontSize: 15 }}>★★★★★</span>
             <span style={{ fontSize: 13, color: "#9A9A9A" }}>4.9 out of 5 — 2,847 reviews</span>
           </div>
