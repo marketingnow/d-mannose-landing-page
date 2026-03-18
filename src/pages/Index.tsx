@@ -887,30 +887,33 @@ const Index = () => {
               })}
             </div>
 
-            <div className="mt-6 grid gap-6 lg:grid-cols-2">
-              <Reveal>
-                <div className="min-h-[260px] rounded-[12px] border border-[#E8E4E0] overflow-hidden border-t-[3px] border-t-[#C0392B]">
-                  <div className="px-5 pt-5 pb-3">
-                    <span style={{ fontSize: '13px', fontWeight: 600, letterSpacing: '0.14em', color: '#C0392B', textTransform: 'uppercase' }}>Before</span>
-                  </div>
-                  <img src="https://healthlabsnutra.com/d-mannose-26/before-1.png" alt="Before" style={{ width: '100%', objectFit: 'cover', objectPosition: 'center center', minHeight: '260px', display: 'block' }} />
+            <Reveal>
+              <div className="mt-6 text-center">
+                <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: '42px', fontWeight: 500, color: '#1C1C1C', marginBottom: '12px' }} className="max-md:!text-[30px]">
+                  If the left looks familiar — <em style={{ color: '#C0392B', fontStyle: 'italic' }}>keep reading.</em>
+                </h2>
+                <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: '17px', color: '#5C5C6E', lineHeight: 1.8, maxWidth: '580px', margin: '0 auto 40px' }}>
+                  That constant discomfort, the interrupted sleep, the frustration of UTIs coming back. Stop them before they even start.
+                </p>
+              </div>
+            </Reveal>
+
+            <Reveal>
+              <div className="overflow-hidden rounded-[14px] border border-[#E8E4E0]" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', alignItems: 'stretch' }}>
+                <div style={{ display: 'flex', flexDirection: 'column' }}>
+                  <img src="https://healthlabsnutra.com/d-mannose-26/before-1.png" alt="Before" style={{ width: '100%', flex: 1, objectFit: 'cover', objectPosition: 'center center', minHeight: '260px', display: 'block' }} />
                   <div className="px-5 py-4">
                     <p className="text-base text-[#3D3D3D]">That dragging, uneasy feeling that throws your whole day off balance.</p>
                   </div>
                 </div>
-              </Reveal>
-              <Reveal delay={70}>
-                <div className="min-h-[260px] rounded-[12px] border border-[#E8E4E0] overflow-hidden border-t-[3px] border-t-[#C0392B]">
-                  <div className="px-5 pt-5 pb-3">
-                    <span style={{ fontSize: '13px', fontWeight: 600, letterSpacing: '0.14em', color: '#2E8B2E', textTransform: 'uppercase' }}>After</span>
-                  </div>
-                  <img src="https://healthlabsnutra.com/d-mannose-26/after-1.png" alt="After" style={{ width: '100%', objectFit: 'cover', objectPosition: 'center center', minHeight: '260px', display: 'block' }} />
+                <div style={{ display: 'flex', flexDirection: 'column', borderLeft: '1px solid #E8E4E0' }}>
+                  <img src="https://healthlabsnutra.com/d-mannose-26/after-1.png" alt="After" style={{ width: '100%', flex: 1, objectFit: 'cover', objectPosition: 'center center', minHeight: '260px', display: 'block' }} />
                   <div className="px-5 py-4">
                     <p className="text-base text-[#3D3D3D]">Clear-headed, comfortable, and back to the routine that feels like you.</p>
                   </div>
                 </div>
-              </Reveal>
-            </div>
+              </div>
+            </Reveal>
 
             <Reveal>
               <div className="mt-6 grid overflow-hidden rounded-[12px] border border-[#E8E4E0] bg-white lg:grid-cols-[0.95fr_1.05fr]">
