@@ -56,10 +56,10 @@ export default {
         "surface-alt": "hsl(var(--surface-alt))",
         "surface-warm": "hsl(var(--surface-warm))",
         "surface-sage": "hsl(var(--surface-sage-soft))",
-        "brand-red": "hsl(6 65% 46%)",
+        "brand-red": "hsl(5 47% 55%)",
         "brand-orange": "hsl(14 85% 50%)",
         "brand-green": "hsl(120 52% 36%)",
-        "brand-red-tint": "hsl(6 80% 95%)",
+        "brand-red-tint": "hsl(9 58% 96%)",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
