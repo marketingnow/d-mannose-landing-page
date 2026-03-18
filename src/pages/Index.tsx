@@ -110,7 +110,7 @@ const trustStrip = [
   { icon: Lock, label: "Secure" },
   { icon: Package, label: "Ships 24hrs" },
   { icon: RotateCcw, label: "Free returns" },
-  { icon: BadgeCheck, label: "30-day guarantee" },
+  { icon: BadgeCheck, label: "180-day guarantee" },
 ];
 
 const primaryButton =
