@@ -1030,13 +1030,13 @@ const Index = () => {
                   Why HealthLabs Nutra
                 </span>
                 <h2 className="text-[36px] font-medium leading-none text-[#1C1C1C] md:text-[48px]">
-                  Pure. Dosed Correctly.
+                  Why Women Are Switching From
                 </h2>
                 <h2 className="mt-1 text-[36px] font-medium italic leading-none text-primary md:text-[48px]">
-                  Simply More Effective.
+                  Antibiotics To D-Mannose
                 </h2>
                 <p className="mx-auto mt-4 mb-14 max-w-[580px] text-[17px] leading-[1.75] text-[#5C5C6E]">
-                  Most D-Mannose products cut corners with fillers, underdosing, and zero testing. Here's how we compare.
+                  See how the two approaches actually stack up
                 </p>
               </div>
             </Reveal>
