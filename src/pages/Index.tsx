@@ -856,7 +856,7 @@ const Index = () => {
                 <span className="fine-label text-[13px]">Benefits</span>
                 <BotanicalDivider className="mx-auto max-w-40" />
                 <div className="space-y-3">
-                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Why D-Mannose?</h2>
+                  <h2 className="text-[34px] leading-none text-[#1C1C1C] sm:text-[48px]">Why D-Mannose Works When Everything Else Hasn't</h2>
                   <p className="text-lg text-[#3D3D3D] mx-auto max-w-2xl">A refined daily ritual made for women who want fast comfort, clean ingredients, and no compromises.</p>
                 </div>
               </div>
