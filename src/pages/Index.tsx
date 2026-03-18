@@ -611,10 +611,10 @@ const Index = () => {
         </section>
 
         <section style={{ backgroundColor: '#C0392B', width: '100%', padding: '24px 40px', minHeight: '72px' }}>
-          <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'flex', alignItems: 'center', flexDirection: 'row', flexWrap: 'nowrap', gap: 0 }}>
-            <p style={{ fontSize: '10px', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'rgba(255,255,255,0.6)', whiteSpace: 'nowrap', flexShrink: 0, marginRight: '28px', fontFamily: "'DM Sans', sans-serif" }}>As Featured In</p>
+          <div style={{ maxWidth: '1200px', margin: '0 auto', display: 'flex', alignItems: 'center', flexDirection: 'row', flexWrap: 'nowrap', gap: 0, justifyContent: 'space-between' }}>
+            <p style={{ fontSize: '12px', textTransform: 'uppercase', letterSpacing: '0.16em', color: 'rgba(255,255,255,0.85)', whiteSpace: 'nowrap', flexShrink: 0, marginRight: '28px', fontFamily: "'DM Sans', sans-serif", fontWeight: 500 }}>As Featured In</p>
             <div style={{ display: 'block', width: '1px', height: '28px', background: 'rgba(255,255,255,0.25)', flexShrink: 0, marginRight: '40px' }} />
-            <div style={{ display: 'flex', alignItems: 'center', flexDirection: 'row', flexWrap: 'nowrap', gap: '40px', flex: 1 }}>
+            <div style={{ display: 'flex', alignItems: 'center', flexDirection: 'row', flexWrap: 'nowrap', gap: '64px', flex: 1 }}>
               {[
                 'https://healthlabsnutra.com/d-mannose-26/Womens-Health.png',
                 'https://healthlabsnutra.com/d-mannose-26/Cosmopolitan.png',
@@ -626,9 +626,9 @@ const Index = () => {
                   key={url}
                   src={url}
                   alt=""
-                  style={{ height: '22px', width: 'auto', display: 'block', flexShrink: 0, filter: 'brightness(0) invert(1) opacity(0.75)', transition: 'opacity 0.2s ease' }}
+                  style={{ height: '22px', width: 'auto', display: 'block', flexShrink: 0, filter: 'brightness(0) invert(1) opacity(0.9)', transition: 'opacity 0.2s ease' }}
                   onMouseEnter={(e) => { (e.currentTarget as HTMLImageElement).style.filter = 'brightness(0) invert(1) opacity(1)'; }}
-                  onMouseLeave={(e) => { (e.currentTarget as HTMLImageElement).style.filter = 'brightness(0) invert(1) opacity(0.75)'; }}
+                  onMouseLeave={(e) => { (e.currentTarget as HTMLImageElement).style.filter = 'brightness(0) invert(1) opacity(0.9)'; }}
                 />
               ))}
             </div>
