@@ -16,7 +16,7 @@ export default function OfferSection() {
   return (
     <section
       id="offer"
-      style={{ backgroundColor: "#FAF8F6", width: "100%" }}
+      style={{ backgroundColor: "#FAF8F6", borderTop: "3px solid #C8564E", width: "100%" }}
     >
       <div
         style={{
@@ -52,11 +52,6 @@ export default function OfferSection() {
 
         {/* RIGHT — Purchase Details */}
         <div className="offer-details">
-          {/* Eyebrow */}
-          <p style={{ fontSize: 12, fontFamily: "'DM Sans', sans-serif", textTransform: "uppercase", letterSpacing: "0.1em", color: "#9A9A9A", marginBottom: 8 }}>
-            HealthLabs Nutra — D-Mannose 1000mg
-          </p>
-
           {/* Title */}
           <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: 36, fontWeight: 500, color: "#1C1C1C", marginBottom: 8 }}>
             Extra Strength D-Mannose
