@@ -48,6 +48,17 @@ export default function OfferSection() {
               <span style={{ fontSize: 12, color: "#9A9A9A" }}>Rachel K. — Verified Purchase</span>
             </div>
           </div>
+          {/* Benefit Tags */}
+          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginTop: 16 }}>
+            {benefitTags.map((tag) => (
+              <span
+                key={tag}
+                style={{ background: "#FDE9E6", color: "#C8564E", fontSize: 12, fontWeight: 500, borderRadius: 20, padding: "4px 12px" }}
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
         </div>
 
         {/* RIGHT — Purchase Details */}
@@ -67,18 +78,6 @@ export default function OfferSection() {
           <p style={{ fontSize: 15, fontFamily: "'DM Sans', sans-serif", color: "#4A4540", lineHeight: 1.75, marginBottom: 14 }}>
             Pure D-Mannose at the clinical 2,000mg daily dose. No fillers, no sweeteners, no gut disruption. Just the ingredient that works.
           </p>
-
-          {/* Benefit Tags */}
-          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 18 }}>
-            {benefitTags.map((tag) => (
-              <span
-                key={tag}
-                style={{ background: "#FDE9E6", color: "#C8564E", fontSize: 12, fontWeight: 500, borderRadius: 20, padding: "4px 12px" }}
-              >
-                {tag}
-              </span>
-            ))}
-          </div>
 
           {/* Package Selector */}
           <p style={{ fontSize: 13, fontWeight: 500, color: "#1C1C1C", marginBottom: 8 }}>Select your package</p>
