@@ -16,7 +16,7 @@ export default function OfferSection() {
   return (
     <section
       id="offer"
-      style={{ backgroundColor: "#FAF8F6", borderTop: "3px solid #C8564E", width: "100%" }}
+      style={{ backgroundColor: "#FAF8F6", width: "100%" }}
     >
       <div
         style={{
