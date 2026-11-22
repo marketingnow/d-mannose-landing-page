@@ -1,0 +1,288 @@
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import logo from "@/assets/logo.png";
+
+const C = { coral: "#C8564E", coralHover: "#B44B43", deep: "#8E3A34", off: "#FAF8F6", blush: "#FBF0EE", text: "#4A4540", dark: "#1C1C1C", line: "#E8E4E0" };
+const serif = "'Cormorant Garamond', serif";
+const BOTTLE = "https://healthlabsnutra.com/d-mannose-26/offer-caps-1.png";
+
+const images = [
+  { src: BOTTLE, label: "Bottle front" },
+  { src: "", label: "Supplement Facts" },
+  { src: "", label: "Capsule size" },
+  { src: "", label: "Quality seals" },
+  { src: "", label: "Lifestyle" },
+];
+
+const packages = [
+  { name: "Buy 1", sub: "60 Day Supply", total: 29.99, compare: 39.99, save: "" },
+  { name: "Buy 3", sub: "180 Day Supply", total: 69.99, compare: 89.97, save: "Save 22%" },
+  { name: "Buy 6", sub: "360 Day Supply", total: 119.99, compare: 179.94, save: "Save 33%" },
+];
+
+const bullets = [
+  "Supports a clean, healthy urinary tract",
+  "Helps flush unwanted bacteria naturally",
+  "2,000mg pure D-Mannose — no fillers",
+  "Gentle on your gut — no antibiotics",
+];
+
+const tabs = {
+  Ingredients: ["D-Mannose (pure) — 2,000mg per serving", "Vegetable cellulose capsule", "No fillers, sweeteners, gluten or dairy"],
+  Guarantee: ["180-day money-back guarantee", "Full refund — even if the bottle is empty", "Ships within 24 hours from Canada"],
+  "How to use": ["Daily: 2 capsules with a full glass of water", "Acute support: 2 capsules 2–3 times daily", "Ask your doctor if pregnant or on medication"],
+};
+
+const benefitsL = [
+  { i: "🌿", t: "Pure & Natural", d: "Plant-sourced D-Mannose with nothing added." },
+  { i: "💧", t: "Flushes Bacteria", d: "Binds E. coli so it rinses out naturally." },
+  { i: "🛡️", t: "Bladder Defense", d: "Helps protect the urinary tract wall." },
+];
+const benefitsR = [
+  { i: "🌸", t: "Gut-Friendly", d: "No antibiotics, no gut disruption." },
+  { i: "⚡", t: "Fast Support", d: "Many women feel supported in 24–48 hrs." },
+  { i: "🔬", t: "Lab Tested", d: "Third-party tested for purity and potency." },
+];
+
+const reviews = [
+  { n: "Rachel K.", t: "Three months in and not a single UTI. I used to get them every few weeks. This has changed my life." },
+  { n: "Sarah M.", t: "Easy to swallow, no taste, and it finally broke my cycle of antibiotics. I recommend it to all my friends." },
+  { n: "Jennifer L.", t: "I keep a bottle at home and one in my travel bag. Total peace of mind wherever I go." },
+];
+
+const compare = ["Pure D-Mannose, No Fillers", "Gentle on Gut Flora", "Safe for Daily Use", "Third-Party Lab Tested", "180-Day Guarantee"];
+
+const faqs = [
+  { q: "How often should I take it?", a: "For daily support, take 2 capsules once a day with water. For acute support, up to 2 capsules 2–3 times daily for a few days." },
+  { q: "How soon will I notice a difference?", a: "Many women feel supported within 24–48 hours; consistent daily use gives the best long-term results." },
+  { q: "Is it safe to take every day?", a: "D-Mannose is a naturally occurring sugar that is well tolerated for daily use. Ask your doctor if you have a medical condition." },
+  { q: "What's in each capsule?", a: "Pure D-Mannose in a vegetable cellulose capsule — no fillers, sweeteners, gluten, dairy or artificial additives." },
+  { q: "How does the 180-day guarantee work?", a: "Contact us within 180 days of purchase for a full refund — no questions asked, even if the bottle is empty." },
+];
+
+const press = ["Healthline", "Forbes Health", "Mindbodygreen", "Well + Good", "Byrdie", "Women's Health"];
+
+const Stars = () => <span style={{ color: C.coral, letterSpacing: 2 }}>★★★★★</span>;
+const H2 = ({ children }: { children: React.ReactNode }) => (
+  <h2 className="text-center" style={{ fontFamily: serif, fontSize: "clamp(28px,4vw,42px)", color: C.dark, lineHeight: 1.15, fontWeight: 500 }}>{children}</h2>
+);
+
+function CoralBtn({ children, className = "" }: { children: React.ReactNode; className?: string }) {
+  return (
+    <button className={`py-4 px-8 font-semibold transition-colors ${className}`} style={{ background: C.coral, color: "#fff", borderRadius: 6 }}
+      onMouseEnter={(e) => (e.currentTarget.style.background = C.coralHover)} onMouseLeave={(e) => (e.currentTarget.style.background = C.coral)}>
+      {children}
+    </button>
+  );
+}
+
+function Benefit({ b, align }: { b: { i: string; t: string; d: string }; align: "left" | "right" }) {
+  return (
+    <div className={`flex items-start gap-3 ${align === "left" ? "md:flex-row-reverse md:text-right" : ""}`}>
+      <div className="w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 text-xl" style={{ background: "#fff", border: `1px solid ${C.coral}` }}>{b.i}</div>
+      <div><div style={{ color: C.dark, fontWeight: 600 }}>{b.t}</div><p className="text-sm leading-6 mt-1">{b.d}</p></div>
+    </div>
+  );
+}
+
+export default function PdpV2() {
+  const [img, setImg] = useState(0);
+  const [pkg, setPkg] = useState(1);
+  const [tab, setTab] = useState<keyof typeof tabs>("Ingredients");
+  const [faq, setFaq] = useState<number | null>(null);
+  const p = packages[pkg];
+
+  return (
+    <div style={{ background: C.off, color: C.text, fontFamily: "'DM Sans', sans-serif" }}>
+      {/* 1 Announcement */}
+      <div className="text-center text-xs py-2 tracking-[.15em] uppercase font-semibold" style={{ background: C.dark, color: "#fff" }}>
+        Free shipping on 3+ bottles · 180-Day Money-Back Guarantee
+      </div>
+
+      {/* 2 Header */}
+      <header className="sticky top-0 z-40 backdrop-blur" style={{ background: "rgba(250,248,246,.92)", borderBottom: `1px solid ${C.line}` }}>
+        <div className="max-w-[1200px] mx-auto px-5 md:px-10 h-20 flex items-center justify-between">
+          <Link to="/"><img src={logo} alt="HealthLabs Nutra" className="h-12 w-auto" /></Link>
+          <nav className="hidden md:flex gap-8 text-sm" style={{ color: C.dark }}>
+            <a href="#benefits">Benefits</a><a href="#reviews">Reviews</a><a href="#compare">Compare</a><a href="#faq">FAQ</a>
+          </nav>
+          <span aria-label="Cart" className="text-xl">🛒</span>
+        </div>
+      </header>
+
+      {/* 3 Buy box */}
+      <section className="max-w-[1200px] mx-auto px-5 md:px-10 py-10 md:py-14 grid md:grid-cols-2 gap-10 md:gap-14">
+        <div>
+          <div className="relative aspect-square rounded-2xl overflow-hidden flex items-center justify-center" style={{ background: C.blush }}>
+            {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain" />
+              : <span style={{ color: C.coral, fontSize: 14 }}>IMAGE — {images[img].label}</span>}
+            {(["‹", "›"] as const).map((a, k) => (
+              <button key={a} aria-label={k ? "Next image" : "Previous image"} onClick={() => setImg((img + (k ? 1 : images.length - 1)) % images.length)}
+                className={`absolute top-1/2 -translate-y-1/2 ${k ? "right-3" : "left-3"} w-10 h-10 rounded-full text-2xl flex items-center justify-center`}
+                style={{ background: "#fff", color: C.dark, border: `1px solid ${C.line}` }}>{a}</button>
+            ))}
+          </div>
+          <div className="grid grid-cols-5 gap-2 mt-3">
+            {images.map((im, i) => (
+              <button key={i} onClick={() => setImg(i)} className="aspect-square rounded-lg overflow-hidden flex items-center justify-center text-[10px] p-1"
+                style={{ background: C.blush, border: `2px solid ${i === img ? C.coral : "transparent"}`, color: C.coral }}>
+                {im.src ? <img src={im.src} alt={im.label} className="w-full h-full object-contain" /> : im.label}
+              </button>
+            ))}
+          </div>
+          <div className="mt-5 rounded-xl p-5" style={{ background: C.blush, border: `1px solid ${C.line}` }}>
+            <div className="flex justify-between items-center text-sm">
+              <span style={{ color: C.dark, fontWeight: 600 }}>Michelle T. <span style={{ color: "#2E8B2E", fontWeight: 400 }}>✓ Verified</span></span><Stars />
+            </div>
+            <p className="italic mt-2 text-sm leading-6">"After years of recurring UTIs and rounds of antibiotics, this is the only thing that's kept me feeling normal. I won't go without it."</p>
+          </div>
+        </div>
+
+        <div>
+          <a href="#reviews" className="flex items-center gap-2 text-sm"><Stars /><span>4.9/5 (2,847 Reviews)</span></a>
+          <h1 className="mt-2" style={{ fontFamily: serif, fontSize: "clamp(32px,4vw,44px)", color: C.dark, lineHeight: 1.1, fontWeight: 500 }}>Extra Strength D-Mannose 1,000mg</h1>
+          <p className="mt-1" style={{ fontFamily: serif, fontStyle: "italic", fontSize: 20, color: C.coral }}>Pure Bladder & Urinary Tract Support</p>
+          <ul className="mt-4 space-y-2 text-[15px]">
+            {bullets.map((b) => <li key={b} className="flex gap-2"><span style={{ color: C.coral }}>✓</span>{b}</li>)}
+          </ul>
+          <div className="mt-5 flex items-baseline gap-3">
+            <span style={{ fontFamily: serif, fontSize: 36, color: C.dark, fontWeight: 600 }}>${p.total.toFixed(2)}</span>
+            <span className="line-through" style={{ color: "#9A938C" }}>${p.compare.toFixed(2)}</span>
+          </div>
+          <p className="text-sm mt-4 mb-2" style={{ color: C.dark, fontWeight: 600 }}>Quantity:</p>
+          <div className="grid grid-cols-3 gap-3">
+            {packages.map((x, i) => (
+              <button key={x.name} onClick={() => setPkg(i)} className="relative rounded-xl pt-4 pb-3 px-2 text-center transition-colors"
+                style={{ background: i === pkg ? C.blush : "#fff", border: `2px solid ${i === pkg ? C.coral : C.line}` }}>
+                <div style={{ color: C.dark, fontWeight: 700 }}>{x.name.toUpperCase()}</div>
+                <div className="text-[11px] mt-0.5">{x.sub}</div>
+                <div className="text-[11px] mt-2 font-semibold rounded px-1 py-0.5" style={{ background: x.save ? C.coral : "transparent", color: x.save ? "#fff" : C.text }}>{x.save || `$${x.total}`}</div>
+              </button>
+            ))}
+          </div>
+          <CoralBtn className="w-full mt-5 tracking-wide">ADD TO CART · ${p.total.toFixed(2)}</CoralBtn>
+          <p className="text-center text-xs mt-2">🛡️ Try it risk-free for 180 days — love it or get your money back</p>
+          <div className="grid grid-cols-3 gap-2 mt-6">
+            {(Object.keys(tabs) as (keyof typeof tabs)[]).map((t) => (
+              <button key={t} onClick={() => setTab(t)} className="py-2 text-sm rounded-md"
+                style={{ background: t === tab ? C.blush : "#fff", border: `1px solid ${t === tab ? C.coral : C.line}`, color: C.dark }}>{t}</button>
+            ))}
+          </div>
+          <ul className="mt-4 space-y-1.5 text-sm list-disc pl-5">{tabs[tab].map((l) => <li key={l}>{l}</li>)}</ul>
+        </div>
+      </section>
+
+      {/* 4 Press */}
+      <div style={{ background: C.coral }} className="py-6">
+        <div className="max-w-[1200px] mx-auto px-5 flex flex-wrap justify-center gap-x-10 gap-y-3">
+          {press.map((n) => <span key={n} style={{ fontFamily: serif, fontSize: 22, color: "#fff", opacity: .85, fontWeight: 600 }}>{n}</span>)}
+        </div>
+      </div>
+
+      {/* 5 Benefits wheel */}
+      <section id="benefits" style={{ background: C.blush }} className="py-16 md:py-24">
+        <div className="max-w-[1150px] mx-auto px-5 md:px-10">
+          <H2>The natural way to keep your bladder<br className="hidden md:block" /> clean, calm and protected.</H2>
+          <div className="mt-12 grid md:grid-cols-[1fr_auto_1fr] gap-10 items-center">
+            <div className="space-y-10 order-2 md:order-1">{benefitsL.map((b) => <Benefit key={b.t} b={b} align="left" />)}</div>
+            <div className="order-1 md:order-2 mx-auto w-64 h-64 md:w-80 md:h-80 rounded-full flex items-center justify-center" style={{ background: "#F3D9D5" }}>
+              <img src={BOTTLE} alt="D-Mannose bottle" className="w-4/5 h-4/5 object-contain" />
+            </div>
+            <div className="space-y-10 order-3">{benefitsR.map((b) => <Benefit key={b.t} b={b} align="right" />)}</div>
+          </div>
+        </div>
+      </section>
+
+      {/* 6 Reviews */}
+      <section id="reviews" className="py-16 md:py-24">
+        <div className="max-w-[1100px] mx-auto px-5 md:px-10">
+          <p className="text-center text-sm mb-2">Over 2,800+ 5-Star Reviews</p>
+          <H2>See what thousands of women are saying</H2>
+          <div className="grid md:grid-cols-3 gap-6 mt-10">
+            {reviews.map((r) => (
+              <div key={r.n} className="bg-white rounded-xl p-6" style={{ border: `1px solid ${C.line}` }}>
+                <div className="flex justify-between text-sm"><span style={{ color: C.coral, fontWeight: 600 }}>{r.n}</span><span style={{ color: "#2E8B2E" }}>✓ Verified</span></div>
+                <div className="mt-1"><Stars /></div>
+                <p className="mt-3 text-sm leading-6">{r.t}</p>
+              </div>
+            ))}
+          </div>
+          <div className="text-center mt-8"><a href="#reviews" className="text-sm underline font-semibold" style={{ color: C.dark }}>SEE ALL REVIEWS</a></div>
+        </div>
+      </section>
+
+      {/* 7 Video testimonials */}
+      <section style={{ background: C.blush }} className="py-16 md:py-24">
+        <div className="max-w-[1100px] mx-auto px-5 md:px-10">
+          <H2>Loved & trusted by thousands — hear it from them</H2>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10">
+            {[1, 2, 3, 4].map((n) => (
+              <div key={n} className="relative aspect-[3/4] rounded-xl flex items-center justify-center" style={{ background: "#EBD8D3" }}>
+                <span className="absolute top-3 left-3 text-[10px]" style={{ color: C.coral }}>VIDEO {n}</span>
+                <span className="w-14 h-14 rounded-full flex items-center justify-center text-xl" style={{ background: C.coral, color: "#fff" }}>▶</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 8 Comparison */}
+      <section id="compare" className="py-16 md:py-24">
+        <div className="max-w-[700px] mx-auto px-5">
+          <H2>HealthLabs Nutra vs. Others</H2>
+          <div className="mt-10 grid grid-cols-[1fr_110px_90px] items-stretch">
+            <div /><div className="text-center pb-3 text-sm font-semibold" style={{ color: C.coral }}>HealthLabs</div><div className="text-center pb-3 text-sm">Others</div>
+            {compare.map((r, i) => (
+              <div key={r} className="contents">
+                <div className="py-4 text-sm" style={{ borderTop: `1px solid ${C.line}`, color: C.dark }}>{r}</div>
+                <div className="flex items-center justify-center" style={{ background: C.coral, color: "#fff", borderRadius: i === 0 ? "10px 10px 0 0" : i === compare.length - 1 ? "0 0 10px 10px" : 0 }}>✓</div>
+                <div className="flex items-center justify-center" style={{ borderTop: `1px solid ${C.line}`, color: "#9A938C" }}>✕</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 9 FAQ */}
+      <section id="faq" style={{ background: C.blush }} className="py-16 md:py-24">
+        <div className="max-w-[760px] mx-auto px-5">
+          <H2>Frequently Asked Questions</H2>
+          <div className="mt-8 space-y-3">
+            {faqs.map((f, i) => (
+              <div key={f.q} className="bg-white rounded-lg px-5" style={{ border: `1px solid ${C.line}` }}>
+                <button onClick={() => setFaq(faq === i ? null : i)} className="w-full flex justify-between items-center py-4 text-left text-[15px]" style={{ color: C.dark, fontWeight: 500 }}>
+                  {f.q}<span style={{ color: C.coral, fontSize: 20 }}>{faq === i ? "−" : "+"}</span>
+                </button>
+                <div style={{ maxHeight: faq === i ? 300 : 0, overflow: "hidden", transition: "max-height .35s ease" }}><p className="pb-4 text-sm leading-6">{f.a}</p></div>
+              </div>
+            ))}
+          </div>
+          <div className="text-center mt-8"><CoralBtn className="rounded-full">GET YOUR D-MANNOSE NOW</CoralBtn></div>
+        </div>
+      </section>
+
+      {/* 10 Split promo */}
+      <section className="py-16 md:py-20 px-5">
+        <div className="max-w-[1100px] mx-auto grid md:grid-cols-2 rounded-2xl overflow-hidden">
+          <div className="p-8 md:p-12 flex flex-col justify-center" style={{ background: C.deep, color: "#fff" }}>
+            <div className="text-sm"><span style={{ color: "#F3C9C3" }}>★★★★★</span> Rated 4.9/5 by 2,847 women</div>
+            <h3 className="mt-3" style={{ fontFamily: serif, fontSize: "clamp(30px,4vw,44px)", lineHeight: 1.1 }}>Feel like yourself again — or get your money back.</h3>
+            <p className="mt-3 text-sm opacity-90">Backed by our 180-day money-back guarantee.</p>
+            <button className="mt-6 self-start py-4 px-8 font-semibold rounded-full" style={{ background: C.dark, color: "#fff" }}>ADD TO CART · ${p.total.toFixed(2)}</button>
+          </div>
+          <div className="min-h-[280px] flex items-center justify-center" style={{ background: "#EBD8D3", color: C.coral }}>IMAGE — Lifestyle photo</div>
+        </div>
+      </section>
+
+      {/* 11 Footer */}
+      <footer style={{ background: C.dark, color: "#bbb" }} className="py-12 px-5">
+        <div className="max-w-[1100px] mx-auto grid md:grid-cols-3 gap-8 text-sm">
+          <img src={logo} alt="HealthLabs Nutra" className="h-12 w-auto" />
+          <div className="space-y-1"><div style={{ color: "#fff", fontWeight: 600 }}>Quick Links</div><div>Returns & Refunds</div><div>Shipping</div><div>Contact</div></div>
+          <div><div style={{ color: "#fff", fontWeight: 600 }}>180-Day Money-Back Guarantee</div><div className="mt-1">Made in Canada</div><div className="mt-3 tracking-wide">VISA · MC · AMEX · PayPal</div></div>
+        </div>
+        <p className="text-center text-xs mt-10 opacity-70">© 2026 HealthLabs Nutra. These statements have not been evaluated by Health Canada.</p>
+      </footer>
+    </div>
+  );
+}
