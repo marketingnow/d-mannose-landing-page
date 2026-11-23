@@ -286,11 +286,11 @@ export default function PdpV2() {
       </section>
 
       {/* 11 Footer */}
-      <footer style={{ background: C.dark, color: "#bbb" }} className="py-12 px-5">
+      <footer style={{ background: "#E8E4E0", color: C.text, borderTop: `1px solid ${C.coral}33` }} className="py-12 px-5">
         <div className="max-w-[1100px] mx-auto grid md:grid-cols-3 gap-8 text-base">
-          <div className="inline-block rounded-lg px-4 py-2" style={{ background: "#fff" }}><img src={uriRoseLogo.url} alt="UriRose" className="h-10 w-auto" /></div>
-          <div className="space-y-1"><div style={{ color: "#fff", fontWeight: 600 }}>Quick Links</div><div>Returns & Refunds</div><div>Shipping</div><div>Contact</div></div>
-          <div><div style={{ color: "#fff", fontWeight: 600 }}>180-Day Money-Back Guarantee</div><div className="mt-1">Made in Canada</div><div className="mt-3 tracking-wide">VISA · MC · AMEX · PayPal</div></div>
+          <img src={uriRoseLogo.url} alt="UriRose" className="h-11 w-auto" />
+          <div className="space-y-1"><div style={{ color: C.dark, fontWeight: 600 }}>Quick Links</div><div>Returns & Refunds</div><div>Shipping</div><div>Contact</div></div>
+          <div><div style={{ color: C.dark, fontWeight: 600 }}>180-Day Money-Back Guarantee</div><div className="mt-1">Made in Canada</div><div className="mt-3 tracking-wide">VISA · MC · AMEX · PayPal</div></div>
         </div>
         <p className="text-center text-sm mt-10 opacity-70">© 2026 HealthLabs Nutra. These statements have not been evaluated by Health Canada.</p>
       </footer>
