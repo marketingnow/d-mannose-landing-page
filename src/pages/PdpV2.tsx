@@ -21,9 +21,9 @@ const images = [
 ];
 
 const packages = [
-  { name: "Buy 1", sub: "60 Day Supply", total: 29.99, compare: 39.99, save: "" },
-  { name: "Buy 3", sub: "180 Day Supply", total: 69.99, compare: 89.97, save: "Save 22%" },
-  { name: "Buy 6", sub: "360 Day Supply", total: 119.99, compare: 179.94, save: "Save 33%" },
+  { name: "Buy 1", sub: "60 Day Supply", total: 29.99, compare: 39.99, save: "", tag: "", freeShip: false },
+  { name: "Buy 3", sub: "180 Day Supply", total: 69.99, compare: 89.97, save: "Save 22%", tag: "Most Popular", freeShip: true },
+  { name: "Buy 6", sub: "360 Day Supply", total: 119.99, compare: 179.94, save: "Save 33%", tag: "Best Seller", freeShip: true },
 ];
 
 const bullets = [
@@ -155,6 +155,13 @@ export default function PdpV2() {
             <span style={{ fontFamily: serif, fontSize: 40, color: C.dark, fontWeight: 800 }}>${p.total.toFixed(2)}</span>
             <span className="line-through" style={{ color: "#9A938C" }}>${p.compare.toFixed(2)}</span>
           </div>
+          <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
+            <span className="inline-flex items-center gap-2" style={{ color: C.coral, fontWeight: 700 }}>
+              <span aria-hidden className="w-2 h-2 rounded-full" style={{ background: C.coral }} />
+              Only 7 left in stock
+            </span>
+            <span className="inline-flex items-center gap-1.5" style={{ color: C.dark, fontWeight: 600 }}>📦 Ships within 2 days</span>
+          </div>
           <p className="text-base mt-4 mb-2" style={{ color: C.dark, fontWeight: 600 }}>Quantity:</p>
           <div className="flex flex-col gap-3">
             {packages.map((x, i) => {
@@ -170,8 +177,12 @@ export default function PdpV2() {
                     {on && <span className="w-2.5 h-2.5 rounded-full" style={{ background: C.coral }} />}
                   </span>
                   <span className="flex-1 min-w-0">
-                    <span className="block" style={{ color: C.dark, fontWeight: 700, fontSize: 18 }}>{x.name}</span>
+                    <span className="flex items-center gap-2 flex-wrap">
+                      <span style={{ color: C.dark, fontWeight: 700, fontSize: 18 }}>{x.name}</span>
+                      {x.tag && <span className="text-xs font-semibold uppercase tracking-[.08em] px-2 py-0.5 rounded-full" style={{ background: C.coral, color: "#fff" }}>{x.tag}</span>}
+                    </span>
                     <span className="block text-sm mt-0.5">{x.sub} · ${perBottle.toFixed(2)} / bottle</span>
+                    {x.freeShip && <span className="block text-sm mt-1" style={{ color: "#2E8B2E", fontWeight: 600 }}>📦 Free shipping</span>}
                   </span>
                   <span className="text-right flex-shrink-0">
                     <span className="block" style={{ fontFamily: serif, fontWeight: 800, fontSize: 22, color: C.dark }}>${x.total.toFixed(2)}</span>
