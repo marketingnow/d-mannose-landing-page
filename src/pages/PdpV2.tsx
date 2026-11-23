@@ -116,8 +116,8 @@ export default function PdpV2() {
 
       {/* 3 Buy box */}
       <section className="max-w-[1200px] mx-auto px-5 md:px-10 py-10 md:py-14 grid md:grid-cols-2 gap-10 md:gap-14 items-start">
-        <div>
-          <div className="md:sticky md:top-24">
+        <div className="md:sticky md:top-24 md:self-start">
+          <div>
           <div className="relative aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden flex items-center justify-center" style={{ background: C.blush }}>
             {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain" />
               : <span style={{ color: C.coral, fontSize: 14 }}>IMAGE — {images[img].label}</span>}
