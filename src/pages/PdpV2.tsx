@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import logo from "@/assets/logo.png";
+import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
 
 const C = { coral: "#C8564E", coralHover: "#B44B43", deep: "#8E3A34", off: "#FAF8F6", blush: "#FBF0EE", text: "#4A4540", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'STIX Two Text', Georgia, serif";
@@ -108,7 +108,7 @@ export default function PdpV2() {
       {/* 2 Header */}
       <header className="sticky top-0 z-40 backdrop-blur" style={{ background: "rgba(250,248,246,.92)", borderBottom: `1px solid ${C.line}` }}>
         <div className="max-w-[1200px] mx-auto px-5 md:px-10 h-20 flex items-center justify-between">
-          <Link to="/"><img src={logo} alt="HealthLabs Nutra" className="h-12 w-auto" /></Link>
+          <Link to="/"><img src={uriRoseLogo.url} alt="UriRose" className="h-10 md:h-12 w-auto" /></Link>
           <nav className="hidden md:flex gap-8 text-base" style={{ color: C.dark }}>
             <a href="#benefits">Benefits</a><a href="#reviews">Reviews</a><a href="#compare">Compare</a><a href="#faq">FAQ</a>
           </nav>
@@ -288,7 +288,7 @@ export default function PdpV2() {
       {/* 11 Footer */}
       <footer style={{ background: C.dark, color: "#bbb" }} className="py-12 px-5">
         <div className="max-w-[1100px] mx-auto grid md:grid-cols-3 gap-8 text-base">
-          <img src={logo} alt="HealthLabs Nutra" className="h-12 w-auto" />
+          <div className="inline-block rounded-lg px-4 py-2" style={{ background: "#fff" }}><img src={uriRoseLogo.url} alt="UriRose" className="h-10 w-auto" /></div>
           <div className="space-y-1"><div style={{ color: "#fff", fontWeight: 600 }}>Quick Links</div><div>Returns & Refunds</div><div>Shipping</div><div>Contact</div></div>
           <div><div style={{ color: "#fff", fontWeight: 600 }}>180-Day Money-Back Guarantee</div><div className="mt-1">Made in Canada</div><div className="mt-3 tracking-wide">VISA · MC · AMEX · PayPal</div></div>
         </div>
