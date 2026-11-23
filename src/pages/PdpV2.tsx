@@ -228,23 +228,6 @@ export default function PdpV2() {
         </div>
       </section>
 
-      <Wave from={C.off} to={C.blush} flip />
-      {/* 7 Video testimonials */}
-      <section style={{ background: C.blush }} className="py-16 md:py-24">
-        <div className="max-w-[1100px] mx-auto px-5 md:px-10">
-          <H2>Loved & trusted by thousands — hear it from them</H2>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10">
-            {[1, 2, 3, 4].map((n) => (
-              <div key={n} className="relative aspect-[3/4] rounded-xl flex items-center justify-center" style={{ background: "#EBD8D3" }}>
-                <span className="absolute top-3 left-3 text-xs" style={{ color: C.coral }}>VIDEO {n}</span>
-                <span className="w-14 h-14 rounded-full flex items-center justify-center text-xl" style={{ background: C.coral, color: "#fff" }}>▶</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <Wave from={C.blush} to={C.off} />
       {/* 8 Comparison */}
       <section id="compare" className="py-16 md:py-24">
         <div className="max-w-[700px] mx-auto px-5">
