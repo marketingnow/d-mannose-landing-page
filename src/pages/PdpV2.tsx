@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
 
-const C = { coral: "#C8564E", coralHover: "#B44B43", deep: "#8E3A34", off: "#FAF8F6", blush: "#FBF0EE", text: "#4A4540", dark: "#1C1C1C", line: "#E8E4E0" };
+const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "#4A4540", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'STIX Two Text', Georgia, serif";
 
 function Wave({ from, to }: { from: string; to: string; flip?: boolean }) {
