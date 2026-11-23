@@ -115,9 +115,10 @@ export default function PdpV2() {
       </header>
 
       {/* 3 Buy box */}
-      <section className="max-w-[1200px] mx-auto px-5 md:px-10 py-10 md:py-14 grid md:grid-cols-2 gap-10 md:gap-14">
+      <section className="max-w-[1200px] mx-auto px-5 md:px-10 py-10 md:py-14 grid md:grid-cols-2 gap-10 md:gap-14 items-start">
         <div>
-          <div className="relative aspect-square rounded-2xl overflow-hidden flex items-center justify-center" style={{ background: C.blush }}>
+          <div className="md:sticky md:top-24">
+          <div className="relative aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden flex items-center justify-center" style={{ background: C.blush }}>
             {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain" />
               : <span style={{ color: C.coral, fontSize: 14 }}>IMAGE — {images[img].label}</span>}
             {(["‹", "›"] as const).map((a, k) => (
@@ -133,6 +134,7 @@ export default function PdpV2() {
                 {im.src ? <img src={im.src} alt={im.label} className="w-full h-full object-contain" /> : im.label}
               </button>
             ))}
+          </div>
           </div>
           <div className="mt-5 rounded-xl p-5" style={{ background: C.blush, border: `1px solid ${C.line}` }}>
             <div className="flex justify-between items-center text-base">
