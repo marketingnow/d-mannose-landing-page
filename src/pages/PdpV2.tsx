@@ -259,15 +259,15 @@ export default function PdpV2() {
 
       {/* 8 Comparison */}
       <section id="compare" className="py-16 md:py-24">
-        <div className="max-w-[700px] mx-auto px-5">
-          <H2>HealthLabs Nutra vs. Others</H2>
-          <div className="mt-10 grid grid-cols-[1fr_110px_90px] items-stretch">
-            <div /><div className="text-center pb-3 text-base font-semibold" style={{ color: C.coral }}>HealthLabs</div><div className="text-center pb-3 text-base">Others</div>
+        <div className="max-w-[920px] mx-auto px-5">
+          <H2>UriRose vs. Others</H2>
+          <div className="mt-10 grid grid-cols-[1fr_150px_130px] items-stretch">
+            <div /><div className="text-center pb-4 text-xl font-semibold" style={{ color: C.coral }}>UriRose</div><div className="text-center pb-4 text-xl">Others</div>
             {compare.map((r, i) => (
               <div key={r} className="contents">
-                <div className="py-4 text-base" style={{ borderTop: `1px solid ${C.line}`, color: C.dark }}>{r}</div>
-                <div className="flex items-center justify-center" style={{ background: C.coral, color: "#fff", borderRadius: i === 0 ? "10px 10px 0 0" : i === compare.length - 1 ? "0 0 10px 10px" : 0 }}>✓</div>
-                <div className="flex items-center justify-center" style={{ borderTop: `1px solid ${C.line}`, color: C.muted }}>✕</div>
+                <div className="py-5 text-lg" style={{ borderTop: `1px solid ${C.line}`, color: C.dark }}>{r}</div>
+                <div className="flex items-center justify-center text-xl font-bold" style={{ background: C.coral, color: "#fff", borderRadius: i === 0 ? "12px 12px 0 0" : i === compare.length - 1 ? "0 0 12px 12px" : 0 }}>✓</div>
+                <div className="flex items-center justify-center text-xl" style={{ borderTop: `1px solid ${C.line}`, color: C.muted }}>✕</div>
               </div>
             ))}
           </div>
@@ -314,7 +314,7 @@ export default function PdpV2() {
           <div className="space-y-1"><div style={{ color: C.dark, fontWeight: 600 }}>Quick Links</div><div>Returns & Refunds</div><div>Shipping</div><div>Contact</div></div>
           <div><div style={{ color: C.dark, fontWeight: 600 }}>180-Day Money-Back Guarantee</div><div className="mt-1">Made in Canada</div><div className="mt-3 tracking-wide">VISA · MC · AMEX · PayPal</div></div>
         </div>
-        <p className="text-center text-sm mt-10 opacity-70">© 2026 HealthLabs Nutra. These statements have not been evaluated by Health Canada.</p>
+        <p className="text-center text-sm mt-10 opacity-70">© 2026 UriRose. These statements have not been evaluated by Health Canada.</p>
       </footer>
     </div>
   );
