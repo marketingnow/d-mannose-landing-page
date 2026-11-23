@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
 
-const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "#4A4540", dark: "#1C1C1C", line: "#E8E4E0" };
+const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "#3E3833", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'STIX Two Text', Georgia, serif";
 
 function Wave({ from, to }: { from: string; to: string; flip?: boolean }) {
@@ -153,7 +153,7 @@ export default function PdpV2() {
           </ul>
           <div className="mt-5 flex items-baseline gap-3">
             <span style={{ fontFamily: serif, fontSize: 40, color: C.dark, fontWeight: 800 }}>${p.total.toFixed(2)}</span>
-            <span className="line-through" style={{ color: "#9A938C" }}>${p.compare.toFixed(2)}</span>
+            <span className="line-through" style={{ color: C.muted }}>${p.compare.toFixed(2)}</span>
           </div>
           <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
             <span className="inline-flex items-center gap-2" style={{ color: C.coral, fontWeight: 700 }}>
@@ -186,7 +186,7 @@ export default function PdpV2() {
                   </span>
                   <span className="text-right flex-shrink-0">
                     <span className="block" style={{ fontFamily: serif, fontWeight: 800, fontSize: 22, color: C.dark }}>${x.total.toFixed(2)}</span>
-                    <span className="block text-sm line-through" style={{ color: "#9A938C" }}>${x.compare.toFixed(2)}</span>
+                    <span className="block text-sm line-through" style={{ color: C.muted }}>${x.compare.toFixed(2)}</span>
                     {x.save && <span className="inline-block text-xs font-semibold mt-1 px-2 py-0.5 rounded" style={{ background: C.coral, color: "#fff" }}>{x.save}</span>}
                   </span>
                 </button>
@@ -267,7 +267,7 @@ export default function PdpV2() {
               <div key={r} className="contents">
                 <div className="py-4 text-base" style={{ borderTop: `1px solid ${C.line}`, color: C.dark }}>{r}</div>
                 <div className="flex items-center justify-center" style={{ background: C.coral, color: "#fff", borderRadius: i === 0 ? "10px 10px 0 0" : i === compare.length - 1 ? "0 0 10px 10px" : 0 }}>✓</div>
-                <div className="flex items-center justify-center" style={{ borderTop: `1px solid ${C.line}`, color: "#9A938C" }}>✕</div>
+                <div className="flex items-center justify-center" style={{ borderTop: `1px solid ${C.line}`, color: C.muted }}>✕</div>
               </div>
             ))}
           </div>
