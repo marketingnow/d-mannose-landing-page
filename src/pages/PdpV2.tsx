@@ -5,15 +5,9 @@ import logo from "@/assets/logo.png";
 const C = { coral: "#C8564E", coralHover: "#B44B43", deep: "#8E3A34", off: "#FAF8F6", blush: "#FBF0EE", text: "#4A4540", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'STIX Two Text', Georgia, serif";
 
-function Wave({ from, to, flip = false }: { from: string; to: string; flip?: boolean }) {
-  const d = "M0,70 C160,10 320,120 520,55 C700,-5 860,115 1060,50 C1230,-5 1360,75 1440,35";
+function Wave({ from, to }: { from: string; to: string; flip?: boolean }) {
   return (
-    <div aria-hidden style={{ background: from, lineHeight: 0, marginTop: -1 }}>
-      <svg viewBox="0 0 1440 130" preserveAspectRatio="none" className="w-full h-16 md:h-24" style={{ transform: flip ? "scaleX(-1)" : undefined, display: "block" }}>
-        <path d={`${d} L1440,130 L0,130 Z`} fill={to} />
-        <path d={d} fill="none" stroke={C.coral} strokeOpacity={0.55} strokeWidth={2.5} vectorEffect="non-scaling-stroke" />
-      </svg>
-    </div>
+    <div aria-hidden style={{ background: to, borderTop: `1px solid ${C.coral}33`, marginTop: -1 }} />
   );
 }
 const BOTTLE = "https://healthlabsnutra.com/d-mannose-26/offer-caps-1.png";
