@@ -156,15 +156,31 @@ export default function PdpV2() {
             <span className="line-through" style={{ color: "#9A938C" }}>${p.compare.toFixed(2)}</span>
           </div>
           <p className="text-base mt-4 mb-2" style={{ color: C.dark, fontWeight: 600 }}>Quantity:</p>
-          <div className="grid grid-cols-3 gap-3">
-            {packages.map((x, i) => (
-              <button key={x.name} onClick={() => setPkg(i)} className="relative rounded-xl pt-4 pb-3 px-2 text-center transition-colors"
-                style={{ background: i === pkg ? C.blush : "#fff", border: `2px solid ${i === pkg ? C.coral : C.line}` }}>
-                <div style={{ color: C.dark, fontWeight: 700 }}>{x.name.toUpperCase()}</div>
-                <div className="text-[13px] mt-0.5">{x.sub}</div>
-                <div className="text-[13px] mt-2 font-semibold rounded px-1 py-0.5" style={{ background: x.save ? C.coral : "transparent", color: x.save ? "#fff" : C.text }}>{x.save || `$${x.total}`}</div>
-              </button>
-            ))}
+          <div className="flex flex-col gap-3">
+            {packages.map((x, i) => {
+              const bottles = Number(x.name.replace(/\D/g, "")) || 1;
+              const perBottle = x.total / bottles;
+              const on = i === pkg;
+              return (
+                <button key={x.name} onClick={() => setPkg(i)}
+                  className="w-full text-left rounded-xl px-4 py-4 flex items-center gap-4 transition-colors"
+                  style={{ background: on ? C.blush : "#fff", border: `2px solid ${on ? C.coral : C.line}` }}>
+                  <span aria-hidden className="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0"
+                    style={{ border: `2px solid ${on ? C.coral : "#C9C2BB"}` }}>
+                    {on && <span className="w-2.5 h-2.5 rounded-full" style={{ background: C.coral }} />}
+                  </span>
+                  <span className="flex-1 min-w-0">
+                    <span className="block" style={{ color: C.dark, fontWeight: 700, fontSize: 18 }}>{x.name}</span>
+                    <span className="block text-sm mt-0.5">{x.sub} · ${perBottle.toFixed(2)} / bottle</span>
+                  </span>
+                  <span className="text-right flex-shrink-0">
+                    <span className="block" style={{ fontFamily: serif, fontWeight: 800, fontSize: 22, color: C.dark }}>${x.total.toFixed(2)}</span>
+                    <span className="block text-sm line-through" style={{ color: "#9A938C" }}>${x.compare.toFixed(2)}</span>
+                    {x.save && <span className="inline-block text-xs font-semibold mt-1 px-2 py-0.5 rounded" style={{ background: C.coral, color: "#fff" }}>{x.save}</span>}
+                  </span>
+                </button>
+              );
+            })}
           </div>
           <CoralBtn className="w-full mt-5 tracking-wide">ADD TO CART · ${p.total.toFixed(2)}</CoralBtn>
           <p className="text-center text-sm mt-2">🛡️ Try it risk-free for 180 days — love it or get your money back</p>
