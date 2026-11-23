@@ -66,8 +66,6 @@ const faqs = [
   { q: "How does the 180-day guarantee work?", a: "Contact us within 180 days of purchase for a full refund — no questions asked, even if the bottle is empty." },
 ];
 
-const press = ["Healthline", "Forbes Health", "Mindbodygreen", "Well + Good", "Byrdie", "Women's Health"];
-
 const Stars = () => <span style={{ color: C.coral, letterSpacing: 2 }}>★★★★★</span>;
 const H2 = ({ children }: { children: React.ReactNode }) => (
   <h2 className="text-center" style={{ fontFamily: serif, fontSize: "clamp(30px,4.5vw,46px)", color: C.dark, lineHeight: 1.15, fontWeight: 800, letterSpacing: "-0.02em" }}>{children}</h2>
@@ -179,9 +177,21 @@ export default function PdpV2() {
       </section>
 
       {/* 4 Press */}
-      <div style={{ background: C.coral }} className="py-6">
-        <div className="max-w-[1200px] mx-auto px-5 flex flex-wrap justify-center gap-x-10 gap-y-3">
-          {press.map((n) => <span key={n} style={{ fontFamily: serif, fontSize: 24, color: "#fff", opacity: .9, fontWeight: 700 }}>{n}</span>)}
+      <div style={{ background: C.coral, width: "100%", padding: "24px 40px", minHeight: 72 }}>
+        <div style={{ maxWidth: 1200, margin: "0 auto", display: "flex", alignItems: "center", flexWrap: "nowrap", justifyContent: "space-between" }}>
+          <p style={{ fontSize: 12, textTransform: "uppercase", letterSpacing: "0.16em", color: "rgba(255,255,255,0.85)", whiteSpace: "nowrap", flexShrink: 0, marginRight: 28, fontWeight: 500 }}>As Featured In</p>
+          <div style={{ width: 1, height: 28, background: "rgba(255,255,255,0.25)", flexShrink: 0, marginRight: 40 }} />
+          <div style={{ display: "flex", alignItems: "center", flexWrap: "nowrap", gap: 64, flex: 1, overflow: "hidden" }}>
+            {[
+              "https://healthlabsnutra.com/d-mannose-26/Womens-Health.png",
+              "https://healthlabsnutra.com/d-mannose-26/Cosmopolitan.png",
+              "https://healthlabsnutra.com/d-mannose-26/Healthline.svg.png",
+              "https://healthlabsnutra.com/d-mannose-26/Prevention.png",
+              "https://healthlabsnutra.com/d-mannose-26/Shape.png",
+            ].map((url) => (
+              <img key={url} src={url} alt="" style={{ height: 22, width: "auto", display: "block", flexShrink: 0, filter: "brightness(0) invert(1) opacity(0.9)" }} />
+            ))}
+          </div>
         </div>
       </div>
 
