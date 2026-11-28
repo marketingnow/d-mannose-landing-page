@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
-import pouch from "@/assets/urirose-dmannose-pouch.webp.asset.json";
+import pouch from "@/assets/urirose-dmannose-pouch-cutout.webp.asset.json";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "#3E3833", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'STIX Two Text', Georgia, serif";
@@ -120,7 +120,7 @@ export default function PdpV3() {
         <div className="md:sticky md:top-24 md:self-start">
           <div>
           <div className="relative aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden flex items-center justify-center" style={{ background: C.blush }}>
-            {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain" />
+            {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain p-4" style={{ filter: "drop-shadow(0 18px 26px rgba(61,31,45,0.16))" }} />
               : <span style={{ color: C.coral, fontSize: 14 }}>IMAGE — {images[img].label}</span>}
             {(["‹", "›"] as const).map((a, k) => (
               <button key={a} aria-label={k ? "Next image" : "Previous image"} onClick={() => setImg((img + (k ? 1 : images.length - 1)) % images.length)}
@@ -232,7 +232,7 @@ export default function PdpV3() {
           <div className="mt-12 grid md:grid-cols-[1fr_auto_1fr] gap-10 items-center">
             <div className="space-y-10 order-2 md:order-1">{benefitsL.map((b) => <Benefit key={b.t} b={b} align="left" />)}</div>
             <div className="order-1 md:order-2 mx-auto w-64 h-64 md:w-80 md:h-80 rounded-full flex items-center justify-center" style={{ background: "#F3D9D5" }}>
-              <img src={BOTTLE} alt="UriRose D-Mannose Powder pouch" className="w-4/5 h-4/5 object-contain" />
+              <img src={BOTTLE} alt="UriRose D-Mannose Powder pouch" className="w-4/5 h-4/5 object-contain" style={{ filter: "drop-shadow(0 14px 22px rgba(61,31,45,0.18))" }} />
             </div>
             <div className="space-y-10 order-3">{benefitsR.map((b) => <Benefit key={b.t} b={b} align="right" />)}</div>
           </div>
