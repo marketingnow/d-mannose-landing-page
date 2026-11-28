@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Index from "./pages/Index.tsx";
 import Pdp from "./pages/Pdp.tsx";
 import PdpV2 from "./pages/PdpV2.tsx";
+import PdpV3 from "./pages/PdpV3.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 const queryClient = new QueryClient();
@@ -20,6 +21,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/pdp" element={<Pdp />} />
           <Route path="/pdp-v2" element={<PdpV2 />} />
+          <Route path="/pdp-v3" element={<PdpV3 />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
