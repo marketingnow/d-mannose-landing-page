@@ -157,13 +157,6 @@ export default function PdpV3() {
             <span style={{ fontFamily: serif, fontSize: 40, color: C.dark, fontWeight: 800 }}>${p.total.toFixed(2)}</span>
             <span className="line-through" style={{ color: C.muted }}>${p.compare.toFixed(2)}</span>
           </div>
-          <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
-            <span className="inline-flex items-center gap-2" style={{ color: C.coral, fontWeight: 700 }}>
-              <span aria-hidden className="w-2 h-2 rounded-full" style={{ background: C.coral }} />
-              Only 7 left in stock
-            </span>
-            <span className="inline-flex items-center gap-1.5" style={{ color: C.dark, fontWeight: 600 }}>📦 Ships within 2 days</span>
-          </div>
           <p className="text-base mt-4 mb-2" style={{ color: C.dark, fontWeight: 600 }}>Quantity:</p>
           <div className="flex flex-col gap-3">
             {packages.map((x, i) => {
@@ -195,7 +188,14 @@ export default function PdpV3() {
               );
             })}
           </div>
-          <CoralBtn className="w-full mt-5 tracking-wide">ADD TO CART · ${p.total.toFixed(2)}</CoralBtn>
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
+            <span className="inline-flex items-center gap-2" style={{ color: C.coral, fontWeight: 700 }}>
+              <span aria-hidden className="w-2 h-2 rounded-full" style={{ background: C.coral }} />
+              Only 7 left in stock
+            </span>
+            <span className="inline-flex items-center gap-1.5" style={{ color: C.dark, fontWeight: 600 }}>📦 Ships within 2 days</span>
+          </div>
+          <CoralBtn className="w-full mt-3 tracking-wide">ADD TO CART · ${p.total.toFixed(2)}</CoralBtn>
           <p className="text-center text-sm mt-2">🛡️ Try it risk-free for 180 days — love it or get your money back</p>
           <div className="grid grid-cols-3 gap-2 mt-6">
             {(Object.keys(tabs) as (keyof typeof tabs)[]).map((t) => (
