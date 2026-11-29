@@ -106,7 +106,7 @@ export default function PdpV3() {
 
       {/* 2 Header */}
       <header className="sticky top-0 z-40 backdrop-blur" style={{ background: "rgba(250,248,246,.92)", borderBottom: `1px solid ${C.line}` }}>
-        <div className="max-w-[1200px] mx-auto px-5 md:px-10 h-20 flex items-center justify-between">
+        <div className="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 h-20 flex items-center justify-between">
           <Link to="/"><img src={uriRoseLogo.url} alt="UriRose" className="h-10 md:h-12 w-auto" /></Link>
           <nav className="hidden md:flex gap-8 text-base" style={{ color: C.dark }}>
             <a href="#benefits">Benefits</a><a href="#reviews">Reviews</a><a href="#compare">Compare</a><a href="#faq">FAQ</a>
@@ -116,11 +116,11 @@ export default function PdpV3() {
       </header>
 
       {/* 3 Buy box */}
-      <section className="max-w-[1200px] mx-auto px-5 md:px-10 py-10 md:py-14 grid md:grid-cols-2 gap-10 md:gap-14 items-start">
+      <section className="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 py-8 md:py-12 grid md:grid-cols-[1.08fr_1fr] gap-8 md:gap-12 lg:gap-16 items-start">
         <div className="md:sticky md:top-24 md:self-start">
           <div>
-          <div className="relative aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden flex items-center justify-center" style={{ background: C.blush }}>
-            {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain p-4" style={{ filter: "drop-shadow(0 18px 26px rgba(61,31,45,0.16))" }} />
+          <div className="relative aspect-square rounded-xl overflow-hidden flex items-center justify-center" style={{ background: C.blush }}>
+            {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain p-8 md:p-12" style={{ filter: "drop-shadow(0 18px 26px rgba(61,31,45,0.16))" }} />
               : <span style={{ color: C.coral, fontSize: 14 }}>IMAGE — {images[img].label}</span>}
             {(["‹", "›"] as const).map((a, k) => (
               <button key={a} aria-label={k ? "Next image" : "Previous image"} onClick={() => setImg((img + (k ? 1 : images.length - 1)) % images.length)}
@@ -128,9 +128,9 @@ export default function PdpV3() {
                 style={{ background: "#fff", color: C.dark, border: `1px solid ${C.line}` }}>{a}</button>
             ))}
           </div>
-          <div className="grid grid-cols-5 gap-2 mt-3">
+          <div className="flex gap-3 mt-4 overflow-x-auto">
             {images.map((im, i) => (
-              <button key={i} onClick={() => setImg(i)} className="aspect-square rounded-lg overflow-hidden flex items-center justify-center text-xs p-1"
+              <button key={i} onClick={() => setImg(i)} className="shrink-0 w-20 h-20 md:w-24 md:h-24 rounded-lg overflow-hidden flex items-center justify-center text-xs p-1"
                 style={{ background: C.blush, border: `2px solid ${i === img ? C.coral : "transparent"}`, color: C.coral }}>
                 {im.src ? <img src={im.src} alt={im.label} className="w-full h-full object-contain" /> : im.label}
               </button>
