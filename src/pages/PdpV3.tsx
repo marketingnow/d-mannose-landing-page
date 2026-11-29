@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
 import pouch from "@/assets/urirose-dmannose-pouch-cutout-v2.webp.asset.json";
+import mainImage from "@/assets/urirose-dmannose-pdp-main.webp.asset.json";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "#3E3833", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'STIX Two Text', Georgia, serif";
@@ -14,7 +15,7 @@ function Wave({ from, to }: { from: string; to: string; flip?: boolean }) {
 const BOTTLE = pouch.url;
 
 const images = [
-  { src: BOTTLE, label: "Pouch front" },
+  { src: mainImage.url, label: "Pouch front" },
   { src: "", label: "Supplement Facts" },
   { src: "", label: "Scoop & serving" },
   { src: "", label: "Quality seals" },
