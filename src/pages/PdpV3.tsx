@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
 import pouch from "@/assets/urirose-dmannose-pouch-cutout-v2.webp.asset.json";
-import mainImage from "@/assets/urirose-dmannose-pdp-main.webp.asset.json";
+import mainImage from "@/assets/urirose-dmannose-main-original.webp.asset.json";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "#3E3833", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'STIX Two Text', Georgia, serif";
@@ -117,11 +117,11 @@ export default function PdpV3() {
       </header>
 
       {/* 3 Buy box */}
-      <section className="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 py-8 md:py-12 grid md:grid-cols-[1.08fr_1fr] gap-8 md:gap-12 lg:gap-16 items-start">
-        <div className="md:sticky md:top-24 md:self-start">
+      <section className="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 py-8 md:py-12 grid lg:grid-cols-[minmax(0,1.08fr)_minmax(0,1fr)] gap-8 md:gap-12 lg:gap-16 items-start">
+        <div className="min-w-0 lg:sticky lg:top-24 lg:self-start">
           <div>
           <div className="relative aspect-square rounded-xl overflow-hidden flex items-center justify-center" style={{ background: C.blush }}>
-            {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain p-8 md:p-12" style={{ filter: "drop-shadow(0 18px 26px rgba(61,31,45,0.16))" }} />
+            {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain" />
               : <span style={{ color: C.coral, fontSize: 14 }}>IMAGE — {images[img].label}</span>}
             {(["‹", "›"] as const).map((a, k) => (
               <button key={a} aria-label={k ? "Next image" : "Previous image"} onClick={() => setImg((img + (k ? 1 : images.length - 1)) % images.length)}
@@ -146,9 +146,9 @@ export default function PdpV3() {
           </div>
         </div>
 
-        <div>
+        <div className="min-w-0">
           <a href="#reviews" className="flex items-center gap-2 text-base"><Stars /><span>4.9/5 (2,847 Reviews)</span></a>
-          <h1 className="mt-2" style={{ fontFamily: serif, fontSize: "clamp(34px,4.5vw,50px)", color: C.dark, lineHeight: 1.1, fontWeight: 800, letterSpacing: "-0.02em" }}>D-Mannose Powder 2,000mg</h1>
+          <h1 className="mt-2 whitespace-nowrap text-[20px] min-[375px]:text-[22px] sm:text-[30px] xl:text-[34px]" style={{ fontFamily: serif, color: C.dark, lineHeight: 1.1, fontWeight: 800, letterSpacing: 0 }}>D-Mannose Powder 2,000mg</h1>
           <p className="mt-1" style={{ fontFamily: serif, fontWeight: 600, fontSize: 22, color: C.coral }}>Pure Bladder & Urinary Tract Support</p>
           <ul className="mt-4 space-y-2 text-lg">
             {bullets.map((b) => <li key={b} className="flex gap-2"><span style={{ color: C.coral }}>✓</span>{b}</li>)}
