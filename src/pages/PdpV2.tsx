@@ -83,9 +83,9 @@ function CoralBtn({ children, className = "" }: { children: React.ReactNode; cla
 
 function Benefit({ b, align }: { b: { i: string; t: string; d: string }; align: "left" | "right" }) {
   return (
-    <div className={`flex items-start gap-3 ${align === "left" ? "md:flex-row-reverse md:text-right" : ""}`}>
-      <div className="w-14 h-14 rounded-full flex items-center justify-center flex-shrink-0 text-2xl" style={{ background: "#fff", border: `1px solid ${C.coral}` }}>{b.i}</div>
-      <div><div style={{ color: C.dark, fontWeight: 700, fontSize: 19 }}>{b.t}</div><p className="text-base leading-7 mt-1">{b.d}</p></div>
+    <div className={align === "left" ? "md:text-right" : "text-left"}>
+      <div style={{ color: C.dark, fontWeight: 700, fontSize: 20, letterSpacing: "-0.01em" }}>{b.t}</div>
+      <p className="text-base leading-7 mt-2">{b.d}</p>
     </div>
   );
 }
@@ -229,12 +229,12 @@ export default function PdpV2() {
       <section id="benefits" style={{ background: C.blush }} className="py-16 md:py-24">
         <div className="max-w-[1150px] mx-auto px-5 md:px-10">
           <H2>The natural way to keep your bladder<br className="hidden md:block" /> clean, calm and protected.</H2>
-          <div className="mt-12 grid md:grid-cols-[1fr_auto_1fr] gap-10 items-center">
-            <div className="space-y-10 order-2 md:order-1">{benefitsL.map((b) => <Benefit key={b.t} b={b} align="left" />)}</div>
+          <div className="mt-12 grid md:grid-cols-[1fr_auto_1fr] gap-10 md:gap-14 items-center">
+            <div className="space-y-12 order-2 md:order-1">{benefitsL.map((b) => <Benefit key={b.t} b={b} align="left" />)}</div>
             <div className="order-1 md:order-2 mx-auto w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden">
               <img src={cranberryImg.url} alt="D-Mannose with cranberries" className="w-full h-full object-cover" />
             </div>
-            <div className="space-y-10 order-3">{benefitsR.map((b) => <Benefit key={b.t} b={b} align="right" />)}</div>
+            <div className="space-y-12 order-3">{benefitsR.map((b) => <Benefit key={b.t} b={b} align="right" />)}</div>
           </div>
         </div>
       </section>
