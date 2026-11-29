@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import cranberryImg from "@/assets/dmannose-cranberry.png.asset.json";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "#3E3833", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
@@ -155,13 +156,6 @@ export default function PdpV2() {
             <span style={{ fontFamily: serif, fontSize: 40, color: C.dark, fontWeight: 800 }}>${p.total.toFixed(2)}</span>
             <span className="line-through" style={{ color: C.muted }}>${p.compare.toFixed(2)}</span>
           </div>
-          <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
-            <span className="inline-flex items-center gap-2" style={{ color: C.coral, fontWeight: 700 }}>
-              <span aria-hidden className="w-2 h-2 rounded-full" style={{ background: C.coral }} />
-              Only 7 left in stock
-            </span>
-            <span className="inline-flex items-center gap-1.5" style={{ color: C.dark, fontWeight: 600 }}>📦 Ships within 2 days</span>
-          </div>
           <p className="text-base mt-4 mb-2" style={{ color: C.dark, fontWeight: 600 }}>Quantity:</p>
           <div className="flex flex-col gap-3">
             {packages.map((x, i) => {
@@ -193,7 +187,14 @@ export default function PdpV2() {
               );
             })}
           </div>
-          <CoralBtn className="w-full mt-5 tracking-wide">ADD TO CART · ${p.total.toFixed(2)}</CoralBtn>
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
+            <span className="inline-flex items-center gap-2" style={{ color: C.coral, fontWeight: 700 }}>
+              <span aria-hidden className="w-2 h-2 rounded-full" style={{ background: C.coral }} />
+              Only 7 left in stock
+            </span>
+            <span className="inline-flex items-center gap-1.5" style={{ color: C.dark, fontWeight: 600 }}>📦 Ships within 2 days</span>
+          </div>
+          <CoralBtn className="w-full mt-3 tracking-wide">ADD TO CART · ${p.total.toFixed(2)}</CoralBtn>
           <p className="text-center text-sm mt-2">🛡️ Try it risk-free for 180 days — love it or get your money back</p>
           <div className="grid grid-cols-3 gap-2 mt-6">
             {(Object.keys(tabs) as (keyof typeof tabs)[]).map((t) => (
@@ -230,8 +231,8 @@ export default function PdpV2() {
           <H2>The natural way to keep your bladder<br className="hidden md:block" /> clean, calm and protected.</H2>
           <div className="mt-12 grid md:grid-cols-[1fr_auto_1fr] gap-10 items-center">
             <div className="space-y-10 order-2 md:order-1">{benefitsL.map((b) => <Benefit key={b.t} b={b} align="left" />)}</div>
-            <div className="order-1 md:order-2 mx-auto w-64 h-64 md:w-80 md:h-80 rounded-full flex items-center justify-center" style={{ background: "#F3D9D5" }}>
-              <img src={BOTTLE} alt="D-Mannose bottle" className="w-4/5 h-4/5 object-contain" />
+            <div className="order-1 md:order-2 mx-auto w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden">
+              <img src={cranberryImg.url} alt="D-Mannose with cranberries" className="w-full h-full object-cover" />
             </div>
             <div className="space-y-10 order-3">{benefitsR.map((b) => <Benefit key={b.t} b={b} align="right" />)}</div>
           </div>
