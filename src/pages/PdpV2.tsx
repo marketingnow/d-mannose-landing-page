@@ -85,7 +85,7 @@ function Benefit({ b, align }: { b: { i: string; t: string; d: string }; align: 
   return (
     <div className="bg-white rounded-xl p-6 text-left" style={{ border: `1px solid ${C.line}` }} data-align={align}>
       <div style={{ color: C.dark, fontWeight: 700, fontSize: 20, letterSpacing: "-0.01em" }}>{b.t}</div>
-      <p className="text-base leading-7 mt-2">{b.d}</p>
+      <p className="text-lg leading-7 mt-2">{b.d}</p>
     </div>
   );
 }
@@ -98,7 +98,7 @@ export default function PdpV2() {
   const p = packages[pkg];
 
   return (
-    <div style={{ background: C.off, color: C.text, fontFamily: "'Satoshi', 'Plus Jakarta Sans', sans-serif", fontSize: 17 }}>
+    <div style={{ background: C.off, color: C.text, fontFamily: "'Satoshi', 'Plus Jakarta Sans', sans-serif", fontSize: 18, fontWeight: 500 }}>
       {/* 1 Announcement */}
       <div className="text-center text-sm py-2 tracking-[.15em] uppercase font-semibold" style={{ background: C.dark, color: "#fff" }}>
         Free shipping on 3+ bottles · 180-Day Money-Back Guarantee
@@ -108,7 +108,7 @@ export default function PdpV2() {
       <header className="sticky top-0 z-40 backdrop-blur" style={{ background: "rgba(250,248,246,.92)", borderBottom: `1px solid ${C.line}` }}>
         <div className="max-w-[1200px] mx-auto px-5 md:px-10 h-20 flex items-center justify-between">
           <Link to="/"><img src={uriRoseLogo.url} alt="UriRose" className="h-10 md:h-12 w-auto" /></Link>
-          <nav className="hidden md:flex gap-8 text-base" style={{ color: C.dark }}>
+          <nav className="hidden md:flex gap-8 text-lg" style={{ color: C.dark }}>
             <a href="#benefits">Benefits</a><a href="#reviews">Reviews</a><a href="#compare">Compare</a><a href="#faq">FAQ</a>
           </nav>
           <span aria-label="Cart" className="text-xl">🛒</span>
@@ -138,15 +138,15 @@ export default function PdpV2() {
           </div>
           </div>
           <div className="mt-5 rounded-xl p-5" style={{ background: C.blush, border: `1px solid ${C.line}` }}>
-            <div className="flex justify-between items-center text-base">
+            <div className="flex justify-between items-center text-lg">
               <span style={{ color: C.dark, fontWeight: 600 }}>Michelle T. <span style={{ color: "#2E8B2E", fontWeight: 400 }}>✓ Verified</span></span><Stars />
             </div>
-            <p className="italic mt-2 text-base leading-7">"After years of recurring UTIs and rounds of antibiotics, this is the only thing that's kept me feeling normal. I won't go without it."</p>
+            <p className="italic mt-2 text-lg leading-7">"After years of recurring UTIs and rounds of antibiotics, this is the only thing that's kept me feeling normal. I won't go without it."</p>
           </div>
         </div>
 
         <div>
-          <a href="#reviews" className="flex items-center gap-2 text-base"><Stars /><span>4.9/5 (2,847 Reviews)</span></a>
+          <a href="#reviews" className="flex items-center gap-2 text-lg"><Stars /><span>4.9/5 (2,847 Reviews)</span></a>
           <h1 className="mt-2" style={{ fontFamily: serif, fontSize: "clamp(34px,4.5vw,50px)", color: C.dark, lineHeight: 1.1, fontWeight: 800, letterSpacing: "-0.02em" }}>Extra Strength D-Mannose 1,000mg</h1>
           <p className="mt-1" style={{ fontFamily: serif, fontWeight: 600, fontSize: 22, color: C.coral }}>Pure Bladder & Urinary Tract Support</p>
           <ul className="mt-4 space-y-2 text-lg">
@@ -156,7 +156,7 @@ export default function PdpV2() {
             <span style={{ fontFamily: serif, fontSize: 40, color: C.dark, fontWeight: 800 }}>${p.total.toFixed(2)}</span>
             <span className="line-through" style={{ color: C.muted }}>${p.compare.toFixed(2)}</span>
           </div>
-          <p className="text-base mt-4 mb-2" style={{ color: C.dark, fontWeight: 600 }}>Quantity:</p>
+          <p className="text-lg mt-4 mb-2" style={{ color: C.dark, fontWeight: 600 }}>Quantity:</p>
           <div className="flex flex-col gap-3">
             {packages.map((x, i) => {
               const bottles = Number(x.name.replace(/\D/g, "")) || 1;
@@ -198,11 +198,11 @@ export default function PdpV2() {
           <p className="text-center text-sm mt-2">🛡️ Try it risk-free for 180 days — love it or get your money back</p>
           <div className="grid grid-cols-3 gap-2 mt-6">
             {(Object.keys(tabs) as (keyof typeof tabs)[]).map((t) => (
-              <button key={t} onClick={() => setTab(t)} className="py-2 text-base rounded-md"
+              <button key={t} onClick={() => setTab(t)} className="py-2 text-lg rounded-md"
                 style={{ background: t === tab ? C.blush : "#fff", border: `1px solid ${t === tab ? C.coral : C.line}`, color: C.dark }}>{t}</button>
             ))}
           </div>
-          <ul className="mt-4 space-y-1.5 text-base list-disc pl-5">{tabs[tab].map((l) => <li key={l}>{l}</li>)}</ul>
+          <ul className="mt-4 space-y-1.5 text-lg list-disc pl-5">{tabs[tab].map((l) => <li key={l}>{l}</li>)}</ul>
         </div>
       </section>
 
@@ -243,18 +243,18 @@ export default function PdpV2() {
       {/* 6 Reviews */}
       <section id="reviews" className="py-16 md:py-24">
         <div className="max-w-[1100px] mx-auto px-5 md:px-10">
-          <p className="text-center text-base mb-2">Over 2,800+ 5-Star Reviews</p>
+          <p className="text-center text-lg mb-2">Over 2,800+ 5-Star Reviews</p>
           <H2>See what thousands of women are saying</H2>
           <div className="grid md:grid-cols-3 gap-6 mt-10">
             {reviews.map((r) => (
               <div key={r.n} className="bg-white rounded-xl p-6" style={{ border: `1px solid ${C.line}` }}>
-                <div className="flex justify-between text-base"><span style={{ color: C.coral, fontWeight: 600 }}>{r.n}</span><span style={{ color: "#2E8B2E" }}>✓ Verified</span></div>
+                <div className="flex justify-between text-lg"><span style={{ color: C.coral, fontWeight: 600 }}>{r.n}</span><span style={{ color: "#2E8B2E" }}>✓ Verified</span></div>
                 <div className="mt-1"><Stars /></div>
-                <p className="mt-3 text-base leading-7">{r.t}</p>
+                <p className="mt-3 text-lg leading-7">{r.t}</p>
               </div>
             ))}
           </div>
-          <div className="text-center mt-8"><a href="#reviews" className="text-base underline font-semibold" style={{ color: C.dark }}>SEE ALL REVIEWS</a></div>
+          <div className="text-center mt-8"><a href="#reviews" className="text-lg underline font-semibold" style={{ color: C.dark }}>SEE ALL REVIEWS</a></div>
         </div>
       </section>
 
@@ -286,7 +286,7 @@ export default function PdpV2() {
                 <button onClick={() => setFaq(faq === i ? null : i)} className="w-full flex justify-between items-center py-4 text-left text-lg" style={{ color: C.dark, fontWeight: 500 }}>
                   {f.q}<span style={{ color: C.coral, fontSize: 20 }}>{faq === i ? "−" : "+"}</span>
                 </button>
-                <div style={{ maxHeight: faq === i ? 300 : 0, overflow: "hidden", transition: "max-height .35s ease" }}><p className="pb-4 text-base leading-7">{f.a}</p></div>
+                <div style={{ maxHeight: faq === i ? 300 : 0, overflow: "hidden", transition: "max-height .35s ease" }}><p className="pb-4 text-lg leading-7">{f.a}</p></div>
               </div>
             ))}
           </div>
@@ -299,9 +299,9 @@ export default function PdpV2() {
       <section className="py-16 md:py-20 px-5">
         <div className="max-w-[1100px] mx-auto grid md:grid-cols-2 rounded-2xl overflow-hidden">
           <div className="p-8 md:p-12 flex flex-col justify-center" style={{ background: C.deep, color: "#fff" }}>
-            <div className="text-base"><span style={{ color: "#F3C9C3" }}>★★★★★</span> Rated 4.9/5 by 2,847 women</div>
+            <div className="text-lg"><span style={{ color: "#F3C9C3" }}>★★★★★</span> Rated 4.9/5 by 2,847 women</div>
             <h3 className="mt-3" style={{ fontFamily: serif, fontSize: "clamp(30px,4vw,44px)", lineHeight: 1.1, fontWeight: 800 }}>Feel like yourself again — or get your money back.</h3>
-            <p className="mt-3 text-base opacity-90">Backed by our 180-day money-back guarantee.</p>
+            <p className="mt-3 text-lg opacity-90">Backed by our 180-day money-back guarantee.</p>
             <button className="mt-6 self-start py-4 px-8 font-semibold rounded-full" style={{ background: C.dark, color: "#fff" }}>ADD TO CART · ${p.total.toFixed(2)}</button>
           </div>
           <div className="min-h-[280px] flex items-center justify-center" style={{ background: "#EBD8D3", color: C.coral }}>IMAGE — Lifestyle photo</div>
@@ -310,7 +310,7 @@ export default function PdpV2() {
 
       {/* 11 Footer */}
       <footer style={{ background: "#E8E4E0", color: C.text, borderTop: `1px solid ${C.coral}33` }} className="py-12 px-5">
-        <div className="max-w-[1100px] mx-auto grid md:grid-cols-3 gap-8 text-base">
+        <div className="max-w-[1100px] mx-auto grid md:grid-cols-3 gap-8 text-lg">
           <img src={uriRoseLogo.url} alt="UriRose" className="h-11 w-auto" />
           <div className="space-y-1"><div style={{ color: C.dark, fontWeight: 600 }}>Quick Links</div><div>Returns & Refunds</div><div>Shipping</div><div>Contact</div></div>
           <div><div style={{ color: C.dark, fontWeight: 600 }}>180-Day Money-Back Guarantee</div><div className="mt-1">Made in Canada</div><div className="mt-3 tracking-wide">VISA · MC · AMEX · PayPal</div></div>
