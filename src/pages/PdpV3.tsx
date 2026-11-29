@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
-import pouch from "@/assets/urirose-dmannose-pouch-cutout.webp.asset.json";
+import pouch from "@/assets/urirose-dmannose-pouch-cutout-v2.webp.asset.json";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "#3E3833", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'STIX Two Text', Georgia, serif";
@@ -22,9 +22,9 @@ const images = [
 ];
 
 const packages = [
-  { name: "Buy 1", sub: "100 Servings", total: 29.99, compare: 39.99, save: "", tag: "", freeShip: false },
-  { name: "Buy 3", sub: "300 Servings", total: 69.99, compare: 89.97, save: "Save 22%", tag: "Most Popular", freeShip: true },
-  { name: "Buy 6", sub: "600 Servings", total: 119.99, compare: 179.94, save: "Save 33%", tag: "Best Seller", freeShip: true },
+  { name: "Buy 1", sub: "100 Servings", total: 49.00, compare: 59.99, save: "", tag: "", freeShip: false },
+  { name: "Buy 3", sub: "300 Servings", total: 89.00, compare: 119.97, save: "Save 26%", tag: "Most Popular", freeShip: true },
+  { name: "Buy 6", sub: "600 Servings", total: 119.00, compare: 179.94, save: "Save 34%", tag: "Best Seller", freeShip: true },
 ];
 
 const bullets = [
