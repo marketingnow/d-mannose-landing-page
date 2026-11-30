@@ -4,6 +4,8 @@ import cranberryImg from "@/assets/dmannose-cranberry.png.asset.json";
 import logo from "@/assets/logo.png";
 import lifestylePhoto from "@/assets/women-holding-bottle.png.asset.json";
 import paymentIcons from "@/assets/payment-icons.webp.asset.json";
+import pouchPhoto from "@/assets/urirose-dmannose-pouch-cutout-v2.webp.asset.json";
+import { Check, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "#3E3833", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
@@ -285,16 +287,24 @@ export default function PdpV4() {
       </section>
 
       {/* 8 Comparison */}
-      <section id="compare" className="py-16 md:py-24">
-        <div className="max-w-[920px] mx-auto px-5">
+      <section id="compare" className="pdp-v4-comparison py-16 md:py-24 text-foreground">
+        <div className="max-w-[680px] mx-auto px-5">
           <H2>HealthLabs Nutra vs. Others</H2>
-          <div className="mt-10 grid grid-cols-[1fr_150px_130px] items-stretch">
-            <div /><div className="text-center pb-4 text-xl font-semibold" style={{ color: C.coral }}>HealthLabs Nutra</div><div className="text-center pb-4 text-xl">Others</div>
+          <div className="mt-8 grid grid-cols-[minmax(0,1fr)_70px_60px] sm:grid-cols-[minmax(0,1fr)_120px_100px] items-stretch">
+            <div />
+            <div className="flex items-end justify-center pb-3">
+              <img src={pouchPhoto.url} alt="UriRose D-Mannose pouch" className="h-28 sm:h-36 w-full object-contain" loading="lazy" />
+            </div>
+            <div className="flex items-end justify-center pb-4 text-[18px] sm:text-[20px] font-medium">Others</div>
             {compare.map((r, i) => (
               <div key={r} className="contents">
-                <div className="py-5 text-[17px]" style={{ borderTop: `1px solid ${C.line}`, color: C.dark }}>{r}</div>
-                <div className="flex items-center justify-center text-xl font-bold" style={{ background: C.coral, color: "#fff", borderRadius: i === 0 ? "12px 12px 0 0" : i === compare.length - 1 ? "0 0 12px 12px" : 0 }}>✓</div>
-                <div className="flex items-center justify-center text-xl" style={{ borderTop: `1px solid ${C.line}`, color: C.muted }}>✕</div>
+                <div className="border-t border-border py-4 pr-4 text-[18px] sm:text-[20px] leading-snug font-medium flex items-center">{r}</div>
+                <div className={`flex items-center justify-center bg-primary text-primary-foreground border-t border-primary-foreground/15 ${i === 0 ? "rounded-t-lg" : i === compare.length - 1 ? "rounded-b-lg" : ""}`}>
+                  <span aria-label="Included" className="w-7 h-7 rounded-full bg-primary-foreground text-primary flex items-center justify-center"><Check className="w-4 h-4" strokeWidth={3} /></span>
+                </div>
+                <div className="flex items-center justify-center border-t border-border text-foreground">
+                  <span aria-label="Not included" className="w-7 h-7 rounded-full bg-foreground text-primary-foreground flex items-center justify-center"><X className="w-4 h-4" strokeWidth={2.5} /></span>
+                </div>
               </div>
             ))}
           </div>
