@@ -7,7 +7,7 @@ import paymentIcons from "@/assets/payment-icons.webp.asset.json";
 import { Button } from "@/components/ui/button";
 import ComparisonAlternate from "@/components/ComparisonAlternate";
 
-const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "#3E3833", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
+const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "hsl(var(--product-body))", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'Clash Grotesk', 'Satoshi', sans-serif";
 
 function Wave({ from, to }: { from: string; to: string; flip?: boolean }) {
