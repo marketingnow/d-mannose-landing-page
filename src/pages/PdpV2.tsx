@@ -30,14 +30,14 @@ const packages = [
 const bullets = [
   "Supports a clean, healthy urinary tract",
   "Helps flush unwanted bacteria naturally",
-  "2,000mg pure D-Mannose — no fillers",
-  "Gentle on your gut — no antibiotics",
+  "2,000mg pure D-Mannose, no fillers",
+  "Gentle on your gut, no antibiotics",
 ];
 
 const tabs = {
-  Ingredients: ["D-Mannose (pure) — 2,000mg per serving", "Vegetable cellulose capsule", "No fillers, sweeteners, gluten or dairy"],
-  Guarantee: ["180-day money-back guarantee", "Full refund — even if the bottle is empty", "Ships within 24 hours from Canada"],
-  "How to use": ["Daily: 2 capsules with a full glass of water", "Acute support: 2 capsules 2–3 times daily", "Ask your doctor if pregnant or on medication"],
+  Ingredients: ["D-Mannose (pure), 2,000mg per serving", "Vegetable cellulose capsule", "No fillers, sweeteners, gluten or dairy"],
+  Guarantee: ["180-day money-back guarantee", "Full refund, even if the bottle is empty", "Ships within 24 hours from Canada"],
+  "How to use": ["Daily: 2 capsules with a full glass of water", "Acute support: 2 capsules 2-3 times daily", "Ask your doctor if pregnant or on medication"],
 };
 
 const benefitsL = [
@@ -47,7 +47,7 @@ const benefitsL = [
 ];
 const benefitsR = [
   { i: "🌸", t: "Gut-Friendly", d: "No antibiotics, no gut disruption." },
-  { i: "⚡", t: "Fast Support", d: "Many women feel supported in 24–48 hrs." },
+  { i: "⚡", t: "Fast Support", d: "Many women feel supported in 24-48 hrs." },
   { i: "🔬", t: "Lab Tested", d: "Third-party tested for purity and potency." },
 ];
 
@@ -60,11 +60,11 @@ const reviews = [
 const compare = ["Pure D-Mannose, No Fillers", "Gentle on Gut Flora", "Safe for Daily Use", "Third-Party Lab Tested", "180-Day Guarantee"];
 
 const faqs = [
-  { q: "How often should I take it?", a: "For daily support, take 2 capsules once a day with water. For acute support, up to 2 capsules 2–3 times daily for a few days." },
-  { q: "How soon will I notice a difference?", a: "Many women feel supported within 24–48 hours; consistent daily use gives the best long-term results." },
+  { q: "How often should I take it?", a: "For daily support, take 2 capsules once a day with water. For acute support, up to 2 capsules 2-3 times daily for a few days." },
+  { q: "How soon will I notice a difference?", a: "Many women feel supported within 24-48 hours; consistent daily use gives the best long-term results." },
   { q: "Is it safe to take every day?", a: "D-Mannose is a naturally occurring sugar that is well tolerated for daily use. Ask your doctor if you have a medical condition." },
-  { q: "What's in each capsule?", a: "Pure D-Mannose in a vegetable cellulose capsule — no fillers, sweeteners, gluten, dairy or artificial additives." },
-  { q: "How does the 180-day guarantee work?", a: "Contact us within 180 days of purchase for a full refund — no questions asked, even if the bottle is empty." },
+  { q: "What's in each capsule?", a: "Pure D-Mannose in a vegetable cellulose capsule, no fillers, sweeteners, gluten, dairy or artificial additives." },
+  { q: "How does the 180-day guarantee work?", a: "Contact us within 180 days of purchase for a full refund, no questions asked, even if the bottle is empty." },
 ];
 
 const Stars = () => <span style={{ color: C.coral, letterSpacing: 2 }}>★★★★★</span>;
@@ -121,7 +121,7 @@ export default function PdpV2() {
           <div>
           <div className="relative aspect-[3/2] rounded-2xl overflow-hidden flex items-center justify-center" style={{ background: C.blush }}>
             {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain" />
-              : <span style={{ color: C.coral, fontSize: 14 }}>IMAGE — {images[img].label}</span>}
+              : <span style={{ color: C.coral, fontSize: 14 }}>IMAGE: {images[img].label}</span>}
             {(["‹", "›"] as const).map((a, k) => (
               <button key={a} aria-label={k ? "Next image" : "Previous image"} onClick={() => setImg((img + (k ? 1 : images.length - 1)) % images.length)}
                 className={`absolute top-1/2 -translate-y-1/2 ${k ? "right-3" : "left-3"} w-10 h-10 rounded-full text-2xl flex items-center justify-center`}
@@ -195,7 +195,7 @@ export default function PdpV2() {
             <span className="inline-flex items-center gap-1.5" style={{ color: C.dark, fontWeight: 600 }}>📦 Ships within 2 days</span>
           </div>
           <CoralBtn className="w-full mt-3 tracking-wide">ADD TO CART · ${p.total.toFixed(2)}</CoralBtn>
-          <p className="text-center text-sm mt-2">🛡️ Try it risk-free for 180 days — love it or get your money back</p>
+          <p className="text-center text-sm mt-2">🛡️ Try it risk-free for 180 days, love it or get your money back</p>
           <div className="grid grid-cols-3 gap-2 mt-6">
             {(Object.keys(tabs) as (keyof typeof tabs)[]).map((t) => (
               <button key={t} onClick={() => setTab(t)} className="py-2 text-[17px] rounded-md"
@@ -300,11 +300,11 @@ export default function PdpV2() {
         <div className="max-w-[1100px] mx-auto grid md:grid-cols-2 rounded-2xl overflow-hidden">
           <div className="p-8 md:p-12 flex flex-col justify-center" style={{ background: C.deep, color: "#fff" }}>
             <div className="text-[17px]"><span style={{ color: "#F3C9C3" }}>★★★★★</span> Rated 4.9/5 by 2,847 women</div>
-            <h3 className="mt-3" style={{ fontFamily: serif, fontSize: "clamp(30px,4vw,44px)", lineHeight: 1.1, fontWeight: 600 }}>Feel like yourself again — or get your money back.</h3>
+            <h3 className="mt-3" style={{ fontFamily: serif, fontSize: "clamp(30px,4vw,44px)", lineHeight: 1.1, fontWeight: 600 }}>Feel like yourself again, or get your money back.</h3>
             <p className="mt-3 text-[17px] opacity-90">Backed by our 180-day money-back guarantee.</p>
             <button className="mt-6 self-start py-4 px-8 font-semibold rounded-full" style={{ background: C.dark, color: "#fff" }}>ADD TO CART · ${p.total.toFixed(2)}</button>
           </div>
-          <div className="min-h-[280px] flex items-center justify-center" style={{ background: "#EBD8D3", color: C.coral }}>IMAGE — Lifestyle photo</div>
+          <div className="min-h-[280px] flex items-center justify-center" style={{ background: "#EBD8D3", color: C.coral }}>IMAGE: Lifestyle photo</div>
         </div>
       </section>
 
