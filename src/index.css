@@ -81,6 +81,11 @@ All colors MUST be HSL.
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
+  .pdp-v2-offer {
+    --primary: 353.5 51.6% 42.2%;
+    --ring: 353.5 51.6% 42.2%;
+  }
+
   .dark {
     --background: 0 0% 11%;
     --foreground: 0 0% 100%;

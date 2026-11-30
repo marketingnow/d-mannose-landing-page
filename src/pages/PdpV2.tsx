@@ -298,22 +298,28 @@ export default function PdpV2() {
 
       <Wave from={C.blush} to={C.off} />
       {/* 10 Split promo */}
-      <section className="py-16 md:py-20 px-5">
-        <div className="max-w-[1100px] mx-auto grid md:grid-cols-2 rounded-2xl overflow-hidden">
-          <div className="p-8 md:p-12 flex flex-col justify-center" style={{ background: C.deep, color: "#fff" }}>
-            <div className="text-[17px]"><span style={{ color: "#F3C9C3" }}>★★★★★</span> Rated 4.9/5 by 2,847 women</div>
-            <h3 className="mt-3" style={{ fontFamily: serif, fontSize: "clamp(30px,4vw,44px)", lineHeight: 1.1, fontWeight: 600 }}>Feel like yourself again, or get your money back.</h3>
-            <p className="mt-3 text-[17px] opacity-90">Backed by our 180-day money-back guarantee.</p>
+      <section className="pdp-v2-offer py-16 md:py-20 px-5 bg-card text-card-foreground">
+        <div className="max-w-[1100px] mx-auto grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+          <div className="min-w-0 flex flex-col justify-center">
+            <h3 className="text-center text-primary text-[30px] md:text-[36px] leading-tight font-medium tracking-normal" style={{ fontFamily: serif }}>Special Offer On Now!</h3>
+            <p className="mt-5 text-center text-[18px] leading-7">Feel like yourself again with UriRose D-Mannose, backed by our 180-day money-back guarantee.</p>
+            <p className="mt-8 text-[18px] font-semibold">Choose your package and get:</p>
+            <ul className="mt-4 pl-6 list-disc space-y-2 text-[18px] leading-7">
+              <li>Pure D-Mannose for bladder and urinary tract support</li>
+              <li>Bundle savings on Buy 3 and Buy 6</li>
+              <li>Free shipping on 3 or more bottles</li>
+              <li>A 180-day money-back guarantee</li>
+            </ul>
             <Button
-              className="mt-6 w-full h-auto min-h-14 py-4 px-4 text-base font-semibold rounded-full bg-foreground text-background hover:bg-foreground/90"
+              className="mt-6 w-full h-auto min-h-14 py-4 px-4 text-[18px] font-semibold rounded-full"
               onClick={() => document.getElementById("packages")?.scrollIntoView({
                 behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
                 block: "start",
               })}
             >BUY NOW AND SAVE</Button>
           </div>
-          <div className="min-w-0">
-            <img src={lifestylePhoto.url} alt="Woman holding a bottle of D-Mannose" className="block w-full h-full object-cover" loading="lazy" />
+          <div className="min-w-0 rounded-lg overflow-hidden">
+            <img src={lifestylePhoto.url} alt="Woman holding a bottle of D-Mannose" className="block w-full h-auto" loading="lazy" />
           </div>
         </div>
       </section>
