@@ -178,9 +178,9 @@ export default function Pdp() {
               const on = i === pkg;
               return (
                 <button key={x.name} onClick={() => setPkg(i)}
-                  className={`relative w-full text-left rounded-xl px-4 py-4 flex items-center gap-4 transition-colors ${x.tag ? "mt-3" : ""}`}
+                  className={`relative w-full text-left rounded-xl px-4 py-2.5 flex items-center gap-4 transition-colors ${x.tag ? "mt-2 pt-4" : ""}`}
                   style={{ background: "#fff", border: `2px solid ${on ? C.coral : C.line}` }}>
-                  {x.tag && <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap text-sm font-semibold px-4 py-0.5 rounded-full"
+                  {x.tag && <span className="absolute -top-3 right-4 whitespace-nowrap text-sm font-semibold px-4 py-0.5 rounded-full"
                     style={x.tag === "Most Popular" ? { background: C.coral, color: "#fff", border: `1px solid ${C.coral}` } : { background: C.blush, color: C.coral, border: `1px solid ${C.coral}` }}>{x.tag}</span>}
                   <span aria-hidden className="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0"
                     style={{ border: `2px solid ${on ? C.coral : "#C9C2BB"}` }}>
@@ -190,13 +190,12 @@ export default function Pdp() {
                     <span className="flex items-center gap-2 flex-wrap">
                       <span style={{ color: C.dark, fontWeight: 700, fontSize: 18 }}>{x.name}</span>
                     </span>
-                    <span className="block text-sm mt-0.5">{x.sub} · ${perBottle.toFixed(2)} / bottle</span>
-                    {x.freeShip && <span className="block text-sm mt-1" style={{ color: "#2E8B2E", fontWeight: 600 }}>📦 Free shipping</span>}
+                    <span className="block text-sm mt-0.5">${perBottle.toFixed(2)} / bottle{x.freeShip && <span style={{ color: "#2E8B2E", fontWeight: 600 }}> + Free Shipping</span>}</span>
                   </span>
-                  <span className="text-right flex-shrink-0">
+                  <span className="text-right flex-shrink-0 leading-tight">
                     <span className="block" style={{ fontFamily: serif, fontWeight: 600, fontSize: 22, color: C.dark }}>${x.total.toFixed(2)}</span>
                     <span className="block text-sm line-through" style={{ color: C.muted }}>${x.compare.toFixed(2)}</span>
-                    {x.save && <span className="inline-block text-xs font-semibold mt-1 px-2 py-0.5 rounded" style={{ background: C.coral, color: "#fff" }}>{x.save}</span>}
+                    {x.save && <span className="inline-block text-xs font-semibold mt-0.5 px-2 py-0.5 rounded" style={{ background: C.coral, color: "#fff" }}>{x.save}</span>}
                   </span>
                 </button>
               );
