@@ -145,9 +145,9 @@ export default function PdpV2() {
           </div>
         </div>
 
-        <div>
+        <div className="min-w-0">
           <a href="#reviews" className="flex items-center gap-2 text-[17px]"><Stars /><span>4.9/5 (2,847 Reviews)</span></a>
-          <h1 className="mt-2" style={{ fontFamily: serif, fontSize: "clamp(34px,4.5vw,50px)", color: C.dark, lineHeight: 1.1, fontWeight: 500, letterSpacing: "-0.01em" }}>Extra Strength D-Mannose 1,000mg</h1>
+          <h1 className="mt-2 whitespace-nowrap text-[17px] min-[375px]:text-[19px] sm:text-[28px] md:text-[19px] lg:text-[26px] xl:text-[32px]" style={{ fontFamily: serif, color: C.dark, lineHeight: 1.1, fontWeight: 500, letterSpacing: "-0.01em" }}>Extra Strength D-Mannose 1,000mg</h1>
           <p className="mt-1" style={{ fontFamily: serif, fontWeight: 600, fontSize: 22, color: C.coral }}>Pure Bladder & Urinary Tract Support</p>
           <ul className="mt-4 space-y-2 text-[17px]">
             {bullets.map((b) => <li key={b} className="flex gap-2"><span style={{ color: C.coral }}>✓</span>{b}</li>)}
