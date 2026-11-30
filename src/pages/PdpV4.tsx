@@ -132,6 +132,7 @@ export default function PdpV4() {
       </header>
 
       {/* 3 Buy box */}
+      <div className="bg-card">
       <section className="max-w-[1200px] mx-auto px-5 md:px-10 py-10 md:py-14 grid md:grid-cols-2 gap-10 md:gap-14 items-start">
         <div className="md:sticky md:top-24 md:self-start">
           <div>
@@ -232,6 +233,7 @@ export default function PdpV4() {
           </div>
         </div>
       </section>
+      </div>
 
       {/* 4 Press */}
       <div style={{ background: C.coral, width: "100%", padding: "24px 40px", minHeight: 72 }}>
