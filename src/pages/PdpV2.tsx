@@ -32,12 +32,12 @@ const packages = [
 const bullets = [
   "Supports a clean, healthy urinary tract",
   "Helps flush unwanted bacteria naturally",
-  "2,000mg pure D-Mannose, no fillers",
+  "1,000mg pure D-Mannose, no fillers",
   "Gentle on your gut, no antibiotics",
 ];
 
 const tabs = {
-  Ingredients: ["D-Mannose (pure), 2,000mg per serving", "Vegetable cellulose capsule", "No fillers, sweeteners, gluten or dairy"],
+  Ingredients: ["D-Mannose (pure), 1,000mg per serving", "Vegetable cellulose capsule", "No fillers, sweeteners, gluten or dairy"],
   Guarantee: ["180-day money-back guarantee", "Full refund, even if the bottle is empty", "Ships within 24 hours from Canada"],
   "How to use": ["Daily: 2 capsules with a full glass of water", "Acute support: 2 capsules 2-3 times daily", "Ask your doctor if pregnant or on medication"],
 };
