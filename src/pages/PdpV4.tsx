@@ -288,21 +288,21 @@ export default function PdpV4() {
 
       {/* 8 Comparison */}
       <section id="compare" className="pdp-v4-comparison py-16 md:py-24 text-foreground">
-        <div className="max-w-[680px] mx-auto px-5">
+        <div className="max-w-[760px] mx-auto px-5">
           <H2>HealthLabs Nutra vs. Others</H2>
           <div className="mt-8 grid grid-cols-[minmax(0,1fr)_70px_60px] sm:grid-cols-[minmax(0,1fr)_120px_100px] items-stretch">
             <div />
             <div className="flex items-end justify-center pb-3">
-              <img src={pouchPhoto.url} alt="UriRose D-Mannose pouch" className="h-28 sm:h-36 w-full object-contain" loading="lazy" />
+              <img src={pouchPhoto.url} alt="UriRose D-Mannose pouch" className="h-20 sm:h-24 w-full object-contain" loading="lazy" />
             </div>
             <div className="flex items-end justify-center pb-4 text-[18px] sm:text-[20px] font-medium">Others</div>
             {compare.map((r, i) => (
               <div key={r} className="contents">
                 <div className="border-t border-border py-4 pr-4 text-[18px] sm:text-[20px] leading-snug font-medium flex items-center">{r}</div>
-                <div className={`flex items-center justify-center bg-primary text-primary-foreground border-t border-primary-foreground/15 ${i === 0 ? "rounded-t-lg" : i === compare.length - 1 ? "rounded-b-lg" : ""}`}>
+                <div className={`flex items-center justify-center bg-primary text-primary-foreground border-t border-primary-foreground/30 ${i === 0 ? "rounded-t-lg" : i === compare.length - 1 ? "rounded-b-lg" : ""}`}>
                   <span aria-label="Included" className="w-7 h-7 rounded-full bg-primary-foreground text-primary flex items-center justify-center"><Check className="w-4 h-4" strokeWidth={3} /></span>
                 </div>
-                <div className="flex items-center justify-center border-t border-border text-foreground">
+                <div className="flex items-center justify-center border-t border-l border-border text-foreground">
                   <span aria-label="Not included" className="w-7 h-7 rounded-full bg-foreground text-primary-foreground flex items-center justify-center"><X className="w-4 h-4" strokeWidth={2.5} /></span>
                 </div>
               </div>

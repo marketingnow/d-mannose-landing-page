@@ -89,6 +89,7 @@ All colors MUST be HSL.
   .pdp-v4-comparison {
     --primary: 353.5 51.6% 42.2%;
     --foreground: 0 0% 11%;
+    --border: 30 6% 65%;
     --secondary: 30 9% 94%;
     --secondary-foreground: 0 0% 11%;
   }
