@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import cranberryImg from "@/assets/dmannose-cranberry.png.asset.json";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
+import lifestylePhoto from "@/assets/women-holding-bottle.png.asset.json";
+import { Button } from "@/components/ui/button";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "#3E3833", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'Clash Grotesk', 'Satoshi', sans-serif";
@@ -157,7 +159,7 @@ export default function PdpV2() {
             <span className="line-through" style={{ color: C.muted }}>${p.compare.toFixed(2)}</span>
           </div>
           <p className="text-[17px] mt-4 mb-2" style={{ color: C.dark, fontWeight: 600 }}>Quantity:</p>
-          <div className="flex flex-col gap-3">
+          <div id="packages" className="flex flex-col gap-3 scroll-mt-24">
             {packages.map((x, i) => {
               const bottles = Number(x.name.replace(/\D/g, "")) || 1;
               const perBottle = x.total / bottles;
@@ -302,9 +304,17 @@ export default function PdpV2() {
             <div className="text-[17px]"><span style={{ color: "#F3C9C3" }}>★★★★★</span> Rated 4.9/5 by 2,847 women</div>
             <h3 className="mt-3" style={{ fontFamily: serif, fontSize: "clamp(30px,4vw,44px)", lineHeight: 1.1, fontWeight: 600 }}>Feel like yourself again, or get your money back.</h3>
             <p className="mt-3 text-[17px] opacity-90">Backed by our 180-day money-back guarantee.</p>
-            <button className="mt-6 self-start py-4 px-8 font-semibold rounded-full" style={{ background: C.dark, color: "#fff" }}>ADD TO CART · ${p.total.toFixed(2)}</button>
+            <Button
+              className="mt-6 w-full h-auto min-h-14 py-4 px-4 text-base font-semibold rounded-full bg-foreground text-background hover:bg-foreground/90"
+              onClick={() => document.getElementById("packages")?.scrollIntoView({
+                behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+                block: "start",
+              })}
+            >BUY NOW AND SAVE</Button>
           </div>
-          <div className="min-h-[280px] flex items-center justify-center" style={{ background: "#EBD8D3", color: C.coral }}>IMAGE: Lifestyle photo</div>
+          <div className="min-w-0">
+            <img src={lifestylePhoto.url} alt="Woman holding a bottle of D-Mannose" className="block w-full h-full object-cover" loading="lazy" />
+          </div>
         </div>
       </section>
 
