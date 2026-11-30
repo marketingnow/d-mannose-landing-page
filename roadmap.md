@@ -6,3 +6,4 @@
 - [x] Show only the selected price above v4's packages and replace payment badges with the supplied credit card strip.
 - [x] Condense v4's comparison chart, add the pouch above the checkmarks, and enlarge and darken chart text.
 - [x] Widen the v4 chart slightly, reduce the pouch size, and strengthen the dividing lines.
+- [x] Add a contrasting chart background and raise the outlined burgundy column above the surrounding rows.
