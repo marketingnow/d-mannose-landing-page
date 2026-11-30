@@ -95,6 +95,22 @@ All colors MUST be HSL.
     --secondary-foreground: 0 0% 11%;
   }
 
+  .pdp-v4-comparison-alternate {
+    --primary: 353.5 51.6% 42.2%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 100%;
+    --secondary-foreground: 353.5 51.6% 42.2%;
+    --foreground: 0 0% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 11%;
+    --shadow-comparison-cta: 0 6px 0 hsl(var(--foreground));
+  }
+
+  .pdp-v4-comparison-alternate h2 {
+    font-family: 'Clash Grotesk', 'Satoshi', sans-serif;
+    letter-spacing: 0;
+  }
+
   .dark {
     --background: 0 0% 11%;
     --foreground: 0 0% 100%;
