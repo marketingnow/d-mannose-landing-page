@@ -96,6 +96,7 @@ All colors MUST be HSL.
   }
 
   .pdp-v4-comparison-alternate {
+    --background: 353.5 40% 94%;
     --primary: 353.5 51.6% 42.2%;
     --primary-foreground: 0 0% 100%;
     --secondary: 0 0% 100%;

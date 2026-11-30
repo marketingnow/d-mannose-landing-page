@@ -4,7 +4,7 @@ import pouchPhoto from "@/assets/urirose-dmannose-pouch-cutout-v2.webp.asset.jso
 
 export default function ComparisonAlternate({ features }: { features: string[] }) {
   return (
-    <section aria-labelledby="compare-alternate-title" className="pdp-v4-comparison-alternate bg-primary text-primary-foreground py-16 md:py-20">
+    <section aria-labelledby="compare-alternate-title" className="pdp-v4-comparison-alternate bg-background text-primary py-16 md:py-20">
       <div className="mx-auto max-w-[1200px] px-5 md:px-10 grid lg:grid-cols-[0.85fr_1.15fr] gap-12 lg:gap-10 items-center">
         <div className="text-center">
           <h2 id="compare-alternate-title" className="text-[34px] sm:text-[44px] lg:text-[46px] leading-[1.08] font-bold uppercase tracking-normal">
@@ -17,11 +17,11 @@ export default function ComparisonAlternate({ features }: { features: string[] }
             <ShieldCheck className="h-5 w-5 shrink-0" />180-Day Money-Back Guarantee
           </p>
         </div>
-        <div role="table" aria-label="Alternate D-Mannose comparison" className="relative grid grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,0.85fr)] rounded-lg border-[3px] border-foreground bg-card text-card-foreground">
+        <div role="table" aria-label="Alternate D-Mannose comparison" className="relative mt-28 grid grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,0.85fr)] rounded-lg border-[3px] border-foreground bg-card text-card-foreground">
           <div role="row" className="contents">
             <div role="columnheader" className="px-3 sm:px-4 py-6 flex items-center text-[16px] sm:text-[20px] font-bold uppercase">Feature</div>
             <div role="columnheader" className="relative z-10 flex flex-col items-center justify-center gap-2 bg-primary text-primary-foreground border-x-[3px] border-foreground px-2 py-4 before:absolute before:-top-6 before:-left-[3px] before:-right-[3px] before:h-6 before:rounded-t-lg before:border-[3px] before:border-b-0 before:border-foreground before:bg-primary">
-              <img src={pouchPhoto.url} alt="UriRose D-Mannose pouch" width={64} height={80} loading="lazy" className="h-16 w-12 object-contain" />
+              <img src={pouchPhoto.url} alt="UriRose D-Mannose pouch" width={64} height={80} loading="lazy" className="absolute -top-28 left-1/2 -translate-x-1/2 h-20 w-16 object-contain" />
               <span className="text-[14px] sm:text-[18px] leading-tight font-bold text-center">D-MANNOSE</span>
             </div>
             <div role="columnheader" className="flex items-center justify-center px-2 py-6 text-[16px] sm:text-[20px] font-bold uppercase text-center">Others</div>
