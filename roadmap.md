@@ -3,3 +3,4 @@
 - [x] Replace v2's bottom lifestyle placeholder with the supplied, unchanged photo within the existing margins.
 - [x] Expand the bottom CTA, label it BUY NOW AND SAVE, and return shoppers to the top package selector.
 - [x] Match the white-background offer reference with burgundy heading and button, keeping text left and photo right.
+- [x] Show only the selected price above v4's packages and replace payment badges with the supplied credit card strip.

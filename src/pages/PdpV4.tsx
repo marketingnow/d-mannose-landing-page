@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import cranberryImg from "@/assets/dmannose-cranberry.png.asset.json";
 import logo from "@/assets/logo.png";
 import lifestylePhoto from "@/assets/women-holding-bottle.png.asset.json";
+import paymentIcons from "@/assets/payment-icons.webp.asset.json";
 import { Button } from "@/components/ui/button";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "#3E3833", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
@@ -174,7 +175,6 @@ export default function PdpV4() {
             ))}
           </ul>
           <div className="mt-6 py-5 flex items-baseline gap-3" style={{ borderTop: `1px solid ${C.line}`, borderBottom: `1px solid ${C.line}` }}>
-            <span style={{ fontFamily: serif, fontSize: 22, color: C.coral, fontWeight: 600 }}>{p.name}</span>
             <span style={{ fontFamily: serif, fontSize: 22, color: C.coral, fontWeight: 600 }}>${p.total.toFixed(2)}</span>
             <span className="line-through text-sm" style={{ color: C.muted }}>${p.compare.toFixed(2)}</span>
           </div>
@@ -212,11 +212,13 @@ export default function PdpV4() {
           </div>
           <CoralBtn className="w-full mt-3 tracking-wide">ADD TO CART | ${p.total.toFixed(2)}</CoralBtn>
           <p className="text-center text-sm mt-2">Try it risk-free for 180 days, love it or get your money back</p>
-          <div className="mt-4 flex flex-wrap justify-center gap-2">
-            {["AMEX", "Apple Pay", "Mastercard", "PayPal", "Shop Pay", "VISA"].map((m) => (
-              <span key={m} className="text-xs font-bold px-3 py-2 rounded-md bg-white" style={{ border: `1px solid ${C.line}`, color: C.dark }}>{m}</span>
-            ))}
-          </div>
+          <img
+            src={paymentIcons.url}
+            alt="Accepted payments: American Express, Apple Pay, Diners Club, Discover, Mastercard, Maestro, Shop Pay and Visa"
+            className="mt-4 mx-auto block w-full max-w-[520px] h-auto"
+            width={1026}
+            height={72}
+          />
           <div id="details" className="mt-6 space-y-3">
             {specs.map((it, i) => (
               <div key={it.q} className="rounded-lg bg-white" style={{ border: `1px solid ${C.line}` }}>
