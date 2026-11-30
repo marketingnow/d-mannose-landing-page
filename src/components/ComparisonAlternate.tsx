@@ -4,7 +4,7 @@ import pouchPhoto from "@/assets/urirose-dmannose-pouch-cutout-v2.webp.asset.jso
 
 export default function ComparisonAlternate({ features }: { features: string[] }) {
   return (
-    <section aria-labelledby="compare-alternate-title" className="pdp-v4-comparison-alternate bg-background text-primary pt-8 pb-16 md:pt-10 md:pb-20">
+    <section id="compare" aria-labelledby="compare-alternate-title" className="pdp-v4-comparison-alternate scroll-mt-20 bg-background text-primary pt-8 pb-16 md:pt-10 md:pb-20">
       <div className="mx-auto max-w-[1200px] px-5 md:px-10 grid lg:grid-cols-[0.85fr_1.15fr] gap-12 lg:gap-10 items-center">
         <div className="text-center">
           <h2 id="compare-alternate-title" className="text-[34px] sm:text-[44px] lg:text-[46px] leading-[1.08] font-bold uppercase tracking-normal">

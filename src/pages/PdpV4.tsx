@@ -4,8 +4,6 @@ import cranberryImg from "@/assets/dmannose-cranberry.png.asset.json";
 import logo from "@/assets/logo.png";
 import lifestylePhoto from "@/assets/women-holding-bottle.png.asset.json";
 import paymentIcons from "@/assets/payment-icons.webp.asset.json";
-import pouchPhoto from "@/assets/urirose-dmannose-pouch-cutout-v2.webp.asset.json";
-import { Check, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ComparisonAlternate from "@/components/ComparisonAlternate";
 
@@ -288,30 +286,6 @@ export default function PdpV4() {
       </section>
 
       {/* 8 Comparison */}
-      <section id="compare" className="pdp-v4-comparison py-16 md:py-24 text-foreground">
-        <div className="max-w-[760px] mx-auto px-5">
-          <H2>HealthLabs Nutra vs. Others</H2>
-          <div className="mt-8 grid grid-cols-[minmax(0,1fr)_70px_60px] sm:grid-cols-[minmax(0,1fr)_120px_100px] items-stretch">
-            <div />
-            <div className="flex items-end justify-center pb-3">
-              <img src={pouchPhoto.url} alt="UriRose D-Mannose pouch" className="relative z-10 h-20 sm:h-24 w-full object-contain" loading="lazy" />
-            </div>
-            <div className="flex items-end justify-center pb-4 text-[18px] sm:text-[20px] font-medium">Others</div>
-            {compare.map((r, i) => (
-              <div key={r} className="contents">
-                <div className={`bg-secondary border-l border-t border-border py-4 px-3 sm:px-5 text-[18px] sm:text-[20px] leading-snug font-medium flex items-center ${i === 0 ? "rounded-tl-lg" : i === compare.length - 1 ? "rounded-bl-lg border-b" : ""}`}>{r}</div>
-                <div className={`relative flex items-center justify-center bg-primary text-primary-foreground border-x-2 border-x-ring border-t border-t-primary-foreground/30 ${i === 0 ? "before:absolute before:-top-5 before:-inset-x-[2px] before:h-5 before:bg-primary before:border-2 before:border-b-0 before:border-ring before:rounded-t-lg" : i === compare.length - 1 ? "rounded-b-lg border-b-2 border-b-ring" : ""}`}>
-                  <span aria-label="Included" className="w-7 h-7 rounded-full bg-primary-foreground text-primary flex items-center justify-center"><Check className="w-4 h-4" strokeWidth={3} /></span>
-                </div>
-                <div className={`bg-secondary flex items-center justify-center border-t border-r border-border text-foreground ${i === 0 ? "rounded-tr-lg" : i === compare.length - 1 ? "rounded-br-lg border-b" : ""}`}>
-                  <span aria-label="Not included" className="w-7 h-7 rounded-full bg-foreground text-primary-foreground flex items-center justify-center"><X className="w-4 h-4" strokeWidth={2.5} /></span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <ComparisonAlternate features={compare} />
 
       <Wave from={C.off} to={C.blush} flip />
