@@ -23,7 +23,7 @@ const App = () => (
           <Route path="/pdp" element={<Pdp />} />
           <Route path="/pdp-v2" element={<PdpV2 />} />
           <Route path="/pdp-v3" element={<PdpV3 />} />
-          <Route path="/pdp-v4" element={<PdpV4 />} />
+          <Route path="/v4-hln-capsules-var" element={<PdpV4 />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
