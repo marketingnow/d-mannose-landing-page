@@ -28,11 +28,11 @@ export default function ComparisonAlternate({ features }: { features: string[] }
           </div>
           {features.map((feature, index) => (
             <div role="row" className="contents" key={feature}>
-              <div role="rowheader" className="px-3 sm:px-4 py-5 sm:py-6 text-[16px] sm:text-[18px] font-semibold leading-snug text-primary flex items-center">{feature}</div>
-              <div role="cell" className={`relative z-10 flex items-center justify-center gap-2 bg-primary text-primary-foreground border-x-[3px] border-foreground px-2 py-5 ${index === features.length - 1 ? "after:absolute after:-bottom-6 after:-left-[3px] after:-right-[3px] after:h-6 after:rounded-b-lg after:border-[3px] after:border-t-0 after:border-foreground after:bg-primary" : ""}`}>
+              <div role="rowheader" className="border-t border-border px-3 sm:px-4 py-3 text-[16px] sm:text-[18px] font-semibold leading-snug text-primary flex items-center">{feature}</div>
+              <div role="cell" className={`relative z-10 flex items-center justify-center gap-2 bg-primary text-primary-foreground border-t border-t-border border-x-[3px] border-x-foreground px-2 py-3 ${index === features.length - 1 ? "after:absolute after:-bottom-6 after:-left-[3px] after:-right-[3px] after:h-6 after:rounded-b-lg after:border-[3px] after:border-t-0 after:border-foreground after:bg-primary" : ""}`}>
                 <Check aria-hidden="true" className="h-5 w-5 shrink-0" strokeWidth={3} /><span className="text-[16px] sm:text-[18px]">Yes</span>
               </div>
-              <div role="cell" className="flex items-center justify-center gap-2 px-2 py-5">
+              <div role="cell" className="border-t border-border flex items-center justify-center gap-2 px-2 py-3">
                 <X aria-hidden="true" className="h-5 w-5 shrink-0 text-primary" strokeWidth={3} /><span className="text-[16px] sm:text-[18px]">No</span>
               </div>
             </div>
