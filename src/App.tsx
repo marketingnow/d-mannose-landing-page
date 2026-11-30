@@ -7,6 +7,7 @@ import Index from "./pages/Index.tsx";
 import Pdp from "./pages/Pdp.tsx";
 import PdpV2 from "./pages/PdpV2.tsx";
 import PdpV3 from "./pages/PdpV3.tsx";
+import PdpV4 from "./pages/PdpV4.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 const queryClient = new QueryClient();
@@ -22,6 +23,7 @@ const App = () => (
           <Route path="/pdp" element={<Pdp />} />
           <Route path="/pdp-v2" element={<PdpV2 />} />
           <Route path="/pdp-v3" element={<PdpV3 />} />
+          <Route path="/pdp-v4" element={<PdpV4 />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
