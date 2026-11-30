@@ -168,10 +168,10 @@ export default function PdpV4() {
           <h1 className="mt-4 pb-3 whitespace-nowrap text-[17px] min-[375px]:text-[19px] sm:text-[28px] md:text-[19px] lg:text-[26px] xl:text-[32px]" style={{ fontFamily: serif, color: C.dark, lineHeight: 1.1, fontWeight: 500, letterSpacing: "-0.01em", borderBottom: `1px solid ${C.line}` }}>Extra Strength D-Mannose 1,000mg</h1>
           <p className="mt-4 text-[17px] leading-7"><strong style={{ color: C.dark }}>Pure Bladder & Urinary Tract Support</strong> with 1,000mg of pure D-Mannose per capsule.</p>
           <p className="mt-3 text-[17px] italic">Just 2 daily capsules for clean, everyday urinary tract defense.</p>
-          <ul className="mt-4 space-y-3 text-[17px]">
+          <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 text-[17px] leading-snug">
             {bullets.map((b) => (
-              <li key={b} className="flex items-center gap-2.5">
-                <span aria-hidden className="w-4 h-4 rounded-full flex items-center justify-center text-[10px] flex-shrink-0" style={{ background: C.coral, color: "#fff" }}>✓</span>{b}
+              <li key={b} className="min-w-0 flex items-start gap-2.5">
+                <span aria-hidden className="mt-1 w-4 h-4 rounded-full flex items-center justify-center text-[10px] flex-shrink-0" style={{ background: C.coral, color: "#fff" }}>✓</span>{b}
               </li>
             ))}
           </ul>
