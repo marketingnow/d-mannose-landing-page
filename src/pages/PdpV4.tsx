@@ -4,6 +4,7 @@ import cranberryImg from "@/assets/dmannose-cranberry.png.asset.json";
 import logo from "@/assets/logo.png";
 import lifestylePhoto from "@/assets/women-holding-bottle.png.asset.json";
 import paymentIcons from "@/assets/payment-icons.webp.asset.json";
+import packageBottle from "@/assets/hln-dmannose-bottle-60caps.png.asset.json";
 import { Button } from "@/components/ui/button";
 import ComparisonAlternate from "@/components/ComparisonAlternate";
 
@@ -192,7 +193,7 @@ export default function PdpV4() {
                   {x.tag && <span className="absolute -top-3 right-4 whitespace-nowrap text-sm font-semibold px-4 py-0.5 rounded-full"
                     style={x.tag === "Most Popular" ? { background: C.coral, color: "#fff", border: `1px solid ${C.coral}` } : { background: C.blush, color: C.coral, border: `1px solid ${C.coral}` }}>{x.tag}</span>}
                   <span className="w-14 h-14 rounded-lg flex-shrink-0 flex items-center justify-center overflow-hidden" style={{ background: "#fff" }}>
-                    <img src={BOTTLE} alt="" className="w-full h-full object-contain" />
+                    <img src={packageBottle.url} alt="" className="w-full h-full object-contain" />
                   </span>
                   <span className="flex-1 min-w-0">
                     <span className="block" style={{ color: C.dark, fontWeight: 600, fontSize: 18 }}>{x.name}</span>
