@@ -29,9 +29,9 @@ const images = [
 ];
 
 const packages = [
-  { name: "Buy 1", sub: "60 Day Supply", total: 29.99, compare: 39.99, save: "", tag: "", freeShip: false, img: packageBottle.url, alt: "1 bottle of D-Mannose" },
-  { name: "Buy 3", sub: "180 Day Supply", total: 69.99, compare: 89.97, save: "Save 22%", tag: "Most Popular", freeShip: true, img: package3Pack.url, alt: "3 bottles of D-Mannose" },
-  { name: "Buy 6", sub: "360 Day Supply", total: 119.99, compare: 179.94, save: "Save 33%", tag: "Best Value", freeShip: true, img: package6Pack.url, alt: "6 bottles of D-Mannose" },
+  { name: "1 Bottle", sub: "60 Day Supply", total: 29.99, compare: 39.99, save: "", tag: "", freeShip: false, img: packageBottle.url, alt: "1 bottle of D-Mannose" },
+  { name: "3 Bottles", sub: "180 Day Supply", total: 69.99, compare: 89.97, save: "Save 22%", tag: "Most Popular", freeShip: true, img: package3Pack.url, alt: "3 bottles of D-Mannose" },
+  { name: "6 Bottles", sub: "360 Day Supply", total: 119.99, compare: 179.94, save: "Save 33%", tag: "Best Value", freeShip: true, img: package6Pack.url, alt: "6 bottles of D-Mannose" },
 ];
 
 const bullets = [
@@ -322,7 +322,7 @@ export default function PdpV4() {
             <p className="mt-8 text-[18px] font-semibold">Choose your package and get:</p>
             <ul className="mt-4 pl-6 list-disc space-y-2 text-[18px] leading-7">
               <li>Pure D-Mannose for bladder and urinary tract support</li>
-              <li>Bundle savings on Buy 3 and Buy 6</li>
+              <li>Bundle savings on 3 and 6 bottles</li>
               <li>Free shipping on 3 or more bottles</li>
               <li>A 180-day money-back guarantee</li>
             </ul>
