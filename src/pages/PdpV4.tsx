@@ -5,6 +5,8 @@ import logo from "@/assets/logo.png";
 import lifestylePhoto from "@/assets/women-holding-bottle.png.asset.json";
 import paymentIcons from "@/assets/payment-icons.webp.asset.json";
 import packageBottle from "@/assets/hln-dmannose-bottle-60caps.png.asset.json";
+import package3Pack from "@/assets/hln-dmannose-3-pack.png.asset.json";
+import package6Pack from "@/assets/hln-dmannose-6-pack.png.asset.json";
 import { Button } from "@/components/ui/button";
 import ComparisonAlternate from "@/components/ComparisonAlternate";
 
@@ -27,9 +29,9 @@ const images = [
 ];
 
 const packages = [
-  { name: "Buy 1", sub: "60 Day Supply", total: 29.99, compare: 39.99, save: "", tag: "", freeShip: false },
-  { name: "Buy 3", sub: "180 Day Supply", total: 69.99, compare: 89.97, save: "Save 22%", tag: "Most Popular", freeShip: true },
-  { name: "Buy 6", sub: "360 Day Supply", total: 119.99, compare: 179.94, save: "Save 33%", tag: "Best Value", freeShip: true },
+  { name: "Buy 1", sub: "60 Day Supply", total: 29.99, compare: 39.99, save: "", tag: "", freeShip: false, img: packageBottle.url, alt: "1 bottle of D-Mannose" },
+  { name: "Buy 3", sub: "180 Day Supply", total: 69.99, compare: 89.97, save: "Save 22%", tag: "Most Popular", freeShip: true, img: package3Pack.url, alt: "3 bottles of D-Mannose" },
+  { name: "Buy 6", sub: "360 Day Supply", total: 119.99, compare: 179.94, save: "Save 33%", tag: "Best Value", freeShip: true, img: package6Pack.url, alt: "6 bottles of D-Mannose" },
 ];
 
 const bullets = [
@@ -192,8 +194,8 @@ export default function PdpV4() {
                   style={{ background: on ? C.blush : "#fff", border: `1px solid ${on ? C.coral : C.line}` }}>
                   {x.tag && <span className="absolute -top-3 right-4 whitespace-nowrap text-sm font-semibold px-4 py-0.5 rounded-full"
                     style={x.tag === "Most Popular" ? { background: C.coral, color: "#fff", border: `1px solid ${C.coral}` } : { background: C.blush, color: C.coral, border: `1px solid ${C.coral}` }}>{x.tag}</span>}
-                  <span className="w-14 h-14 rounded-lg flex-shrink-0 flex items-center justify-center overflow-hidden" style={{ background: "#fff" }}>
-                    <img src={packageBottle.url} alt="" className="w-full h-full object-contain" />
+                  <span className="w-16 h-16 sm:w-20 sm:h-20 rounded-lg flex-shrink-0 flex items-center justify-center overflow-hidden" style={{ background: "#fff" }}>
+                    <img src={x.img} alt={x.alt} width={80} height={80} className="w-full h-full object-contain" />
                   </span>
                   <span className="flex-1 min-w-0">
                     <span className="block" style={{ color: C.dark, fontWeight: 600, fontSize: 18 }}>{x.name}</span>
