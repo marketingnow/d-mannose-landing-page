@@ -118,6 +118,7 @@ export default function PdpV3() {
       </header>
 
       {/* 3 Buy box */}
+      <div className="bg-card">
       <section className="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 py-8 md:py-12 grid lg:grid-cols-[minmax(0,1.08fr)_minmax(0,1fr)] gap-8 md:gap-12 lg:gap-16 items-start">
         <div className="min-w-0 lg:sticky lg:top-24 lg:self-start">
           <div>
@@ -208,6 +209,7 @@ export default function PdpV3() {
         </div>
       </section>
 
+      </div>
       {/* 4 Press */}
       <div style={{ background: C.coral, width: "100%", padding: "24px 40px", minHeight: 72 }}>
         <div style={{ maxWidth: 1200, margin: "0 auto", display: "flex", alignItems: "center", flexWrap: "nowrap", justifyContent: "space-between" }}>
