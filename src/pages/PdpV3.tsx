@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
 import pouch from "@/assets/urirose-dmannose-pouch-cutout-v2.webp.asset.json";
 import mainImage from "@/assets/urirose-dmannose-main-original.webp.asset.json";
+import ComparisonAlternate from "@/components/ComparisonAlternate";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "hsl(var(--product-body))", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'STIX Two Text', Georgia, serif";
@@ -84,9 +85,9 @@ function CoralBtn({ children, className = "" }: { children: React.ReactNode; cla
 
 function Benefit({ b, align }: { b: { i: string; t: string; d: string }; align: "left" | "right" }) {
   return (
-    <div className={`flex items-start gap-3 ${align === "left" ? "md:flex-row-reverse md:text-right" : ""}`}>
-      <div className="w-14 h-14 rounded-full flex items-center justify-center flex-shrink-0 text-2xl" style={{ background: "#fff", border: `1px solid ${C.coral}` }}>{b.i}</div>
-      <div><div style={{ color: C.dark, fontWeight: 700, fontSize: 19 }}>{b.t}</div><p className="text-base leading-7 mt-1">{b.d}</p></div>
+    <div className="bg-white rounded-xl p-6 text-left" style={{ border: `1px solid ${C.line}` }} data-align={align}>
+      <div style={{ color: C.dark, fontWeight: 600, fontSize: 20, letterSpacing: "-0.01em" }}>{b.t}</div>
+      <p className="text-[17px] leading-7 mt-2">{b.d}</p>
     </div>
   );
 }
@@ -158,7 +159,7 @@ export default function PdpV3() {
             <span className="line-through" style={{ color: C.muted }}>${p.compare.toFixed(2)}</span>
           </div>
           <p className="text-base mt-4 mb-2" style={{ color: C.dark, fontWeight: 600 }}>Quantity:</p>
-          <div className="flex flex-col gap-3">
+          <div id="packages" className="scroll-mt-24 flex flex-col gap-3">
             {packages.map((x, i) => {
               const bottles = Number(x.name.replace(/\D/g, "")) || 1;
               const perBottle = x.total / bottles;
@@ -230,12 +231,12 @@ export default function PdpV3() {
       <section id="benefits" style={{ background: C.blush }} className="py-16 md:py-24">
         <div className="max-w-[1150px] mx-auto px-5 md:px-10">
           <H2>The natural way to keep your bladder<br className="hidden md:block" /> clean, calm and protected.</H2>
-          <div className="mt-12 grid md:grid-cols-[1fr_auto_1fr] gap-10 items-center">
-            <div className="space-y-10 order-2 md:order-1">{benefitsL.map((b) => <Benefit key={b.t} b={b} align="left" />)}</div>
-            <div className="order-1 md:order-2 mx-auto w-64 h-64 md:w-80 md:h-80 rounded-full flex items-center justify-center" style={{ background: "#F3D9D5" }}>
-              <img src={BOTTLE} alt="UriRose D-Mannose Powder pouch" className="w-4/5 h-4/5 object-contain" style={{ filter: "drop-shadow(0 14px 22px rgba(61,31,45,0.18))" }} />
+          <div className="mt-12 grid md:grid-cols-[1fr_auto_1fr] gap-10 md:gap-14 items-center">
+            <div className="space-y-5 order-2 md:order-1">{benefitsL.map((b) => <Benefit key={b.t} b={b} align="left" />)}</div>
+            <div className="order-1 md:order-2 mx-auto w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden flex items-center justify-center bg-white" style={{ border: `1px solid ${C.line}`, boxShadow: "0 14px 30px rgba(61,31,45,0.10)" }}>
+              <img src={BOTTLE} alt="UriRose D-Mannose Powder pouch" className="w-full h-full object-contain p-5" />
             </div>
-            <div className="space-y-10 order-3">{benefitsR.map((b) => <Benefit key={b.t} b={b} align="right" />)}</div>
+            <div className="space-y-5 order-3">{benefitsR.map((b) => <Benefit key={b.t} b={b} align="right" />)}</div>
           </div>
         </div>
       </section>
@@ -260,21 +261,7 @@ export default function PdpV3() {
       </section>
 
       {/* 8 Comparison */}
-      <section id="compare" className="py-16 md:py-24">
-        <div className="max-w-[920px] mx-auto px-5">
-          <H2>UriRose vs. Others</H2>
-          <div className="mt-10 grid grid-cols-[1fr_150px_130px] items-stretch">
-            <div /><div className="text-center pb-4 text-xl font-semibold" style={{ color: C.coral }}>UriRose</div><div className="text-center pb-4 text-xl">Others</div>
-            {compare.map((r, i) => (
-              <div key={r} className="contents">
-                <div className="py-5 text-lg" style={{ borderTop: `1px solid ${C.line}`, color: C.dark }}>{r}</div>
-                <div className="flex items-center justify-center text-xl font-bold" style={{ background: C.coral, color: "#fff", borderRadius: i === 0 ? "12px 12px 0 0" : i === compare.length - 1 ? "0 0 12px 12px" : 0 }}>✓</div>
-                <div className="flex items-center justify-center text-xl" style={{ borderTop: `1px solid ${C.line}`, color: C.muted }}>✕</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <ComparisonAlternate features={compare} />
 
       <Wave from={C.off} to={C.blush} flip />
       {/* 9 FAQ */}
