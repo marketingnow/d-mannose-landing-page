@@ -25,8 +25,8 @@ const images = [
 
 const packages = [
   { name: "Buy 1", sub: "100 Servings", total: 49.00, compare: 59.99, save: "", tag: "", freeShip: false },
-  { name: "Buy 3", sub: "300 Servings", total: 89.00, compare: 119.97, save: "Save 26%", tag: "Most Popular", freeShip: true },
-  { name: "Buy 6", sub: "600 Servings", total: 119.00, compare: 179.94, save: "Save 34%", tag: "Best Seller", freeShip: true },
+  { name: "Buy 2 + Free Gift", sub: "200 Servings", total: 89.00, compare: 119.97, save: "Save 26%", tag: "Most Popular", freeShip: true },
+  { name: "Buy 3 + Free Gift", sub: "300 Servings", total: 119.00, compare: 179.94, save: "Save 34%", tag: "Best Seller", freeShip: true },
 ];
 
 const bullets = [
