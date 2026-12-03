@@ -108,7 +108,7 @@ export default function PdpV3() {
 
       {/* 2 Header */}
       <header className="sticky top-0 z-40 backdrop-blur" style={{ background: "rgba(250,248,246,.92)", borderBottom: `1px solid ${C.line}` }}>
-        <div className="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 h-20 flex items-center justify-between">
+        <div className="max-w-[1500px] mx-auto px-4 md:px-8 lg:px-10 h-20 flex items-center justify-between">
           <Link to="/"><img src={uriRoseLogo.url} alt="UriRose" className="h-10 md:h-12 w-auto" /></Link>
           <nav className="hidden md:flex gap-8 text-base" style={{ color: C.dark }}>
             <a href="#benefits">Benefits</a><a href="#reviews">Reviews</a><a href="#compare">Compare</a><a href="#faq">FAQ</a>
@@ -119,10 +119,10 @@ export default function PdpV3() {
 
       {/* 3 Buy box */}
       <div className="bg-card">
-      <section className="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-16 py-8 md:py-12 grid lg:grid-cols-[minmax(0,1.08fr)_minmax(0,1fr)] gap-8 md:gap-12 lg:gap-16 items-start">
+      <section className="max-w-[1500px] mx-auto px-4 md:px-8 lg:px-10 py-8 md:py-12 grid lg:grid-cols-2 gap-8 lg:gap-10 items-start">
         <div className="min-w-0 lg:sticky lg:top-24 lg:self-start">
           <div>
-          <div className="relative aspect-square rounded-xl overflow-hidden flex items-center justify-center" style={{ background: C.blush }}>
+          <div className="relative aspect-square overflow-hidden flex items-center justify-center bg-card">
             {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain" />
               : <span style={{ color: C.coral, fontSize: 14 }}>IMAGE: {images[img].label}</span>}
             {(["‹", "›"] as const).map((a, k) => (
