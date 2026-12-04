@@ -101,11 +101,6 @@ export default function PdpV3() {
 
   return (
     <div style={{ background: C.off, color: C.text, fontFamily: "'Satoshi', 'Plus Jakarta Sans', sans-serif", fontSize: 17 }}>
-      {/* 1 Announcement */}
-      <div className="text-center text-sm py-2 tracking-[.15em] uppercase font-semibold" style={{ background: C.dark, color: "#fff" }}>
-        Free shipping on 3+ bottles · 180-Day Money-Back Guarantee
-      </div>
-
       {/* 2 Header */}
       <header className="sticky top-0 z-40 backdrop-blur" style={{ background: "rgba(250,248,246,.92)", borderBottom: `1px solid ${C.line}` }}>
         <div className="max-w-[1500px] mx-auto px-4 md:px-8 lg:px-10 h-20 flex items-center justify-between">
