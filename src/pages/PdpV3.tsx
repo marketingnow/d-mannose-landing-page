@@ -278,7 +278,7 @@ export default function PdpV3() {
               <li>A 180-day money-back guarantee</li>
             </ul>
             <Button
-              className="mt-6 w-full h-auto min-h-14 py-4 px-4 text-[clamp(13px,4cqi,18px)] font-semibold rounded-full whitespace-nowrap"
+              className="mt-6 w-full h-auto min-h-14 py-4 px-4 text-[clamp(13px,4cqi,18px)] font-semibold rounded-[6px] leading-[1.85] tracking-normal whitespace-nowrap"
               onClick={() => document.getElementById("packages")?.scrollIntoView({
                 behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
                 block: "start",
