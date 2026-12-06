@@ -10,3 +10,4 @@
 - The powder benefits variation is an isolated component with scoped theme and fonts so experimental styling does not change existing sections; its #deal link targets the existing package selector.
 - Trial powder benefit layouts live in one component chosen by a layout prop with one scoped theme, so rejected options can be removed without touching other sections.
 - V3's selected centered editorial benefits section owns the Benefits navigation target and uses shared grid rows around a page-supplied photo so opposing benefits align and its image can change independently.
+- V3's single-ingredient showcase is isolated above Benefits and uses an ingredient-only photograph so product photos and other page versions remain unchanged.

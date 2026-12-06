@@ -9,6 +9,7 @@ import paymentIcons from "@/assets/payment-icons.webp.asset.json";
 import kitchenLifestyle from "@/assets/urirose-kitchen-lifestyle.png.asset.json";
 import ComparisonAlternate from "@/components/ComparisonAlternate";
 import PowderBenefitsLayouts from "@/components/PowderBenefitsLayouts";
+import PowderIngredientSection from "@/components/PowderIngredientSection";
 import { Button } from "@/components/ui/button";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "hsl(var(--product-body))", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
@@ -220,6 +221,7 @@ export default function PdpV3() {
       </div>
 
       {/* 5 Benefits */}
+      <PowderIngredientSection />
       <PowderBenefitsLayouts layout="editorial-center" pouchUrl={pouch.url} photoUrl={mainPhoto.url} />
 
       <Wave from={C.blush} to={C.off} />

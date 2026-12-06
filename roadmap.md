@@ -19,3 +19,4 @@
 - [x] Add a centered editorial option with aligned left/right benefits and a one-line heading without removing existing versions.
 - [x] Keep only the selected centered editorial benefits section on v3, remove option labels, and preserve Benefits navigation.
 - [ ] Replace the centered editorial photo when the user supplies their chosen image.
+- [x] Add a reference-inspired single-ingredient D-Mannose showcase above v3's centered benefits, using the existing burgundy and blush palette.
