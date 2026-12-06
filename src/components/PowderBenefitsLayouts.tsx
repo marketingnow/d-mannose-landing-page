@@ -40,7 +40,7 @@ function Shop({ centered, choosePackage }: { centered?: boolean; choosePackage?:
           target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start" });
         }}>{choosePackage ? "CHOOSE YOUR PACKAGE" : "Shop D-Mannose Powder"}</a>
       </Button>
-      <p className="text-sm text-muted-foreground">From $49 CAD · Free shipping on 2+ pouches</p>
+      <p className="text-sm text-muted-foreground">From $49 CAD · Free shipping*</p>
     </div>
   );
 }
