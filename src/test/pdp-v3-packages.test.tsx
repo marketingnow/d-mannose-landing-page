@@ -14,5 +14,5 @@ it.each([
   const bundle = screen.getByRole("button", { name });
   expect(within(bundle).getByText(`${servings} Servings · $${perPouch} / pouch`)).toBeInTheDocument();
   fireEvent.click(bundle);
-  expect(screen.getAllByRole("button", { name: `ADD TO CART · $${total}` })).toHaveLength(2);
+  expect(screen.getByRole("button", { name: `ADD TO CART · $${total}` })).toBeInTheDocument();
 });

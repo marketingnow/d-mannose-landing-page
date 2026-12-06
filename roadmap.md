@@ -8,3 +8,4 @@
 - [x] Widen the v4 chart slightly, reduce the pouch size, and strengthen the dividing lines.
 - [x] Add a contrasting chart background and raise the outlined burgundy column above the surrounding rows.
 - [x] Add a second reference-style comparison section below the existing v4 chart without replacing it.
+- [x] Match v3's bottom offer to v4's white split layout, retaining powder offers and pouch imagery, with a CTA back to packages.
