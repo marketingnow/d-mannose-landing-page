@@ -171,7 +171,7 @@ export default function PdpV3() {
                   </span>
                   <span className="flex-1 min-w-0">
                     <span className="block text-foreground font-semibold text-[18px] leading-snug">{x.name}</span>
-                    <span className="block text-[17px] leading-snug mt-2 text-foreground">You save ${savings}</span>
+                    <span className="block text-sm leading-snug mt-2 text-muted-foreground">You save ${savings}</span>
                   </span>
                   <span className="text-right shrink-0 leading-tight">
                     <span className="block text-primary font-semibold text-[20px]" style={{ fontFamily: serif }}>${x.total.toFixed(2)}</span>
