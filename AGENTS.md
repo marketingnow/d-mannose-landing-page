@@ -8,3 +8,4 @@
 - Powder bundle thumbnails composite the supplied photograph without generative label edits, preserving the product's appearance.
 - PDP v3 loads its reference variable fonts through a head stylesheet link while mounted so unavailable static font requests do not silently substitute heading fonts.
 - The powder benefits variation is an isolated component with scoped theme and fonts so experimental styling does not change existing sections; its #deal link targets the existing package selector.
+- Trial powder benefit layouts live in one component chosen by a layout prop with one scoped theme, so rejected options can be removed without touching other sections.

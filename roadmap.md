@@ -15,3 +15,4 @@
 - [x] Match v3 typography to v4 and simplify selector cards to dollar savings, total prices and comparison prices.
 - [x] Polish v3's rating and title, arrange benefits in two columns, and highlight gift and shipping perks while retaining the price bar.
 - [x] Add the uploaded six-card benefits variation below the existing v3 benefits, preserving the original, and verify its mobile layout and shopping link.
+- [x] Add three static benefits layout options (split, bento, center) below the v3 benefits variation for comparison.

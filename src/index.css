@@ -199,6 +199,27 @@ All colors MUST be HSL.
     .powder-benefits-card:hover { transform: none; }
   }
 
+  .powder-benefits-options {
+    --primary: 353.5 51.6% 42.2%;
+    --primary-foreground: 0 0% 100%;
+    --ring: 353.5 51.6% 42.2%;
+    --foreground: var(--product-body);
+    --card: 0 0% 100%;
+    --card-foreground: var(--product-body);
+    --muted-foreground: 26 7% 30%;
+    --border: 30 15% 86%;
+    --surface-alt: 9 62% 96%;
+    font-family: 'Satoshi', sans-serif;
+    letter-spacing: 0;
+  }
+
+  .powder-benefits-options h2,
+  .powder-benefits-options h3,
+  .powder-benefits-display {
+    font-family: 'Clash Grotesk', 'Satoshi', sans-serif;
+    letter-spacing: 0;
+  }
+
   .pdp-v4-comparison {
     --primary: 353.5 51.6% 42.2%;
     --ring: 353.5 51.6% 28%;
