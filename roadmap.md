@@ -16,3 +16,5 @@
 - [x] Polish v3's rating and title, arrange benefits in two columns, and highlight gift and shipping perks while retaining the price bar.
 - [x] Add the uploaded six-card benefits variation below the existing v3 benefits, preserving the original, and verify its mobile layout and shopping link.
 - [x] Add three static benefits layout options (split, bento, center) below the v3 benefits variation for comparison.
+- [x] Add a centered editorial option with aligned left/right benefits and a one-line heading without removing existing versions.
+- [ ] Replace the centered editorial photo when the user supplies their chosen image.

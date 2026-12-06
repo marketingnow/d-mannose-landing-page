@@ -257,6 +257,7 @@ export default function PdpV3() {
 
       <PowderBenefitsVariation pouchUrl={pouch.url} />
       {(["split", "bento", "center"] as const).map((layout) => <PowderBenefitsLayouts key={layout} layout={layout} pouchUrl={pouch.url} photoUrl={mainPhoto.url} />)}
+      <PowderBenefitsLayouts layout="editorial-center" pouchUrl={pouch.url} photoUrl={mainPhoto.url} />
 
       <Wave from={C.blush} to={C.off} />
       {/* 6 Reviews */}

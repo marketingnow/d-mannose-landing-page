@@ -2,7 +2,7 @@ import { CalendarCheck, GlassWater, Heart, Leaf, MapPin, ShieldCheck, type Lucid
 import { Button } from "@/components/ui/button";
 
 type Benefit = { icon: LucideIcon; title: string; text: string };
-type Layout = "split" | "bento" | "center";
+type Layout = "split" | "bento" | "center" | "editorial-center";
 
 const benefits: Benefit[] = [
   { icon: Leaf, title: "Pure & Simple", text: "2,000 mg of pure D-mannose per scoop. Nothing else added." },
@@ -13,7 +13,7 @@ const benefits: Benefit[] = [
   { icon: ShieldCheck, title: "180-Day Guarantee", text: "Not happy? Get your money back, no questions asked." },
 ];
 
-const names: Record<Layout, string> = { split: "Option 1 · Split Editorial", bento: "Option 2 · Bento Cards", center: "Option 3 · Static Center" };
+const names: Record<Layout, string> = { split: "Option 1 · Split Editorial", bento: "Option 2 · Bento Cards", center: "Option 3 · Static Center", "editorial-center": "Option 1 · Centered Editorial" };
 const pouchAlt = "UriRose D-Mannose Powder pouch";
 
 function OptionLabel({ layout }: { layout: Layout }) {
@@ -75,6 +75,37 @@ function BentoCard({ benefit: { icon: Icon, title, text }, wide }: { benefit: Be
       <h3 className="mt-4 text-[18px] leading-snug font-semibold lg:text-[20px]">{title}</h3>
       <p className="mt-2 text-[16px] leading-relaxed text-muted-foreground">{text}</p>
     </article>
+  );
+}
+
+function EditorialCenter({ id, photoUrl }: { id: string; photoUrl: string }) {
+  return (
+    <>
+      <header className="text-center">
+        <p className="text-sm font-semibold uppercase text-primary">Why women choose it</p>
+        <h2 id={id} className="mt-3 whitespace-nowrap text-[12px] min-[375px]:text-[14px] sm:text-[24px] lg:text-[32px] xl:text-[40px] leading-tight font-medium">Simple Daily Support, One Scoop at a Time</h2>
+      </header>
+      <div className="mt-10 grid grid-cols-2 gap-x-6 lg:mt-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)_minmax(0,1fr)] lg:grid-rows-3 lg:gap-x-8">
+        <div className="col-span-2 mb-4 lg:col-span-1 lg:col-start-2 lg:row-start-1 lg:row-span-3 lg:mb-0 lg:self-center">
+          <img src={photoUrl} alt="UriRose D-Mannose Powder with cranberries" loading="lazy" className="mx-auto block aspect-square w-full max-w-[480px] rounded-lg object-contain" />
+        </div>
+        {benefits.slice(0, 3).map(({ title, text }, index) => (
+          <article key={title} className={`min-w-0 border-b border-border py-5 lg:col-start-1 ${index === 0 ? "lg:row-start-1" : index === 1 ? "lg:row-start-2" : "lg:row-start-3"}`}>
+            <p aria-hidden className="powder-benefits-display text-sm font-semibold text-primary">{String(index + 1).padStart(2, "0")}</p>
+            <h3 className="mt-2 text-[19px] leading-snug font-semibold lg:text-[21px]">{title}</h3>
+            <p className="mt-2 text-[16px] leading-relaxed text-muted-foreground lg:text-[17px]">{text}</p>
+          </article>
+        ))}
+        {benefits.slice(3).map(({ title, text }, index) => (
+          <article key={title} className={`min-w-0 border-b border-border py-5 lg:col-start-3 ${index === 0 ? "lg:row-start-1" : index === 1 ? "lg:row-start-2" : "lg:row-start-3"}`}>
+            <p aria-hidden className="powder-benefits-display text-sm font-semibold text-primary">{String(index + 4).padStart(2, "0")}</p>
+            <h3 className="mt-2 text-[19px] leading-snug font-semibold lg:text-[21px]">{title}</h3>
+            <p className="mt-2 text-[16px] leading-relaxed text-muted-foreground lg:text-[17px]">{text}</p>
+          </article>
+        ))}
+      </div>
+      <Shop centered />
+    </>
   );
 }
 
@@ -141,6 +172,7 @@ export default function PowderBenefitsLayouts({ layout, pouchUrl, photoUrl }: { 
       <div className="mx-auto max-w-[1300px] px-6 md:px-10">
         <OptionLabel layout={layout} />
         {layout === "split" && <Split id={id} photoUrl={photoUrl} />}
+        {layout === "editorial-center" && <EditorialCenter id={id} photoUrl={photoUrl} />}
         {layout === "bento" && <Bento id={id} pouchUrl={pouchUrl} />}
         {layout === "center" && <Center id={id} pouchUrl={pouchUrl} />}
       </div>

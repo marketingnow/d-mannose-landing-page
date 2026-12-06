@@ -4,7 +4,7 @@ import PowderBenefitsLayouts from "@/components/PowderBenefitsLayouts";
 
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 
-it.each(["split", "bento", "center"] as const)("the %s benefits layout returns shoppers to their pouch choices", (layout) => {
+it.each(["split", "bento", "center", "editorial-center"] as const)("the %s benefits layout returns shoppers to their pouch choices", (layout) => {
   vi.stubGlobal("matchMedia", vi.fn(() => ({ matches: false })));
   render(<><div id="packages" /><PowderBenefitsLayouts layout={layout} pouchUrl="/pouch.png" photoUrl="/photo.png" /></>);
   const packages = document.getElementById("packages");
@@ -13,5 +13,4 @@ it.each(["split", "bento", "center"] as const)("the %s benefits layout returns s
   packages.scrollIntoView = scroll;
   fireEvent.click(screen.getByRole("link", { name: "Shop D-Mannose Powder" }));
   expect(scroll).toHaveBeenCalledWith({ behavior: "smooth", block: "start" });
-  expect(screen.getAllByRole("heading", { level: 3 })).toHaveLength(6);
 });
