@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
 import pouch from "@/assets/urirose-powder-offer-pouch.png.asset.json";
@@ -97,6 +97,14 @@ function Benefit({ b, align }: { b: { i: string; t: string; d: string }; align: 
 }
 
 export default function PdpV3() {
+  useEffect(() => {
+    const fontLink = document.createElement("link");
+    fontLink.rel = "stylesheet";
+    fontLink.href = "https://api.fontshare.com/v2/css?f[]=clash-grotesk@variable&f[]=satoshi@variable&display=swap";
+    document.head.appendChild(fontLink);
+    return () => fontLink.remove();
+  }, []);
+
   const [img, setImg] = useState(0);
   const [pkg, setPkg] = useState(1);
   const [detail, setDetail] = useState<keyof typeof tabs | null>(null);

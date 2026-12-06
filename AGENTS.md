@@ -6,3 +6,4 @@
 - PDP v3's bottom promotional CTA scrolls to its existing package selector with reduced-motion support rather than starting checkout, so shoppers choose their powder bundle first.
 - Powder selectors keep numeric quantities separate from labels and calculate dollar savings from the offer's total and comparison price.
 - Powder bundle thumbnails composite the supplied photograph without generative label edits, preserving the product's appearance.
+- PDP v3 loads its reference variable fonts through a head stylesheet link while mounted so unavailable static font requests do not silently substitute heading fonts.
