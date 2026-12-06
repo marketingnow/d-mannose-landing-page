@@ -93,7 +93,7 @@ function Bento({ id, pouchUrl }: { id: string; pouchUrl: string }) {
           </div>
         </article>
         <div className="col-span-2 flex items-center justify-center rounded-2xl border border-border bg-card p-6 lg:col-span-1 lg:row-span-2 lg:p-3">
-          <img src={pouchUrl} alt={pouchAlt} loading="lazy" className="block h-64 w-full object-contain lg:h-[400px] lg:object-cover" />
+          <img src={pouchUrl} alt={pouchAlt} loading="lazy" className="block h-64 w-full object-contain lg:h-[350px] lg:object-cover" />
         </div>
         <BentoCard benefit={women} />
         <BentoCard benefit={routine} />
