@@ -141,9 +141,9 @@ export default function PdpV3() {
           </div>
           <div className="flex gap-3 mt-4 overflow-x-auto">
             {images.map((im, i) => (
-              <button key={i} onClick={() => setImg(i)} className="shrink-0 w-20 h-20 md:w-24 md:h-24 rounded-lg overflow-hidden flex items-center justify-center text-xs p-1"
+              <button key={i} onClick={() => setImg(i)} className="shrink-0 w-20 h-20 md:w-24 md:h-24 rounded-lg overflow-hidden flex items-center justify-center text-xs p-0"
                 style={{ background: C.blush, border: `2px solid ${i === img ? C.coral : "transparent"}`, color: C.coral }}>
-                {im.src ? <img src={im.src} alt={im.label} className="w-full h-full object-contain" /> : im.label}
+                {im.src ? <img src={im.src} alt={im.label} className="w-full h-full object-cover" /> : im.label}
               </button>
             ))}
           </div>
