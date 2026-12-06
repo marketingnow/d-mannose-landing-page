@@ -196,12 +196,12 @@ export default function PdpV3() {
           <div id="details" className="mt-6 space-y-3">
             {(Object.keys(tabs) as (keyof typeof tabs)[]).map((t) => (
               <div key={t} className="rounded-lg bg-card border border-border">
-                <Button variant="ghost" aria-expanded={detail === t} aria-controls={`powder-detail-${t.replaceAll(" ", "-")}`}
+                <Button variant="ghost" aria-expanded={detail === t} aria-controls={`powder-detail-${t.replace(/ /g, "-")}`}
                   onClick={() => setDetail(detail === t ? null : t)}
                   className="w-full h-auto justify-between px-5 py-4 text-left text-[17px] font-semibold text-card-foreground whitespace-normal hover:bg-card hover:text-card-foreground">
                   {t}<span aria-hidden className="text-[20px]">{detail === t ? "−" : "+"}</span>
                 </Button>
-                {detail === t && <ul id={`powder-detail-${t.replaceAll(" ", "-")}`} className="px-5 pb-4 space-y-1.5 text-[15px] leading-7 text-foreground">
+                {detail === t && <ul id={`powder-detail-${t.replace(/ /g, "-")}`} className="px-5 pb-4 space-y-1.5 text-[15px] leading-7 text-foreground">
                   {tabs[t].map((line) => <li key={line}>{line}</li>)}
                 </ul>}
               </div>
