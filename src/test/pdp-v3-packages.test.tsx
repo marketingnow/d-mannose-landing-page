@@ -12,7 +12,17 @@ it.each([
 ])("calculates the correct pouch quantity and price for $servings servings", ({ name, servings, perPouch, total }) => {
   render(<MemoryRouter><PdpV3 /></MemoryRouter>);
   const bundle = screen.getByRole("button", { name });
-  expect(within(bundle).getByText(`${servings} Servings · $${perPouch} / pouch`)).toBeInTheDocument();
+  expect(within(bundle).getByText(`${servings} Servings`)).toBeInTheDocument();
+  expect(within(bundle).getByText(new RegExp(`^\\$${perPouch.replace(".", "\\.")} / pouch`))).toBeInTheDocument();
   fireEvent.click(bundle);
   expect(screen.getByRole("button", { name: `ADD TO CART · $${total}` })).toBeInTheDocument();
+});
+
+it.each([
+  { name: /^Buy 1\b/, shipping: "$49.00 / pouch + shipping" },
+  { name: /^Buy 2 \+ Free Gift\b/, shipping: "$44.50 / pouch + Free Shipping" },
+  { name: /^Buy 3 \+ Free Gift\b/, shipping: "$39.67 / pouch + Free Shipping" },
+])("preserves shipping eligibility for $name", ({ name, shipping }) => {
+  render(<MemoryRouter><PdpV3 /></MemoryRouter>);
+  expect(within(screen.getByRole("button", { name })).getByText(shipping)).toBeInTheDocument();
 });

@@ -2,6 +2,9 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
 import pouch from "@/assets/urirose-powder-offer-pouch.png.asset.json";
+import pouch2Pack from "@/assets/urirose-2-pouches.png.asset.json";
+import pouch3Pack from "@/assets/urirose-3-pouches.png.asset.json";
+import paymentIcons from "@/assets/payment-icons.webp.asset.json";
 import kitchenLifestyle from "@/assets/urirose-kitchen-lifestyle.png.asset.json";
 import ComparisonAlternate from "@/components/ComparisonAlternate";
 import { Button } from "@/components/ui/button";
@@ -25,9 +28,9 @@ const images = [
 ];
 
 const packages = [
-  { name: "Buy 1", sub: "100 Servings", total: 49.00, compare: 59.99, save: "", tag: "", freeShip: false },
-  { name: "Buy 2 + Free Gift", sub: "200 Servings", total: 89.00, compare: 119.97, save: "Save 26%", tag: "Most Popular", freeShip: true },
-  { name: "Buy 3 + Free Gift", sub: "300 Servings", total: 119.00, compare: 179.94, save: "Save 34%", tag: "Best Seller", freeShip: true },
+  { name: "Buy 1", count: 1, total: 49.00, compare: 59.99, tag: "", freeShip: false, image: pouch.url },
+  { name: "Buy 2 + Free Gift", count: 2, total: 89.00, compare: 119.97, tag: "Most Popular", freeShip: true, image: pouch2Pack.url },
+  { name: "Buy 3 + Free Gift", count: 3, total: 119.00, compare: 179.94, tag: "Best Seller", freeShip: true, image: pouch3Pack.url },
 ];
 
 const bullets = [
@@ -144,57 +147,52 @@ export default function PdpV3() {
           </div>
         </div>
 
-        <div className="min-w-0">
+        <div className="pdp-v3-purchase min-w-0">
           <a href="#reviews" className="flex items-center gap-2 text-base"><Stars /><span>4.9/5 (2,847 Reviews)</span></a>
           <h1 className="mt-2 whitespace-nowrap text-[20px] min-[375px]:text-[22px] sm:text-[30px] xl:text-[34px]" style={{ fontFamily: serif, color: C.dark, lineHeight: 1.1, fontWeight: 800, letterSpacing: 0 }}>D-Mannose Powder 2,000mg</h1>
           <p className="mt-1" style={{ fontFamily: serif, fontWeight: 600, fontSize: 22, color: C.coral }}>Pure Bladder & Urinary Tract Support</p>
           <ul className="mt-4 space-y-2 text-lg">
             {bullets.map((b) => <li key={b} className="flex gap-2"><span style={{ color: C.coral }}>✓</span>{b}</li>)}
           </ul>
-          <div className="mt-5 flex items-baseline gap-3">
-            <span style={{ fontFamily: serif, fontSize: 40, color: C.dark, fontWeight: 800 }}>${p.total.toFixed(2)}</span>
-            <span className="line-through" style={{ color: C.muted }}>${p.compare.toFixed(2)}</span>
+          <div className="mt-6 py-5 flex items-baseline gap-3 border-y border-border">
+            <span className="text-[22px] text-primary font-semibold" style={{ fontFamily: serif }}>${p.total.toFixed(2)}</span>
+            <span className="line-through text-sm text-muted-foreground">${p.compare.toFixed(2)}</span>
           </div>
-          <p className="text-base mt-4 mb-2" style={{ color: C.dark, fontWeight: 600 }}>Quantity:</p>
-          <div id="packages" className="scroll-mt-24 flex flex-col gap-3">
+          <div id="packages" aria-label="Pouch packages" className="mt-5 scroll-mt-24 flex flex-col gap-3">
             {packages.map((x, i) => {
-              const bottles = Number(x.name.replace(/\D/g, "")) || 1;
-              const perBottle = x.total / bottles;
+              const perPouch = x.total / x.count;
+              const savings = Math.round((1 - x.total / x.compare) * 100);
               const on = i === pkg;
               return (
-                <button key={x.name} onClick={() => setPkg(i)}
-                  className="w-full text-left rounded-xl px-4 py-4 flex items-center gap-4 transition-colors"
-                  style={{ background: on ? C.blush : "#fff", border: `2px solid ${on ? C.coral : C.line}` }}>
-                  <span aria-hidden className="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0"
-                    style={{ border: `2px solid ${on ? C.coral : "#C9C2BB"}` }}>
-                    {on && <span className="w-2.5 h-2.5 rounded-full" style={{ background: C.coral }} />}
+                <Button key={x.name} variant="ghost" aria-label={x.name} aria-pressed={on} onClick={() => setPkg(i)}
+                  className={`relative w-full h-auto min-h-28 text-left whitespace-normal rounded-lg px-3 sm:px-5 py-4 flex items-center gap-3 sm:gap-4 border hover:bg-[hsl(var(--surface-alt))] hover:text-foreground ${x.tag ? "mt-2" : ""} ${on ? "bg-[hsl(var(--surface-alt))] border-primary" : "bg-card border-border"}`}>
+                  {x.tag && <span className={`absolute -top-3 right-4 whitespace-nowrap text-sm font-semibold px-3 py-0.5 rounded-full border border-primary ${i === 1 ? "bg-primary text-primary-foreground" : "bg-[hsl(var(--surface-alt))] text-primary"}`}>{x.tag}</span>}
+                  <span className="w-16 h-16 sm:w-20 sm:h-20 rounded-lg shrink-0 flex items-center justify-center overflow-hidden bg-card">
+                    <img src={x.image} alt={`${x.count} ${x.count === 1 ? "pouch" : "pouches"} of UriRose D-Mannose Powder`} width={80} height={80} className="w-full h-full object-contain" />
                   </span>
                   <span className="flex-1 min-w-0">
-                    <span className="flex items-center gap-2 flex-wrap">
-                      <span style={{ color: C.dark, fontWeight: 700, fontSize: 18 }}>{x.name}</span>
-                      {x.tag && <span className="text-xs font-semibold uppercase tracking-[.08em] px-2 py-0.5 rounded-full" style={{ background: C.coral, color: "#fff" }}>{x.tag}</span>}
-                    </span>
-                    <span className="block text-sm mt-0.5">{x.sub} · ${perBottle.toFixed(2)} / pouch</span>
-                    {x.freeShip && <span className="block text-sm mt-1" style={{ color: "#2E8B2E", fontWeight: 600 }}>📦 Free shipping</span>}
+                    <span className="block text-foreground font-semibold text-[18px] leading-snug">{x.name}</span>
+                    <span className="block text-[15px] leading-snug mt-1 text-foreground">${perPouch.toFixed(2)} / pouch{x.freeShip ? " + Free Shipping" : " + shipping"}</span>
+                    <span className="block text-sm leading-snug mt-1 text-foreground">{x.count * 100} Servings</span>
                   </span>
-                  <span className="text-right flex-shrink-0">
-                    <span className="block" style={{ fontFamily: serif, fontWeight: 800, fontSize: 22, color: C.dark }}>${x.total.toFixed(2)}</span>
-                    <span className="block text-sm line-through" style={{ color: C.muted }}>${x.compare.toFixed(2)}</span>
-                    {x.save && <span className="inline-block text-xs font-semibold mt-1 px-2 py-0.5 rounded" style={{ background: C.coral, color: "#fff" }}>{x.save}</span>}
+                  <span className="text-right shrink-0 leading-tight">
+                    <span className="block text-primary font-semibold text-[20px]" style={{ fontFamily: serif }}>${x.total.toFixed(2)}</span>
+                    {i > 0 && <span className="block text-xs font-semibold mt-1 text-muted-foreground">Save {savings}%</span>}
                   </span>
-                </button>
+                </Button>
               );
             })}
           </div>
-          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
+          <div className="mt-5 rounded-lg py-2.5 px-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[15px] bg-[hsl(var(--surface-warm))]">
             <span className="inline-flex items-center gap-2" style={{ color: C.coral, fontWeight: 700 }}>
               <span aria-hidden className="w-2 h-2 rounded-full" style={{ background: C.coral }} />
               Only 7 left in stock
             </span>
-            <span className="inline-flex items-center gap-1.5" style={{ color: C.dark, fontWeight: 600 }}>📦 Ships within 2 days</span>
+            <span className="text-foreground font-semibold">Ships within 2 days</span>
           </div>
           <CoralBtn className="w-full mt-3 tracking-wide">ADD TO CART · ${p.total.toFixed(2)}</CoralBtn>
           <p className="text-center text-sm mt-2">🛡️ Try it risk-free for 180 days, love it or get your money back</p>
+          <img src={paymentIcons.url} alt="Accepted payments: American Express, Apple Pay, Diners Club, Discover, Mastercard, Maestro, Shop Pay and Visa" className="mt-4 mx-auto block w-full max-w-[520px] h-auto" width={1026} height={72} />
           <div className="grid grid-cols-3 gap-2 mt-6">
             {(Object.keys(tabs) as (keyof typeof tabs)[]).map((t) => (
               <button key={t} onClick={() => setTab(t)} className="py-2 text-base rounded-md"

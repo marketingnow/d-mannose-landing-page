@@ -87,6 +87,16 @@ All colors MUST be HSL.
     --ring: 353.5 51.6% 42.2%;
   }
 
+  .pdp-v3-purchase {
+    --primary: 353.5 51.6% 42.2%;
+    --ring: 353.5 51.6% 42.2%;
+    --foreground: var(--product-body);
+    --border: 30 15% 89%;
+    --surface-alt: 9 62% 96%;
+    --surface-warm: 33 27% 94%;
+    --muted-foreground: 26 7% 40%;
+  }
+
   .pdp-v4-comparison {
     --primary: 353.5 51.6% 42.2%;
     --ring: 353.5 51.6% 28%;

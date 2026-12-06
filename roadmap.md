@@ -10,3 +10,4 @@
 - [x] Add a second reference-style comparison section below the existing v4 chart without replacing it.
 - [x] Match v3's bottom offer to v4's white split layout, retaining powder offers and pouch imagery, with a CTA back to packages.
 - [x] Use the supplied kitchen photo in v3's bottom offer and the transparent pouch cutout in its other product-image slots.
+- [x] Create two- and three-pouch selector pictures and match v4's purchase styling while preserving powder offers.
