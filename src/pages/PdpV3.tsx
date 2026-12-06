@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
 import pouch from "@/assets/urirose-dmannose-pouch-cutout-v2.webp.asset.json";
 import mainImage from "@/assets/urirose-dmannose-main-original.webp.asset.json";
+import offerPouch from "@/assets/urirose-powder-offer-pouch.png.asset.json";
 import ComparisonAlternate from "@/components/ComparisonAlternate";
 import { Button } from "@/components/ui/button";
 
@@ -303,7 +304,7 @@ export default function PdpV3() {
             >BUY NOW AND SAVE</Button>
           </div>
           <div className="min-w-0 rounded-lg overflow-hidden">
-            <img src={pouch.url} alt="UriRose D-Mannose Powder pouch" className="block w-full h-auto" loading="lazy" />
+            <img src={offerPouch.url} alt="UriRose D-Mannose Powder pouch" className="block w-full h-auto" loading="lazy" />
           </div>
         </div>
       </section>
