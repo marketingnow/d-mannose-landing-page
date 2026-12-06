@@ -148,7 +148,7 @@ export default function PdpV3() {
             ))}
           </div>
           </div>
-          <div className="mt-5 rounded-xl p-5 bg-card border border-[hsl(var(--surface-alt))]">
+          <div className="mt-5 rounded-xl p-5 bg-card border-4 border-[hsl(var(--surface-alt))]">
             <div className="flex justify-between items-center text-[17px]">
               <span style={{ color: C.dark, fontWeight: 600 }}>Michelle T. <span style={{ color: "#2E8B2E", fontWeight: 400 }}>✓ Verified</span></span><Stars />
             </div>
