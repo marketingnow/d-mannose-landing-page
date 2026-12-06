@@ -11,6 +11,6 @@ it.each(["split", "bento", "center", "editorial-center"] as const)("the %s benef
   if (!packages) throw new Error("Missing package selector");
   const scroll = vi.fn();
   packages.scrollIntoView = scroll;
-  fireEvent.click(screen.getByRole("link", { name: "Shop D-Mannose Powder" }));
+  fireEvent.click(screen.getByRole("link", { name: layout === "editorial-center" ? "CHOOSE YOUR PACKAGE" : "Shop D-Mannose Powder" }));
   expect(scroll).toHaveBeenCalledWith({ behavior: "smooth", block: "start" });
 });

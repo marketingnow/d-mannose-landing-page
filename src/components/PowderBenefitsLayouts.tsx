@@ -29,16 +29,16 @@ function Heading({ id, centered }: { id: string; centered?: boolean }) {
   );
 }
 
-function Shop({ centered }: { centered?: boolean }) {
+function Shop({ centered, choosePackage }: { centered?: boolean; choosePackage?: boolean }) {
   return (
     <div className={`flex flex-wrap items-center gap-x-5 gap-y-3 ${centered ? "mt-10 lg:mt-12 flex-col" : "mt-8"}`}>
-      <Button asChild className="h-auto min-h-14 rounded-full px-8 py-4 text-[17px] font-semibold">
+      <Button asChild className={`h-auto min-h-14 px-8 py-4 text-[17px] font-semibold ${choosePackage ? "w-full max-w-[520px] rounded-[6px] leading-[1.85] tracking-wide" : "rounded-full"}`}>
         <a href="#deal" onClick={(event) => {
           const target = document.getElementById("packages");
           if (!target) return;
           event.preventDefault();
           target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start" });
-        }}>Shop D-Mannose Powder</a>
+        }}>{choosePackage ? "CHOOSE YOUR PACKAGE" : "Shop D-Mannose Powder"}</a>
       </Button>
       <p className="text-sm text-muted-foreground">From $49 CAD · Free shipping on 2+ pouches</p>
     </div>
@@ -104,7 +104,7 @@ function EditorialCenter({ id, photoUrl }: { id: string; photoUrl: string }) {
           </article>
         ))}
       </div>
-      <Shop centered />
+      <Shop centered choosePackage />
     </>
   );
 }
