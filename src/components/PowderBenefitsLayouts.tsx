@@ -90,17 +90,17 @@ function EditorialCenter({ id, photoUrl }: { id: string; photoUrl: string }) {
           <img src={photoUrl} alt="UriRose D-Mannose Powder with cranberries" loading="lazy" className="mx-auto block aspect-square w-full max-w-[480px] rounded-lg object-contain" />
         </div>
         {benefits.slice(0, 3).map(({ icon: Icon, title, text }, index) => (
-          <article key={title} className={`min-w-0 border-b border-border py-5 lg:col-start-1 ${index === 0 ? "lg:row-start-1" : index === 1 ? "lg:row-start-2" : "lg:row-start-3"}`}>
+          <article key={title} className={`min-w-0 border-b border-border py-5 text-left lg:col-start-1 ${index === 0 ? "lg:row-start-1" : index === 1 ? "lg:row-start-2" : "lg:row-start-3"}`}>
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-primary text-primary"><Icon size={24} strokeWidth={1.5} aria-hidden /></span>
             <h3 className="mt-2 text-[19px] leading-snug font-semibold lg:text-[21px]">{title}</h3>
-            <p className="mt-2 text-[16px] leading-relaxed text-muted-foreground lg:text-[17px]">{text}</p>
+            <p className="mt-2 text-left text-[16px] leading-relaxed text-foreground lg:text-[17px]">{text}</p>
           </article>
         ))}
         {benefits.slice(3).map(({ icon: Icon, title, text }, index) => (
-          <article key={title} className={`min-w-0 border-b border-border py-5 lg:col-start-3 ${index === 0 ? "lg:row-start-1" : index === 1 ? "lg:row-start-2" : "lg:row-start-3"}`}>
+          <article key={title} className={`min-w-0 border-b border-border py-5 text-left lg:col-start-3 ${index === 0 ? "lg:row-start-1" : index === 1 ? "lg:row-start-2" : "lg:row-start-3"}`}>
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-primary text-primary"><Icon size={24} strokeWidth={1.5} aria-hidden /></span>
             <h3 className="mt-2 text-[19px] leading-snug font-semibold lg:text-[21px]">{title}</h3>
-            <p className="mt-2 text-[16px] leading-relaxed text-muted-foreground lg:text-[17px]">{text}</p>
+            <p className="mt-2 text-left text-[16px] leading-relaxed text-foreground lg:text-[17px]">{text}</p>
           </article>
         ))}
       </div>
