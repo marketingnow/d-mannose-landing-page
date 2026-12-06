@@ -284,23 +284,23 @@ export default function PdpV3() {
       {/* 10 Split promo */}
       <section aria-labelledby="powder-offer-title" className="pdp-v2-offer py-16 md:py-20 px-5 bg-card text-[hsl(var(--product-body))]">
         <div className="max-w-[1100px] mx-auto grid md:grid-cols-2 gap-8 md:gap-12 items-center">
-          <div className="min-w-0 flex flex-col justify-center">
+          <div className="min-w-0 flex flex-col justify-center [container-type:inline-size]">
             <h3 id="powder-offer-title" className="text-center text-primary text-[30px] md:text-[36px] leading-tight font-medium tracking-normal" style={{ fontFamily: "'Clash Grotesk', 'Satoshi', sans-serif" }}>Special Offer On Now!</h3>
             <p className="mt-5 text-center text-[18px] leading-7">Feel like yourself again with UriRose D-Mannose Powder, backed by our 180-day money-back guarantee.</p>
             <p className="mt-8 text-[18px] font-semibold">Choose your package and get:</p>
             <ul className="mt-4 pl-6 list-disc space-y-2 text-[18px] leading-7">
-              <li>Pure D-Mannose powder for bladder and urinary tract support</li>
+              <li className="whitespace-nowrap text-[min(3.5cqi,18px)]">D-Mannose powder for bladder and urinary tract support</li>
               <li>Bundle savings and a free gift on 2 and 3 pouches</li>
               <li>Free shipping on 2 or more pouches</li>
               <li>A 180-day money-back guarantee</li>
             </ul>
             <Button
-              className="mt-6 w-full h-auto min-h-14 py-4 px-4 text-[18px] font-semibold rounded-full whitespace-normal"
+              className="mt-6 w-full h-auto min-h-14 py-4 px-4 text-[clamp(13px,4cqi,18px)] font-semibold rounded-full whitespace-nowrap"
               onClick={() => document.getElementById("packages")?.scrollIntoView({
                 behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
                 block: "start",
               })}
-            >BUY NOW AND SAVE</Button>
+            >BUY NOW AND SAVE UP TO 60%</Button>
           </div>
           <div className="min-w-0 rounded-lg overflow-hidden">
             <img src={kitchenLifestyle.url} alt="Woman holding UriRose D-Mannose Powder in a bright kitchen" className="block w-full h-auto" loading="lazy" />
