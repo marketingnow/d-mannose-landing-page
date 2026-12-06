@@ -227,6 +227,27 @@ All colors MUST be HSL.
     --secondary-foreground: 353.5 51.6% 28%;
   }
 
+  .pdp-v3-page {
+    --section-divider: 353.5 25% 82%;
+  }
+
+  .pdp-v3-page > section,
+  .pdp-v3-page .powder-research-band {
+    border-top: 1px solid hsl(var(--section-divider));
+  }
+
+  .pdp-v3-page #benefits {
+    background: hsl(var(--surface-alt));
+  }
+
+  .pdp-v3-page #reviews {
+    background: hsl(var(--card));
+  }
+
+  .pdp-v3-page .powder-research-band + div {
+    border-top: 1px solid hsl(var(--section-divider));
+  }
+
   .pdp-v4-comparison {
     --primary: 353.5 51.6% 42.2%;
     --ring: 353.5 51.6% 28%;

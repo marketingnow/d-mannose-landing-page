@@ -15,12 +15,6 @@ import { Button } from "@/components/ui/button";
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "hsl(var(--product-body))", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'Clash Grotesk', 'Satoshi', sans-serif";
 
-function Wave({ from, to }: { from: string; to: string; flip?: boolean }) {
-  return (
-    <div aria-hidden style={{ background: to, borderTop: `1px solid ${C.coral}33`, marginTop: -1 }} />
-  );
-}
-
 const images = [
   { src: mainPhoto.url, label: "UriRose D-Mannose Powder with cranberries" },
   { src: "", label: "Supplement Facts" },
@@ -94,7 +88,7 @@ export default function PdpV3() {
   const p = packages[pkg];
 
   return (
-    <div style={{ background: C.off, color: C.text, fontFamily: "'Satoshi', 'Plus Jakarta Sans', sans-serif", fontSize: 17 }}>
+    <div className="pdp-v3-page" style={{ background: C.off, color: C.text, fontFamily: "'Satoshi', 'Plus Jakarta Sans', sans-serif", fontSize: 17 }}>
       {/* 2 Header */}
       <header className="sticky top-0 z-40 backdrop-blur" style={{ background: "rgba(250,248,246,.92)", borderBottom: `1px solid ${C.line}` }}>
         <div className="max-w-[1500px] mx-auto px-4 md:px-8 lg:px-10 h-20 flex items-center justify-between">
@@ -224,7 +218,6 @@ export default function PdpV3() {
       <PowderIngredientSection />
       <PowderBenefitsLayouts layout="editorial-center" pouchUrl={pouch.url} photoUrl={mainPhoto.url} />
 
-      <Wave from={C.blush} to={C.off} />
       {/* 6 Reviews */}
       <section id="reviews" className="py-16 md:py-24">
         <div className="max-w-[1100px] mx-auto px-5 md:px-10">
@@ -246,9 +239,8 @@ export default function PdpV3() {
       {/* 8 Comparison */}
       <ComparisonAlternate features={compare} pouchUrl={pouch.url} overlapPouch />
 
-      <Wave from={C.off} to={C.blush} flip />
       {/* 9 FAQ */}
-      <section id="faq" style={{ background: C.blush }} className="py-16 md:py-24">
+      <section id="faq" className="bg-background py-16 md:py-24">
         <div className="max-w-[760px] mx-auto px-5">
           <H2>Frequently Asked Questions</H2>
           <div className="mt-8 space-y-3">
@@ -265,7 +257,6 @@ export default function PdpV3() {
         </div>
       </section>
 
-      <Wave from={C.blush} to={C.off} />
       {/* 10 Split promo */}
       <section aria-labelledby="powder-offer-title" className="pdp-v2-offer py-16 md:py-20 px-5 bg-card text-[hsl(var(--product-body))]">
         <div className="max-w-[1100px] mx-auto grid md:grid-cols-2 gap-8 md:gap-12 items-center">

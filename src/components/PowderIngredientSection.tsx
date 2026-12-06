@@ -9,7 +9,7 @@ export const powderFormula = {
 
 export default function PowderIngredientSection() {
   return (
-    <section id="powder-ingredient" aria-labelledby="powder-ingredient-title" className="powder-benefits-options border-t-[24px] border-card bg-card text-foreground">
+    <section id="powder-ingredient" aria-labelledby="powder-ingredient-title" className="powder-benefits-options bg-card text-foreground">
       <div className="powder-research-band relative isolate overflow-hidden bg-background text-foreground">
         <img src={ingredientPhoto.url} alt="" aria-hidden className="absolute inset-0 -z-10 h-full w-full object-cover opacity-20" />
         <div className="mx-auto grid max-w-[1300px] items-center gap-10 px-6 py-12 md:grid-cols-[1.2fr_1fr] md:gap-14 md:px-10 md:py-16">
