@@ -7,3 +7,4 @@
 - Powder selectors keep numeric quantities separate from labels and calculate dollar savings from the offer's total and comparison price.
 - Powder bundle thumbnails composite the supplied photograph without generative label edits, preserving the product's appearance.
 - PDP v3 loads its reference variable fonts through a head stylesheet link while mounted so unavailable static font requests do not silently substitute heading fonts.
+- The powder benefits variation is an isolated component with scoped theme and fonts so experimental styling does not change existing sections; its #deal link targets the existing package selector.

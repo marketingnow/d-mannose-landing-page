@@ -14,3 +14,4 @@
 - [x] Replace v3 detail tabs with v4-style accordions and make the left review white with a blush border.
 - [x] Match v3 typography to v4 and simplify selector cards to dollar savings, total prices and comparison prices.
 - [x] Polish v3's rating and title, arrange benefits in two columns, and highlight gift and shipping perks while retaining the price bar.
+- [x] Add the uploaded six-card benefits variation below the existing v3 benefits, preserving the original, and verify its mobile layout and shopping link.

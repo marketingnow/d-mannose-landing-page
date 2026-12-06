@@ -97,6 +97,108 @@ All colors MUST be HSL.
     --muted-foreground: 26 7% 40%;
   }
 
+  .powder-benefits-variation {
+    --primary: var(--brand-green);
+    --ring: var(--brand-green);
+    --accent: var(--brand-orange);
+    --foreground: var(--product-body);
+    --muted-foreground: 26 7% 40%;
+    --benefits-blush-top: 9 62% 98%;
+    --benefits-blush-bottom: 9 58% 94%;
+    --benefits-glow: 353 55% 87%;
+    --benefits-shadow: 25 15% 25%;
+    --benefits-card-shadow: 0 4px 20px hsl(var(--benefits-shadow) / 0.04);
+    --benefits-card-shadow-hover: 0 12px 28px hsl(var(--benefits-shadow) / 0.09);
+    background: linear-gradient(to bottom, hsl(var(--benefits-blush-top)), hsl(var(--benefits-blush-bottom)));
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: 0;
+  }
+
+  .powder-benefits-variation h2,
+  .powder-benefits-variation h3 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: 0;
+  }
+
+  .powder-benefits-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto repeat(3, 1fr);
+    gap: 16px;
+    align-items: stretch;
+  }
+
+  .powder-benefits-product {
+    grid-column: 1 / -1;
+    width: min(70vw, 448px);
+    aspect-ratio: 1;
+    margin-bottom: 12px;
+    height: min(70vw, 448px);
+  }
+
+  .powder-benefits-glow {
+    width: 82%;
+    aspect-ratio: 1;
+    background: radial-gradient(circle, hsl(var(--benefits-glow) / 0.65), hsl(var(--benefits-glow) / 0) 70%);
+  }
+
+  .powder-benefits-ring {
+    width: 88%;
+    aspect-ratio: 1;
+    border: 1px solid hsl(var(--primary) / 0.15);
+  }
+
+  .powder-benefits-ground {
+    width: 46%;
+    height: 5%;
+    bottom: 8%;
+    background: hsl(var(--benefits-shadow) / 0.14);
+    filter: blur(10px);
+  }
+
+  .powder-benefits-pouch {
+    animation: powder-pouch-float 6s ease-in-out infinite;
+  }
+
+  .powder-benefits-card {
+    box-shadow: var(--benefits-card-shadow);
+    transition: transform 240ms ease, box-shadow 240ms ease;
+  }
+
+  @media (hover: hover) {
+    .powder-benefits-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--benefits-card-shadow-hover);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .powder-benefits-layout {
+      grid-template-columns: minmax(0, 1fr) minmax(300px, 1.25fr) minmax(0, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+      column-gap: 32px;
+      row-gap: 20px;
+    }
+    .powder-benefits-product { grid-column: 2; grid-row: 1 / 4; width: 100%; height: auto; max-width: 448px; align-self: center; margin-bottom: 0; }
+    .powder-benefits-card-1 { grid-column: 1; grid-row: 1; }
+    .powder-benefits-card-2 { grid-column: 1; grid-row: 2; left: 24px; }
+    .powder-benefits-card-3 { grid-column: 1; grid-row: 3; }
+    .powder-benefits-card-4 { grid-column: 3; grid-row: 1; }
+    .powder-benefits-card-5 { grid-column: 3; grid-row: 2; right: 24px; }
+    .powder-benefits-card-6 { grid-column: 3; grid-row: 3; }
+  }
+
+  @keyframes powder-pouch-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .powder-benefits-pouch { animation: none; }
+    .powder-benefits-card { transition: none; }
+    .powder-benefits-card:hover { transform: none; }
+  }
+
   .pdp-v4-comparison {
     --primary: 353.5 51.6% 42.2%;
     --ring: 353.5 51.6% 28%;

@@ -8,6 +8,7 @@ import pouch3Pack from "@/assets/urirose-3-pouches.png.asset.json";
 import paymentIcons from "@/assets/payment-icons.webp.asset.json";
 import kitchenLifestyle from "@/assets/urirose-kitchen-lifestyle.png.asset.json";
 import ComparisonAlternate from "@/components/ComparisonAlternate";
+import PowderBenefitsVariation from "@/components/PowderBenefitsVariation";
 import { Button } from "@/components/ui/button";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "hsl(var(--product-body))", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
@@ -168,6 +169,7 @@ export default function PdpV3() {
             <span className="line-through text-sm text-muted-foreground">${p.compare.toFixed(2)}</span>
           </div>
           <div id="packages" aria-label="Pouch packages" className="mt-5 scroll-mt-24 flex flex-col gap-3">
+            <span id="deal" className="block h-0 scroll-mt-24" aria-hidden />
             {packages.map((x, i) => {
               const savings = (x.compare - x.total).toFixed(2);
               const on = i === pkg;
@@ -251,6 +253,8 @@ export default function PdpV3() {
           </div>
         </div>
       </section>
+
+      <PowderBenefitsVariation pouchUrl={pouch.url} />
 
       <Wave from={C.blush} to={C.off} />
       {/* 6 Reviews */}
