@@ -1,9 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
-import pouch from "@/assets/urirose-dmannose-pouch-cutout-v2.webp.asset.json";
-import mainImage from "@/assets/urirose-dmannose-main-original.webp.asset.json";
-import offerPouch from "@/assets/urirose-powder-offer-pouch.png.asset.json";
+import pouch from "@/assets/urirose-powder-offer-pouch.png.asset.json";
+import kitchenLifestyle from "@/assets/urirose-kitchen-lifestyle.png.asset.json";
 import ComparisonAlternate from "@/components/ComparisonAlternate";
 import { Button } from "@/components/ui/button";
 
@@ -18,7 +17,7 @@ function Wave({ from, to }: { from: string; to: string; flip?: boolean }) {
 const BOTTLE = pouch.url;
 
 const images = [
-  { src: mainImage.url, label: "Pouch front" },
+  { src: pouch.url, label: "Pouch front" },
   { src: "", label: "Supplement Facts" },
   { src: "", label: "Scoop & serving" },
   { src: "", label: "Quality seals" },
@@ -260,7 +259,7 @@ export default function PdpV3() {
       </section>
 
       {/* 8 Comparison */}
-      <ComparisonAlternate features={compare} />
+      <ComparisonAlternate features={compare} pouchUrl={pouch.url} />
 
       <Wave from={C.off} to={C.blush} flip />
       {/* 9 FAQ */}
@@ -304,7 +303,7 @@ export default function PdpV3() {
             >BUY NOW AND SAVE</Button>
           </div>
           <div className="min-w-0 rounded-lg overflow-hidden">
-            <img src={offerPouch.url} alt="UriRose D-Mannose Powder pouch" className="block w-full h-auto" loading="lazy" />
+            <img src={kitchenLifestyle.url} alt="Woman holding UriRose D-Mannose Powder in a bright kitchen" className="block w-full h-auto" loading="lazy" />
           </div>
         </div>
       </section>

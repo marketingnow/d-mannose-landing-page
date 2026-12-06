@@ -2,7 +2,7 @@ import { Check, ShieldCheck, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import pouchPhoto from "@/assets/urirose-dmannose-pouch-cutout-v2.webp.asset.json";
 
-export default function ComparisonAlternate({ features }: { features: string[] }) {
+export default function ComparisonAlternate({ features, pouchUrl = pouchPhoto.url }: { features: string[]; pouchUrl?: string }) {
   return (
     <section id="compare" aria-labelledby="compare-alternate-title" className="pdp-v4-comparison-alternate scroll-mt-20 bg-background text-primary pt-8 pb-16 md:pt-10 md:pb-20">
       <div className="mx-auto max-w-[1200px] px-5 md:px-10 grid lg:grid-cols-[0.85fr_1.15fr] gap-12 lg:gap-10 items-center">
@@ -21,7 +21,7 @@ export default function ComparisonAlternate({ features }: { features: string[] }
           <div role="row" className="contents">
             <div role="columnheader" className="px-3 sm:px-4 py-6 flex items-center text-[16px] sm:text-[20px] font-bold uppercase">Feature</div>
             <div role="columnheader" className="relative z-10 flex flex-col items-center justify-center gap-2 bg-primary text-primary-foreground border-x-[3px] border-foreground px-2 py-4 before:absolute before:-top-6 before:-left-[3px] before:-right-[3px] before:h-6 before:rounded-t-lg before:border-[3px] before:border-b-0 before:border-foreground before:bg-primary">
-              <img src={pouchPhoto.url} alt="UriRose D-Mannose pouch" width={80} height={96} loading="lazy" className="absolute z-10 bottom-full mb-1 left-1/2 -translate-x-1/2 h-24 w-20 object-contain" />
+              <img src={pouchUrl} alt="UriRose D-Mannose pouch" width={80} height={96} loading="lazy" className="absolute z-10 bottom-full mb-1 left-1/2 -translate-x-1/2 h-24 w-20 object-contain" />
               <span className="text-[14px] sm:text-[18px] leading-tight font-bold text-center">D-MANNOSE</span>
             </div>
             <div role="columnheader" className="flex items-center justify-center px-2 py-6 text-[16px] sm:text-[20px] font-bold uppercase text-center">Others</div>
