@@ -8,7 +8,6 @@ import pouch3Pack from "@/assets/urirose-3-pouches.png.asset.json";
 import paymentIcons from "@/assets/payment-icons.webp.asset.json";
 import kitchenLifestyle from "@/assets/urirose-kitchen-lifestyle.png.asset.json";
 import ComparisonAlternate from "@/components/ComparisonAlternate";
-import PowderBenefitsVariation from "@/components/PowderBenefitsVariation";
 import PowderBenefitsLayouts from "@/components/PowderBenefitsLayouts";
 import { Button } from "@/components/ui/button";
 
@@ -20,7 +19,6 @@ function Wave({ from, to }: { from: string; to: string; flip?: boolean }) {
     <div aria-hidden style={{ background: to, borderTop: `1px solid ${C.coral}33`, marginTop: -1 }} />
   );
 }
-const BOTTLE = pouch.url;
 
 const images = [
   { src: mainPhoto.url, label: "UriRose D-Mannose Powder with cranberries" },
@@ -49,17 +47,6 @@ const tabs = {
   "How to use": ["Daily: 1 scoop (2,000mg) stirred into water", "Acute support: 1 scoop 2-3 times daily", "Ask your doctor if pregnant or on medication"],
 };
 
-const benefitsL = [
-  { i: "🌿", t: "Pure & Natural", d: "Plant-sourced D-Mannose with nothing added." },
-  { i: "💧", t: "Flushes Bacteria", d: "Binds E. coli so it rinses out naturally." },
-  { i: "🛡️", t: "Bladder Defense", d: "Helps protect the urinary tract wall." },
-];
-const benefitsR = [
-  { i: "🌸", t: "Gut-Friendly", d: "No antibiotics, no gut disruption." },
-  { i: "⚡", t: "Fast Support", d: "Many women feel supported in 24-48 hrs." },
-  { i: "🔬", t: "Lab Tested", d: "Third-party tested for purity and potency." },
-];
-
 const reviews = [
   { n: "Rachel K.", t: "Three months in and not a single UTI. I used to get them every few weeks. This has changed my life." },
   { n: "Sarah M.", t: "Dissolves in seconds, tastes light, and it finally broke my cycle of antibiotics. I recommend it to all my friends." },
@@ -87,15 +74,6 @@ function CoralBtn({ children, className = "" }: { children: React.ReactNode; cla
       onMouseEnter={(e) => (e.currentTarget.style.background = C.coralHover)} onMouseLeave={(e) => (e.currentTarget.style.background = C.coral)}>
       {children}
     </button>
-  );
-}
-
-function Benefit({ b, align }: { b: { i: string; t: string; d: string }; align: "left" | "right" }) {
-  return (
-    <div className="bg-white rounded-xl p-6 text-left" style={{ border: `1px solid ${C.line}` }} data-align={align}>
-      <div style={{ color: C.dark, fontWeight: 600, fontSize: 20, letterSpacing: "-0.01em" }}>{b.t}</div>
-      <p className="text-[17px] leading-7 mt-2">{b.d}</p>
-    </div>
   );
 }
 
@@ -241,22 +219,7 @@ export default function PdpV3() {
         </div>
       </div>
 
-      {/* 5 Benefits wheel */}
-      <section id="benefits" style={{ background: C.blush }} className="py-16 md:py-24">
-        <div className="max-w-[1150px] mx-auto px-5 md:px-10">
-          <H2>The natural way to keep your bladder<br className="hidden md:block" /> clean, calm and protected.</H2>
-          <div className="mt-12 grid md:grid-cols-[1fr_auto_1fr] gap-10 md:gap-14 items-center">
-            <div className="space-y-5 order-2 md:order-1">{benefitsL.map((b) => <Benefit key={b.t} b={b} align="left" />)}</div>
-            <div className="order-1 md:order-2 mx-auto w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden flex items-center justify-center bg-white" style={{ border: `1px solid ${C.line}`, boxShadow: "0 14px 30px rgba(61,31,45,0.10)" }}>
-              <img src={BOTTLE} alt="UriRose D-Mannose Powder pouch" className="w-full h-full object-contain p-5" />
-            </div>
-            <div className="space-y-5 order-3">{benefitsR.map((b) => <Benefit key={b.t} b={b} align="right" />)}</div>
-          </div>
-        </div>
-      </section>
-
-      <PowderBenefitsVariation pouchUrl={pouch.url} />
-      {(["split", "bento", "center"] as const).map((layout) => <PowderBenefitsLayouts key={layout} layout={layout} pouchUrl={pouch.url} photoUrl={mainPhoto.url} />)}
+      {/* 5 Benefits */}
       <PowderBenefitsLayouts layout="editorial-center" pouchUrl={pouch.url} photoUrl={mainPhoto.url} />
 
       <Wave from={C.blush} to={C.off} />

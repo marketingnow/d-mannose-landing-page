@@ -168,9 +168,9 @@ function Center({ id, pouchUrl }: { id: string; pouchUrl: string }) {
 export default function PowderBenefitsLayouts({ layout, pouchUrl, photoUrl }: { layout: Layout; pouchUrl: string; photoUrl: string }) {
   const id = `powder-benefits-${layout}-title`;
   return (
-    <section aria-labelledby={id} className={`powder-benefits-options py-16 text-foreground lg:py-24 ${layout === "bento" ? "bg-[hsl(var(--surface-alt))]" : "bg-card"}`}>
+    <section id={layout === "editorial-center" ? "benefits" : undefined} aria-labelledby={id} className={`powder-benefits-options scroll-mt-20 py-16 text-foreground lg:py-24 ${layout === "bento" ? "bg-[hsl(var(--surface-alt))]" : "bg-card"}`}>
       <div className="mx-auto max-w-[1300px] px-6 md:px-10">
-        <OptionLabel layout={layout} />
+        {layout !== "editorial-center" && <OptionLabel layout={layout} />}
         {layout === "split" && <Split id={id} photoUrl={photoUrl} />}
         {layout === "editorial-center" && <EditorialCenter id={id} photoUrl={photoUrl} />}
         {layout === "bento" && <Bento id={id} pouchUrl={pouchUrl} />}
