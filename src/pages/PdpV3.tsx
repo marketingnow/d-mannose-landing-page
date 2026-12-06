@@ -259,7 +259,7 @@ export default function PdpV3() {
       </section>
 
       {/* 8 Comparison */}
-      <ComparisonAlternate features={compare} pouchUrl={pouch.url} />
+      <ComparisonAlternate features={compare} pouchUrl={pouch.url} overlapPouch />
 
       <Wave from={C.off} to={C.blush} flip />
       {/* 9 FAQ */}
