@@ -20,3 +20,5 @@
 - [x] Keep only the selected centered editorial benefits section on v3, remove option labels, and preserve Benefits navigation.
 - [ ] Replace the centered editorial photo when the user supplies their chosen image.
 - [x] Add a reference-inspired single-ingredient D-Mannose showcase above v3's centered benefits, using the existing burgundy and blush palette.
+- [x] Correct the research band to a distinct deep-burgundy photo-backed split layout with 2×2 facts and a package CTA.
+- [ ] Replace product facts with approved clinical study figures or wording when supplied by the user.

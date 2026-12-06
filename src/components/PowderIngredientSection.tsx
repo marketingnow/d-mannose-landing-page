@@ -1,4 +1,6 @@
 import ingredientPhoto from "@/assets/dmannose-pure-ingredient.png.asset.json";
+import { Button } from "@/components/ui/button";
+import { ShieldCheck } from "lucide-react";
 
 export const powderFormula = {
   ingredients: ["D-Mannose"],
@@ -7,20 +9,29 @@ export const powderFormula = {
 
 export default function PowderIngredientSection() {
   return (
-    <section id="powder-ingredient" aria-labelledby="powder-ingredient-title" className="powder-benefits-options bg-surface-alt text-foreground">
-      <div className="bg-primary text-primary-foreground">
-        <div className="mx-auto grid max-w-[1300px] grid-cols-2 gap-x-8 gap-y-7 px-6 py-10 md:grid-cols-4 md:px-10 md:py-12">
+    <section id="powder-ingredient" aria-labelledby="powder-ingredient-title" className="powder-benefits-options border-t-[24px] border-card bg-card text-foreground">
+      <div className="powder-research-band relative isolate overflow-hidden bg-background text-foreground">
+        <img src={ingredientPhoto.url} alt="" aria-hidden className="absolute inset-0 -z-10 h-full w-full object-cover opacity-20" />
+        <div className="mx-auto grid max-w-[1300px] items-center gap-10 px-6 py-12 md:grid-cols-[1.2fr_1fr] md:gap-14 md:px-10 md:py-16">
+          <div className="grid grid-cols-2 gap-x-8 gap-y-5">
           {[
             { value: String(powderFormula.ingredients.length), label: "Pure ingredient" },
             { value: `${powderFormula.milligramsPerScoop.toLocaleString("en-CA")}mg`, label: "D-Mannose per scoop" },
             { value: "100", label: "Servings per pouch" },
             { value: "180 days", label: "Money-back guarantee" },
           ].map(({ value, label }) => (
-            <div key={label} className="min-w-0 border-b border-primary-foreground/25 pb-4">
-              <p className="powder-benefits-display text-[28px] font-medium leading-tight md:text-[32px]">{value}</p>
+            <div key={label} className="min-w-0 border-b border-foreground/20 pb-4">
+              <p className="powder-benefits-display text-[28px] font-medium leading-tight text-secondary md:text-[32px]">{value}</p>
               <p className="mt-2 text-[15px] leading-snug md:text-[17px]">{label}</p>
             </div>
           ))}
+          </div>
+          <div className="text-center">
+            <h2 className="text-[28px] font-medium leading-tight text-secondary md:text-[30px]">Clinical Studies.</h2>
+            <p className="mt-2 text-[24px] font-medium leading-tight">A closer look at D-Mannose.</p>
+            <Button variant="secondary" className="mt-6 h-auto min-h-14 w-full rounded-[6px] px-5 py-4 text-[17px] font-semibold" onClick={() => document.getElementById("packages")?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start" })}>CHOOSE YOUR PACKAGE</Button>
+            <p className="mt-3 flex items-center justify-center gap-2 text-sm"><ShieldCheck size={16} aria-hidden />180-Day Money-Back Guarantee</p>
+          </div>
         </div>
       </div>
       <div className="mx-auto max-w-[1300px] px-6 py-16 md:px-10 lg:py-20">

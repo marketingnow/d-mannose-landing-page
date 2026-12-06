@@ -220,6 +220,13 @@ All colors MUST be HSL.
     letter-spacing: 0;
   }
 
+  .powder-research-band {
+    --background: 353.5 51.6% 23%;
+    --foreground: 0 0% 100%;
+    --secondary: 9 58% 94%;
+    --secondary-foreground: 353.5 51.6% 28%;
+  }
+
   .pdp-v4-comparison {
     --primary: 353.5 51.6% 42.2%;
     --ring: 353.5 51.6% 28%;
