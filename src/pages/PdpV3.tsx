@@ -175,7 +175,7 @@ export default function PdpV3() {
                   </span>
                   <span className="text-right shrink-0 leading-tight">
                     <span className="block text-primary font-semibold text-[20px]" style={{ fontFamily: serif }}>${x.total.toFixed(2)}</span>
-                    <span className="block text-primary text-[17px] line-through mt-1">${x.compare.toFixed(2)}</span>
+                    <span className="block text-muted-foreground text-[17px] line-through mt-1">${x.compare.toFixed(2)}</span>
                   </span>
                 </Button>
               );
