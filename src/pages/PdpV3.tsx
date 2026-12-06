@@ -99,7 +99,7 @@ function Benefit({ b, align }: { b: { i: string; t: string; d: string }; align: 
 export default function PdpV3() {
   const [img, setImg] = useState(0);
   const [pkg, setPkg] = useState(1);
-  const [tab, setTab] = useState<keyof typeof tabs>("Ingredients");
+  const [detail, setDetail] = useState<keyof typeof tabs | null>(null);
   const [faq, setFaq] = useState<number | null>(null);
   const p = packages[pkg];
 
@@ -139,7 +139,7 @@ export default function PdpV3() {
             ))}
           </div>
           </div>
-          <div className="mt-5 rounded-xl p-5" style={{ background: C.blush, border: `1px solid ${C.line}` }}>
+          <div className="mt-5 rounded-xl p-5 bg-card border border-[hsl(var(--surface-alt))]">
             <div className="flex justify-between items-center text-base">
               <span style={{ color: C.dark, fontWeight: 600 }}>Michelle T. <span style={{ color: "#2E8B2E", fontWeight: 400 }}>✓ Verified</span></span><Stars />
             </div>
@@ -193,13 +193,20 @@ export default function PdpV3() {
           <CoralBtn className="w-full mt-3 tracking-wide">ADD TO CART · ${p.total.toFixed(2)}</CoralBtn>
           <p className="text-center text-sm mt-2">🛡️ Try it risk-free for 180 days, love it or get your money back</p>
           <img src={paymentIcons.url} alt="Accepted payments: American Express, Apple Pay, Diners Club, Discover, Mastercard, Maestro, Shop Pay and Visa" className="mt-4 mx-auto block w-full max-w-[520px] h-auto" width={1026} height={72} />
-          <div className="grid grid-cols-3 gap-2 mt-6">
+          <div id="details" className="mt-6 space-y-3">
             {(Object.keys(tabs) as (keyof typeof tabs)[]).map((t) => (
-              <button key={t} onClick={() => setTab(t)} className="py-2 text-base rounded-md"
-                style={{ background: t === tab ? C.blush : "#fff", border: `1px solid ${t === tab ? C.coral : C.line}`, color: C.dark }}>{t}</button>
+              <div key={t} className="rounded-lg bg-card border border-border">
+                <Button variant="ghost" aria-expanded={detail === t} aria-controls={`powder-detail-${t.replaceAll(" ", "-")}`}
+                  onClick={() => setDetail(detail === t ? null : t)}
+                  className="w-full h-auto justify-between px-5 py-4 text-left text-[17px] font-semibold text-card-foreground whitespace-normal hover:bg-card hover:text-card-foreground">
+                  {t}<span aria-hidden className="text-[20px]">{detail === t ? "−" : "+"}</span>
+                </Button>
+                {detail === t && <ul id={`powder-detail-${t.replaceAll(" ", "-")}`} className="px-5 pb-4 space-y-1.5 text-[15px] leading-7 text-foreground">
+                  {tabs[t].map((line) => <li key={line}>{line}</li>)}
+                </ul>}
+              </div>
             ))}
           </div>
-          <ul className="mt-4 space-y-1.5 text-base list-disc pl-5">{tabs[tab].map((l) => <li key={l}>{l}</li>)}</ul>
         </div>
       </section>
 
