@@ -18,3 +18,13 @@ it.each([
   fireEvent.click(bundle);
   expect(screen.getByRole("button", { name: `ADD TO CART · $${total}` })).toBeInTheDocument();
 });
+
+it.each([
+  { name: "Buy 1", freeShipping: false },
+  { name: "Buy 2 + Free Gift", freeShipping: true },
+  { name: "Buy 3 + Free Gift", freeShipping: true },
+])("preserves free shipping eligibility for $name", ({ name, freeShipping }) => {
+  render(<MemoryRouter><PdpV3 /></MemoryRouter>);
+  const bundle = screen.getByRole("button", { name });
+  expect(within(bundle).queryByText("Free Shipping") !== null).toBe(freeShipping);
+});

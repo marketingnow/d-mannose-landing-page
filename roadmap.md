@@ -13,3 +13,4 @@
 - [x] Create two- and three-pouch selector pictures and match v4's purchase styling while preserving powder offers.
 - [x] Replace v3 detail tabs with v4-style accordions and make the left review white with a blush border.
 - [x] Match v3 typography to v4 and simplify selector cards to dollar savings, total prices and comparison prices.
+- [x] Polish v3's rating and title, arrange benefits in two columns, and highlight gift and shipping perks while retaining the price bar.

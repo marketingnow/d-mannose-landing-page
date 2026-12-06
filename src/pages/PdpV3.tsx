@@ -156,11 +156,11 @@ export default function PdpV3() {
         </div>
 
         <div className="pdp-v3-purchase min-w-0">
-          <a href="#reviews" className="flex items-center gap-2 text-[17px]"><Stars /><span>4.9/5 (2,847 Reviews)</span></a>
-          <h1 className="mt-4 pb-3 whitespace-nowrap text-[17px] min-[375px]:text-[19px] sm:text-[28px] md:text-[26px] xl:text-[32px]" style={{ fontFamily: serif, color: C.dark, lineHeight: 1.1, fontWeight: 500, letterSpacing: 0 }}>D-Mannose Powder 2,000mg</h1>
+          <a href="#reviews" className="inline-flex flex-wrap items-center gap-2 rounded-full bg-[hsl(var(--surface-alt))] px-4 py-1.5 text-sm font-semibold text-foreground"><Stars /><span>4.9/5 (2,847 Reviews)</span></a>
+          <h1 className="mt-4 pb-4 border-b border-border whitespace-nowrap text-[17px] min-[375px]:text-[19px] sm:text-[28px] md:text-[26px] xl:text-[32px]" style={{ fontFamily: serif, color: C.dark, lineHeight: 1.1, fontWeight: 500, letterSpacing: 0 }}>D-Mannose Powder 2,000mg</h1>
           <p className="mt-4 text-[17px] leading-7 font-semibold text-[hsl(var(--product-body))]">Pure Bladder & Urinary Tract Support</p>
-          <ul className="mt-4 space-y-2 text-[17px] leading-7">
-            {bullets.map((b) => <li key={b} className="flex gap-2"><span style={{ color: C.coral }}>✓</span>{b}</li>)}
+          <ul aria-label="Powder benefits" className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 text-[17px] leading-snug">
+            {bullets.map((b) => <li key={b} className="min-w-0 flex items-start gap-2"><span aria-hidden className="mt-1 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-primary text-[10px] text-primary-foreground">✓</span><span>{b}</span></li>)}
           </ul>
           <div className="mt-6 py-5 flex items-baseline gap-3 border-y border-border">
             <span className="text-[22px] text-primary font-semibold" style={{ fontFamily: serif }}>${p.total.toFixed(2)}</span>
@@ -178,8 +178,9 @@ export default function PdpV3() {
                     <img src={x.image} alt={`${x.count} ${x.count === 1 ? "pouch" : "pouches"} of UriRose D-Mannose Powder`} width={80} height={80} className="w-full h-full object-contain" />
                   </span>
                   <span className="flex-1 min-w-0">
-                    <span className="block text-foreground font-semibold text-[18px] leading-snug">{x.name}</span>
+                    <span className="block text-foreground font-semibold text-[18px] leading-snug">Buy {x.count}{x.count > 1 && <span className="text-primary"> + Free Gift</span>}</span>
                     <span className="block text-sm leading-snug mt-2 text-muted-foreground">You save ${savings}</span>
+                    {x.freeShip && <span className="inline-flex items-center gap-1 mt-1 text-xs font-semibold leading-snug text-primary"><span aria-hidden>✓</span>Free Shipping</span>}
                   </span>
                   <span className="text-right shrink-0 leading-tight">
                     <span className="block text-primary font-semibold text-[20px]" style={{ fontFamily: serif }}>${x.total.toFixed(2)}</span>
