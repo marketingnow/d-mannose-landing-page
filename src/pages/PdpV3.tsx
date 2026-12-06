@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
 import pouch from "@/assets/urirose-powder-offer-pouch.png.asset.json";
+import mainPhoto from "@/assets/urirose-powder-cranberries-main.png.asset.json";
 import pouch2Pack from "@/assets/urirose-2-pouches.png.asset.json";
 import pouch3Pack from "@/assets/urirose-3-pouches.png.asset.json";
 import paymentIcons from "@/assets/payment-icons.webp.asset.json";
@@ -20,7 +21,7 @@ function Wave({ from, to }: { from: string; to: string; flip?: boolean }) {
 const BOTTLE = pouch.url;
 
 const images = [
-  { src: pouch.url, label: "Pouch front" },
+  { src: mainPhoto.url, label: "UriRose D-Mannose Powder with cranberries" },
   { src: "", label: "Supplement Facts" },
   { src: "", label: "Scoop & serving" },
   { src: "", label: "Quality seals" },
