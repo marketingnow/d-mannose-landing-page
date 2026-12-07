@@ -23,3 +23,4 @@
 - [x] Correct the research band to a distinct deep-burgundy photo-backed split layout with 2×2 facts and a package CTA.
 - [ ] Replace product facts with approved clinical study figures or wording when supplied by the user.
 - [x] Remove the wide white strip and separate v3 sections with alternating light backgrounds and consistent straight hairline dividers.
+- [x] Add an isolated published-research section inspired by the supplied reference, with six linked publications, early-study figures, balanced evidence context and a package-scroll CTA.

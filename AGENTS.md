@@ -12,3 +12,4 @@
 - V3's selected centered editorial benefits section owns the Benefits navigation target and uses shared grid rows around a page-supplied photo so opposing benefits align and its image can change independently.
 - V3's single-ingredient showcase is isolated above Benefits and uses an ingredient-only photograph so product photos and other page versions remain unchanged.
 - V3 section transitions are styled under its page scope with thin straight borders and alternating surfaces so shared components do not change other versions.
+- V3's published research section owns its scoped theme and font link, and distinguishes ingredient evidence from finished-product claims so experiments stay isolated and study summaries remain qualified.

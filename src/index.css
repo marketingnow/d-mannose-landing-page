@@ -220,6 +220,29 @@ All colors MUST be HSL.
     letter-spacing: 0;
   }
 
+  .powder-published-research {
+    --primary: 150 49% 29%;
+    --primary-foreground: 0 0% 100%;
+    --background: 143 31% 95%;
+    --foreground: 0 0% 0%;
+    --card: 0 0% 100%;
+    --border: 150 20% 84%;
+    --ring: var(--primary);
+    --research-card-shadow: 0 4px 18px hsl(var(--foreground) / 0.04);
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: 0;
+  }
+
+  .powder-published-research h2,
+  .powder-published-research h3,
+  .powder-published-research h4,
+  .powder-published-research .research-number {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 0;
+  }
+
+  .research-study-card { box-shadow: var(--research-card-shadow); }
+
   .powder-research-band {
     --background: 353.5 51.6% 23%;
     --foreground: 0 0% 100%;
