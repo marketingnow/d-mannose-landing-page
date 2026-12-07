@@ -10,8 +10,7 @@ export default function PowderIngredientSection() {
     <section id="powder-ingredient" aria-labelledby="powder-ingredient-title" className="powder-benefits-options bg-card text-foreground">
       <div className="mx-auto max-w-[1300px] px-6 py-16 md:px-10 lg:py-20">
         <header className="text-center">
-          <p className="text-sm font-semibold uppercase text-primary">Nothing extra. Just what matters.</p>
-          <h2 id="powder-ingredient-title" className="mt-3 text-[30px] font-medium leading-tight md:text-[40px] [text-wrap:balance]">One Pure Ingredient. <span className="text-primary">D-Mannose.</span></h2>
+          <h2 id="powder-ingredient-title" className="text-[30px] font-medium leading-tight md:text-[40px] [text-wrap:balance]">One Pure Ingredient. <span className="text-primary">D-Mannose.</span></h2>
         </header>
         <div className="mt-10 grid items-center gap-8 md:grid-cols-2 md:gap-12 lg:gap-16">
           <img src={ingredientPhoto.url} alt="Fine white powder in a glass dish beside a measuring scoop" width={1254} height={1254} loading="lazy" className="aspect-square w-full rounded-lg object-cover" />
