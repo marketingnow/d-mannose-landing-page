@@ -244,6 +244,26 @@ All colors MUST be HSL.
     background: hsl(var(--card));
   }
 
+  .pdp-v3-page .pdp-v3-press {
+    --press-surface: 30 33% 97%;
+    --press-ink: 0 0% 11%;
+    background: hsl(var(--press-surface));
+    border-top: 1px solid hsl(var(--section-divider));
+    border-bottom: 1px solid hsl(var(--section-divider));
+  }
+
+  .pdp-v3-page .pdp-v3-press-label {
+    color: hsl(var(--press-ink) / 0.7);
+  }
+
+  .pdp-v3-page .pdp-v3-press-rule {
+    background: hsl(var(--section-divider));
+  }
+
+  .pdp-v3-page .pdp-v3-press-logo {
+    filter: brightness(0) opacity(0.55);
+  }
+
   .pdp-v3-page .powder-research-band + div {
     border-top: 1px solid hsl(var(--section-divider));
   }

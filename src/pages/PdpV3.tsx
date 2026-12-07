@@ -196,10 +196,10 @@ export default function PdpV3() {
 
       </div>
       {/* 4 Press */}
-      <div style={{ background: C.coral, width: "100%", padding: "24px 40px", minHeight: 72 }}>
+      <div className="pdp-v3-press" style={{ width: "100%", padding: "24px 40px", minHeight: 72 }}>
         <div style={{ maxWidth: 1200, margin: "0 auto", display: "flex", alignItems: "center", flexWrap: "nowrap", justifyContent: "space-between" }}>
-          <p style={{ fontSize: 12, textTransform: "uppercase", letterSpacing: "0.16em", color: "rgba(255,255,255,0.85)", whiteSpace: "nowrap", flexShrink: 0, marginRight: 28, fontWeight: 500 }}>As Featured In</p>
-          <div style={{ width: 1, height: 28, background: "rgba(255,255,255,0.25)", flexShrink: 0, marginRight: 40 }} />
+          <p className="pdp-v3-press-label" style={{ fontSize: 12, textTransform: "uppercase", letterSpacing: "0.16em", whiteSpace: "nowrap", flexShrink: 0, marginRight: 28, fontWeight: 500 }}>As Featured In</p>
+          <div className="pdp-v3-press-rule" style={{ width: 1, height: 28, flexShrink: 0, marginRight: 40 }} />
           <div style={{ display: "flex", alignItems: "center", flexWrap: "nowrap", gap: 64, flex: 1, overflow: "hidden" }}>
             {[
               "https://healthlabsnutra.com/d-mannose-26/Womens-Health.png",
@@ -208,7 +208,7 @@ export default function PdpV3() {
               "https://healthlabsnutra.com/d-mannose-26/Prevention.png",
               "https://healthlabsnutra.com/d-mannose-26/Shape.png",
             ].map((url) => (
-              <img key={url} src={url} alt="" style={{ height: 22, width: "auto", display: "block", flexShrink: 0, filter: "brightness(0) invert(1) opacity(0.9)" }} />
+              <img key={url} src={url} alt="" className="pdp-v3-press-logo" style={{ height: 22, width: "auto", display: "block", flexShrink: 0 }} />
             ))}
           </div>
         </div>
