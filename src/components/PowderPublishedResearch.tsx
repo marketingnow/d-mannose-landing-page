@@ -1,6 +1,6 @@
 import { ArrowUpRight, BookOpen, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import ingredientPhoto from "@/assets/dmannose-pure-ingredient.png.asset.json";
+import ingredientPhoto from "@/assets/dmannose-pure-ingredient.png";
 
 const studies = [
   { journal: "World Journal of Urology", year: "2014", badge: "PubMed", title: "D-Mannose Powder for Prevention of Recurrent UTIs in Women", text: "308 women took 2 g of D-mannose powder in water daily for 6 months. 14.6% had a repeat UTI, compared with 60.8% of women who took nothing. D-mannose was well tolerated.", url: "https://pubmed.ncbi.nlm.nih.gov/23633128/" },
@@ -68,7 +68,7 @@ export default function PowderPublishedResearch() {
               {checklist.map((item) => <li key={item} className="flex gap-3 border-b border-border py-4 text-[18px] leading-relaxed"><span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground"><Check size={16} strokeWidth={3} aria-hidden /></span><span>{item}</span></li>)}
             </ul>
           </div>
-          <img src={ingredientPhoto.url} alt="D-mannose powder with a measuring scoop" width={1254} height={1254} loading="lazy" className="w-full aspect-square object-cover rounded-lg" />
+          <img src={ingredientPhoto} alt="D-mannose powder with a measuring scoop" width={1254} height={1254} loading="lazy" className="w-full aspect-square object-cover rounded-lg" />
         </div>
 
         <div className="mt-12 text-center">

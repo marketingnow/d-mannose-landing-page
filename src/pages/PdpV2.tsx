@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import cranberryImg from "@/assets/dmannose-cranberry.png.asset.json";
-import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
-import lifestylePhoto from "@/assets/women-holding-bottle.png.asset.json";
+import cranberryImg from "@/assets/dmannose-cranberry.png";
+import uriRoseLogo from "@/assets/uri-rose-logo.png";
+import lifestylePhoto from "@/assets/women-holding-bottle.png";
 import { Button } from "@/components/ui/button";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "hsl(var(--product-body))", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
@@ -109,7 +109,7 @@ export default function PdpV2() {
       {/* 2 Header */}
       <header className="sticky top-0 z-40 backdrop-blur" style={{ background: "rgba(250,248,246,.92)", borderBottom: `1px solid ${C.line}` }}>
         <div className="max-w-[1200px] mx-auto px-5 md:px-10 h-20 flex items-center justify-between">
-          <Link to="/"><img src={uriRoseLogo.url} alt="UriRose" className="h-10 md:h-12 w-auto" /></Link>
+          <Link to="/"><img src={uriRoseLogo} alt="UriRose" className="h-10 md:h-12 w-auto" /></Link>
           <nav className="hidden md:flex gap-8 text-[17px]" style={{ color: C.dark }}>
             <a href="#benefits">Benefits</a><a href="#reviews">Reviews</a><a href="#compare">Compare</a><a href="#faq">FAQ</a>
           </nav>
@@ -234,7 +234,7 @@ export default function PdpV2() {
           <div className="mt-12 grid md:grid-cols-[1fr_auto_1fr] gap-10 md:gap-14 items-center">
             <div className="space-y-5 order-2 md:order-1">{benefitsL.map((b) => <Benefit key={b.t} b={b} align="left" />)}</div>
             <div className="order-1 md:order-2 mx-auto w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden">
-              <img src={cranberryImg.url} alt="D-Mannose with cranberries" className="w-full h-full object-cover" />
+              <img src={cranberryImg} alt="D-Mannose with cranberries" className="w-full h-full object-cover" />
             </div>
             <div className="space-y-5 order-3">{benefitsR.map((b) => <Benefit key={b.t} b={b} align="right" />)}</div>
           </div>
@@ -319,7 +319,7 @@ export default function PdpV2() {
             >BUY NOW AND SAVE</Button>
           </div>
           <div className="min-w-0 rounded-lg overflow-hidden">
-            <img src={lifestylePhoto.url} alt="Woman holding a bottle of D-Mannose" className="block w-full h-auto" loading="lazy" />
+            <img src={lifestylePhoto} alt="Woman holding a bottle of D-Mannose" className="block w-full h-auto" loading="lazy" />
           </div>
         </div>
       </section>
@@ -327,7 +327,7 @@ export default function PdpV2() {
       {/* 11 Footer */}
       <footer style={{ background: "#E8E4E0", color: C.text, borderTop: `1px solid ${C.coral}33` }} className="py-12 px-5">
         <div className="max-w-[1100px] mx-auto grid md:grid-cols-3 gap-8 text-[17px]">
-          <img src={uriRoseLogo.url} alt="UriRose" className="h-11 w-auto" />
+          <img src={uriRoseLogo} alt="UriRose" className="h-11 w-auto" />
           <div className="space-y-1"><div style={{ color: C.dark, fontWeight: 600 }}>Quick Links</div><div>Returns & Refunds</div><div>Shipping</div><div>Contact</div></div>
           <div><div style={{ color: C.dark, fontWeight: 600 }}>180-Day Money-Back Guarantee</div><div className="mt-1">Made in Canada</div><div className="mt-3 tracking-wide">VISA · MC · AMEX · PayPal</div></div>
         </div>

@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import cranberryImg from "@/assets/dmannose-cranberry.png.asset.json";
+import cranberryImg from "@/assets/dmannose-cranberry.png";
 import logo from "@/assets/logo.png";
-import lifestylePhoto from "@/assets/women-holding-bottle.png.asset.json";
+import lifestylePhoto from "@/assets/women-holding-bottle.png";
 import { Button } from "@/components/ui/button";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "hsl(var(--product-body))", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
@@ -240,7 +240,7 @@ export default function Pdp() {
           <div className="mt-12 grid md:grid-cols-[1fr_auto_1fr] gap-10 md:gap-14 items-center">
             <div className="space-y-5 order-2 md:order-1">{benefitsL.map((b) => <Benefit key={b.t} b={b} align="left" />)}</div>
             <div className="order-1 md:order-2 mx-auto w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden">
-              <img src={cranberryImg.url} alt="D-Mannose with cranberries" className="w-full h-full object-cover" />
+              <img src={cranberryImg} alt="D-Mannose with cranberries" className="w-full h-full object-cover" />
             </div>
             <div className="space-y-5 order-3">{benefitsR.map((b) => <Benefit key={b.t} b={b} align="right" />)}</div>
           </div>
@@ -325,7 +325,7 @@ export default function Pdp() {
             >BUY NOW AND SAVE</Button>
           </div>
           <div className="min-w-0 rounded-lg overflow-hidden">
-            <img src={lifestylePhoto.url} alt="Woman holding a bottle of D-Mannose" className="block w-full h-auto" loading="lazy" />
+            <img src={lifestylePhoto} alt="Woman holding a bottle of D-Mannose" className="block w-full h-auto" loading="lazy" />
           </div>
         </div>
       </section>

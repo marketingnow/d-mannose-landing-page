@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
-import pouch from "@/assets/urirose-powder-offer-pouch.png.asset.json";
-import mainPhoto from "@/assets/urirose-powder-cranberries-main.png.asset.json";
-import pouch2Pack from "@/assets/urirose-2-pouches.png.asset.json";
-import pouch3Pack from "@/assets/urirose-3-pouches.png.asset.json";
-import paymentIcons from "@/assets/payment-icons.webp.asset.json";
-import kitchenLifestyle from "@/assets/urirose-kitchen-lifestyle.png.asset.json";
+import uriRoseLogo from "@/assets/uri-rose-logo.png";
+import pouch from "@/assets/urirose-powder-offer-pouch.png";
+import mainPhoto from "@/assets/urirose-powder-cranberries-main.png";
+import pouch2Pack from "@/assets/urirose-2-pouches.png";
+import pouch3Pack from "@/assets/urirose-3-pouches.png";
+import paymentIcons from "@/assets/payment-icons.webp";
+import kitchenLifestyle from "@/assets/urirose-kitchen-lifestyle.png";
 import ComparisonAlternate from "@/components/ComparisonAlternate";
 import PowderBenefitsLayouts from "@/components/PowderBenefitsLayouts";
 import PowderIngredientSection from "@/components/PowderIngredientSection";
@@ -18,7 +18,7 @@ const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF
 const serif = "'Clash Grotesk', 'Satoshi', sans-serif";
 
 const images = [
-  { src: mainPhoto.url, label: "UriRose D-Mannose Powder with cranberries" },
+  { src: mainPhoto, label: "UriRose D-Mannose Powder with cranberries" },
   { src: "", label: "Supplement Facts" },
   { src: "", label: "Scoop & serving" },
   { src: "", label: "Quality seals" },
@@ -26,9 +26,9 @@ const images = [
 ];
 
 const packages = [
-  { name: "Buy 1", count: 1, total: 49.00, compare: 59.99, tag: "", freeShip: false, image: pouch.url },
-  { name: "Buy 2 + Free Gift", count: 2, total: 89.00, compare: 119.97, tag: "Most Popular", freeShip: true, image: pouch2Pack.url },
-  { name: "Buy 3 + Free Gift", count: 3, total: 119.00, compare: 179.94, tag: "Best Seller", freeShip: true, image: pouch3Pack.url },
+  { name: "Buy 1", count: 1, total: 49.00, compare: 59.99, tag: "", freeShip: false, image: pouch },
+  { name: "Buy 2 + Free Gift", count: 2, total: 89.00, compare: 119.97, tag: "Most Popular", freeShip: true, image: pouch2Pack },
+  { name: "Buy 3 + Free Gift", count: 3, total: 119.00, compare: 179.94, tag: "Best Seller", freeShip: true, image: pouch3Pack },
 ];
 
 const bullets = [
@@ -122,7 +122,7 @@ export default function PdpV3() {
       {/* 2 Header */}
       <header className="sticky top-0 z-40 backdrop-blur" style={{ background: "rgba(250,248,246,.92)", borderBottom: `1px solid ${C.line}` }}>
         <div className="max-w-[1500px] mx-auto px-4 md:px-8 lg:px-10 h-20 flex items-center justify-between">
-          <Link to="/"><img src={uriRoseLogo.url} alt="UriRose" className="h-10 md:h-12 w-auto" /></Link>
+          <Link to="/"><img src={uriRoseLogo} alt="UriRose" className="h-10 md:h-12 w-auto" /></Link>
           <nav className="hidden md:flex gap-8 text-[17px]" style={{ color: C.dark }}>
             <a href="#benefits">Benefits</a><a href="#reviews">Reviews</a><a href="#compare">Compare</a><a href="#faq">FAQ</a>
           </nav>
@@ -232,7 +232,7 @@ export default function PdpV3() {
           </div>
           <CoralBtn className="w-full mt-3 tracking-wide">ADD TO CART · ${p.total.toFixed(2)}<span className="md:hidden block mt-0.5 text-xs font-normal tracking-normal">180-Day Money-Back Guarantee</span></CoralBtn>
           <p className="hidden md:block text-center text-sm mt-2">🛡️ Try it risk-free for 180 days, love it or get your money back</p>
-          <img src={paymentIcons.url} alt="Accepted payments: American Express, Apple Pay, Diners Club, Discover, Mastercard, Maestro, Shop Pay and Visa" className="mt-3 md:mt-4 mx-auto block w-full max-w-[280px] md:max-w-[520px] h-auto" width={1026} height={72} />
+          <img src={paymentIcons} alt="Accepted payments: American Express, Apple Pay, Diners Club, Discover, Mastercard, Maestro, Shop Pay and Visa" className="mt-3 md:mt-4 mx-auto block w-full max-w-[280px] md:max-w-[520px] h-auto" width={1026} height={72} />
           <FeaturedReview className="md:hidden mt-4" />
           <div id="details" className="mt-4 md:mt-6 space-y-3">
             {(Object.keys(tabs) as (keyof typeof tabs)[]).map((t) => (
@@ -273,7 +273,7 @@ export default function PdpV3() {
 
       {/* 5 Benefits */}
       <PowderIngredientSection />
-      <PowderBenefitsLayouts layout="editorial-center" pouchUrl={pouch.url} photoUrl={mainPhoto.url} />
+      <PowderBenefitsLayouts layout="editorial-center" pouchUrl={pouch} photoUrl={mainPhoto} />
       <PowderPublishedResearch />
 
       {/* 6 Reviews */}
@@ -295,7 +295,7 @@ export default function PdpV3() {
       </section>
 
       {/* 8 Comparison */}
-      <ComparisonAlternate features={compare} pouchUrl={pouch.url} overlapPouch />
+      <ComparisonAlternate features={compare} pouchUrl={pouch} overlapPouch />
 
       {/* 9 FAQ */}
       <section id="faq" className="bg-background py-16 md:py-24">
@@ -337,7 +337,7 @@ export default function PdpV3() {
             >BUY NOW AND SAVE UP TO 60%</Button>
           </div>
           <div className="min-w-0 rounded-lg overflow-hidden">
-            <img src={kitchenLifestyle.url} alt="Woman holding UriRose D-Mannose Powder in a bright kitchen" className="block w-full h-auto" loading="lazy" />
+            <img src={kitchenLifestyle} alt="Woman holding UriRose D-Mannose Powder in a bright kitchen" className="block w-full h-auto" loading="lazy" />
           </div>
         </div>
       </section>
@@ -345,7 +345,7 @@ export default function PdpV3() {
       {/* 11 Footer */}
       <footer style={{ background: "#E8E4E0", color: C.text, borderTop: `1px solid ${C.coral}33` }} className="py-12 px-5">
         <div className="max-w-[1100px] mx-auto grid md:grid-cols-3 gap-8 text-[17px]">
-          <img src={uriRoseLogo.url} alt="UriRose" className="h-11 w-auto" />
+          <img src={uriRoseLogo} alt="UriRose" className="h-11 w-auto" />
           <div className="space-y-1"><div style={{ color: C.dark, fontWeight: 600 }}>Quick Links</div><div>Returns & Refunds</div><div>Shipping</div><div>Contact</div></div>
           <div><div style={{ color: C.dark, fontWeight: 600 }}>180-Day Money-Back Guarantee</div><div className="mt-1">Made in Canada</div><div className="mt-3 tracking-wide">VISA · MC · AMEX · PayPal</div></div>
         </div>

@@ -1,12 +1,12 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import cranberryImg from "@/assets/dmannose-cranberry.png.asset.json";
+import cranberryImg from "@/assets/dmannose-cranberry.png";
 import logo from "@/assets/logo.png";
-import lifestylePhoto from "@/assets/women-holding-bottle.png.asset.json";
-import paymentIcons from "@/assets/payment-icons.webp.asset.json";
-import packageBottle from "@/assets/hln-dmannose-bottle-60caps.png.asset.json";
-import package3Pack from "@/assets/hln-dmannose-3-pack.png.asset.json";
-import package6Pack from "@/assets/hln-dmannose-6-pack.png.asset.json";
+import lifestylePhoto from "@/assets/women-holding-bottle.png";
+import paymentIcons from "@/assets/payment-icons.webp";
+import packageBottle from "@/assets/hln-dmannose-bottle-60caps.png";
+import package3Pack from "@/assets/hln-dmannose-3-pack.png";
+import package6Pack from "@/assets/hln-dmannose-6-pack.png";
 import { Button } from "@/components/ui/button";
 import ComparisonAlternate from "@/components/ComparisonAlternate";
 
@@ -29,9 +29,9 @@ const images = [
 ];
 
 const packages = [
-  { name: "1 Bottle", sub: "60 Day Supply", total: 29.99, compare: 39.99, save: "", tag: "", freeShip: false, img: packageBottle.url, alt: "1 bottle of D-Mannose" },
-  { name: "3 Bottles", sub: "180 Day Supply", total: 69.99, compare: 89.97, save: "Save 22%", tag: "Most Popular", freeShip: true, img: package3Pack.url, alt: "3 bottles of D-Mannose" },
-  { name: "6 Bottles", sub: "360 Day Supply", total: 119.99, compare: 179.94, save: "Save 33%", tag: "Best Value", freeShip: true, img: package6Pack.url, alt: "6 bottles of D-Mannose" },
+  { name: "1 Bottle", sub: "60 Day Supply", total: 29.99, compare: 39.99, save: "", tag: "", freeShip: false, img: packageBottle, alt: "1 bottle of D-Mannose" },
+  { name: "3 Bottles", sub: "180 Day Supply", total: 69.99, compare: 89.97, save: "Save 22%", tag: "Most Popular", freeShip: true, img: package3Pack, alt: "3 bottles of D-Mannose" },
+  { name: "6 Bottles", sub: "360 Day Supply", total: 119.99, compare: 179.94, save: "Save 33%", tag: "Best Value", freeShip: true, img: package6Pack, alt: "6 bottles of D-Mannose" },
 ];
 
 const bullets = [
@@ -218,7 +218,7 @@ export default function PdpV4() {
           <CoralBtn className="w-full mt-3 tracking-wide">ADD TO CART | ${p.total.toFixed(2)}</CoralBtn>
           <p className="text-center text-sm mt-2">Try it risk-free for 180 days, love it or get your money back</p>
           <img
-            src={paymentIcons.url}
+            src={paymentIcons}
             alt="Accepted payments: American Express, Apple Pay, Diners Club, Discover, Mastercard, Maestro, Shop Pay and Visa"
             className="mt-4 mx-auto block w-full max-w-[520px] h-auto"
             width={1026}
@@ -264,7 +264,7 @@ export default function PdpV4() {
           <div className="mt-12 grid md:grid-cols-[1fr_auto_1fr] gap-10 md:gap-14 items-center">
             <div className="space-y-5 order-2 md:order-1">{benefitsL.map((b) => <Benefit key={b.t} b={b} align="left" />)}</div>
             <div className="order-1 md:order-2 mx-auto w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden">
-              <img src={cranberryImg.url} alt="D-Mannose with cranberries" className="w-full h-full object-cover" />
+              <img src={cranberryImg} alt="D-Mannose with cranberries" className="w-full h-full object-cover" />
             </div>
             <div className="space-y-5 order-3">{benefitsR.map((b) => <Benefit key={b.t} b={b} align="right" />)}</div>
           </div>
@@ -335,7 +335,7 @@ export default function PdpV4() {
             >BUY NOW AND SAVE</Button>
           </div>
           <div className="min-w-0 rounded-lg overflow-hidden">
-            <img src={lifestylePhoto.url} alt="Woman holding a bottle of D-Mannose" className="block w-full h-auto" loading="lazy" />
+            <img src={lifestylePhoto} alt="Woman holding a bottle of D-Mannose" className="block w-full h-auto" loading="lazy" />
           </div>
         </div>
       </section>

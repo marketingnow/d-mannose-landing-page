@@ -1,4 +1,4 @@
-import ingredientPhoto from "@/assets/dmannose-pure-ingredient.png.asset.json";
+import ingredientPhoto from "@/assets/dmannose-pure-ingredient.png";
 
 export const powderFormula = {
   ingredients: ["D-Mannose"],
@@ -13,7 +13,7 @@ export default function PowderIngredientSection() {
           <h2 id="powder-ingredient-title" className="text-[30px] font-medium leading-tight md:text-[40px] [text-wrap:balance]">One Pure Ingredient. <span className="text-primary">D-Mannose.</span></h2>
         </header>
         <div className="mt-10 grid items-center gap-8 md:grid-cols-2 md:gap-12 lg:gap-16">
-          <img src={ingredientPhoto.url} alt="Fine white powder in a glass dish beside a measuring scoop" width={1254} height={1254} loading="lazy" className="aspect-square w-full rounded-lg object-cover" />
+          <img src={ingredientPhoto} alt="Fine white powder in a glass dish beside a measuring scoop" width={1254} height={1254} loading="lazy" className="aspect-square w-full rounded-lg object-cover" />
           <div className="min-w-0">
             <p className="text-sm font-semibold uppercase text-primary">100% pure formula</p>
             <h3 className="mt-3 text-[32px] font-medium leading-tight lg:text-[44px]">{powderFormula.ingredients.join(", ")}</h3>

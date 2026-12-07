@@ -1,8 +1,8 @@
 import { Check, ShieldCheck, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import pouchPhoto from "@/assets/urirose-dmannose-pouch-cutout-v2.webp.asset.json";
+import pouchPhoto from "@/assets/urirose-dmannose-pouch-cutout-v2.webp";
 
-export default function ComparisonAlternate({ features, pouchUrl = pouchPhoto.url, overlapPouch = false }: { features: string[]; pouchUrl?: string; overlapPouch?: boolean }) {
+export default function ComparisonAlternate({ features, pouchUrl = pouchPhoto, overlapPouch = false }: { features: string[]; pouchUrl?: string; overlapPouch?: boolean }) {
   return (
     <section id="compare" aria-labelledby="compare-alternate-title" className="pdp-v4-comparison-alternate scroll-mt-20 bg-background text-primary pt-8 pb-16 md:pt-10 md:pb-20">
       <div className="mx-auto max-w-[1200px] px-5 md:px-10 grid lg:grid-cols-[0.85fr_1.15fr] gap-12 lg:gap-10 items-center">
