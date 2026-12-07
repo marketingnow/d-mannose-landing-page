@@ -21,7 +21,6 @@
 - [ ] Replace the centered editorial photo when the user supplies their chosen image.
 - [x] Add a reference-inspired single-ingredient D-Mannose showcase above v3's centered benefits, using the existing burgundy and blush palette.
 - [x] Correct the research band to a distinct deep-burgundy photo-backed split layout with 2×2 facts and a package CTA.
-- [ ] Replace product facts with approved clinical study figures or wording when supplied by the user.
 - [x] Remove the wide white strip and separate v3 sections with alternating light backgrounds and consistent straight hairline dividers.
 - [x] Add an isolated published-research section inspired by the supplied reference, with six linked publications, early-study figures, balanced evidence context and a package-scroll CTA.
-- [x] Restyle the v3 research section to the page palette and fonts, with blush stat cards instead of circles and larger text.
+- [x] Restyle the v3 research section to the page palette and fonts, with blush stat cards instead of circles and larger text.- [x] Remove the dark Clinical Studies band above v3's One Pure Ingredient section.

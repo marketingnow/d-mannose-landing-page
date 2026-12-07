@@ -257,19 +257,11 @@ All colors MUST be HSL.
     .research-study-card:hover { transform: none; }
   }
 
-  .powder-research-band {
-    --background: 353.5 51.6% 23%;
-    --foreground: 0 0% 100%;
-    --secondary: 9 58% 94%;
-    --secondary-foreground: 353.5 51.6% 28%;
-  }
-
   .pdp-v3-page {
     --section-divider: 353.5 25% 82%;
   }
 
-  .pdp-v3-page > section,
-  .pdp-v3-page .powder-research-band {
+  .pdp-v3-page > section {
     border-top: 1px solid hsl(var(--section-divider));
   }
 
@@ -299,10 +291,6 @@ All colors MUST be HSL.
 
   .pdp-v3-page .pdp-v3-press-logo {
     filter: brightness(0) opacity(0.55);
-  }
-
-  .pdp-v3-page .powder-research-band + div {
-    border-top: 1px solid hsl(var(--section-divider));
   }
 
   .pdp-v4-comparison {
