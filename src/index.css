@@ -241,7 +241,20 @@ All colors MUST be HSL.
     letter-spacing: 0;
   }
 
-  .research-study-card { box-shadow: var(--research-card-shadow); }
+  .research-study-card {
+    box-shadow: var(--research-card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .research-study-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px hsl(var(--foreground) / 0.1);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .research-study-card { transition: none; }
+    .research-study-card:hover { transform: none; }
+  }
 
   .powder-research-band {
     --background: 353.5 51.6% 23%;
