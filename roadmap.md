@@ -24,3 +24,4 @@
 - [x] Remove the wide white strip and separate v3 sections with alternating light backgrounds and consistent straight hairline dividers.
 - [x] Add an isolated published-research section inspired by the supplied reference, with six linked publications, early-study figures, balanced evidence context and a package-scroll CTA.
 - [x] Restyle the v3 research section to the page palette and fonts, with blush stat cards instead of circles and larger text.- [x] Remove the dark Clinical Studies band above v3's One Pure Ingredient section.
+- [x] Hide the top review on phones and tighten v3's top section flow on mobile (full-width photo, larger one-line title, single-column benefits).

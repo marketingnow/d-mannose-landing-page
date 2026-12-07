@@ -103,10 +103,10 @@ export default function PdpV3() {
 
       {/* 3 Buy box */}
       <div className="bg-card">
-      <section className="max-w-[1500px] mx-auto px-4 md:px-8 lg:px-10 py-8 md:py-12 grid lg:grid-cols-2 gap-8 lg:gap-10 items-start">
+      <section className="max-w-[1500px] mx-auto px-4 md:px-8 lg:px-10 pt-0 pb-8 md:py-12 grid lg:grid-cols-2 gap-5 md:gap-8 lg:gap-10 items-start">
         <div className="min-w-0 lg:sticky lg:top-24 lg:self-start">
           <div>
-          <div className="relative aspect-square overflow-hidden flex items-center justify-center bg-card">
+          <div className="relative -mx-4 md:mx-0 aspect-square overflow-hidden flex items-center justify-center bg-card">
             {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain" />
               : <span style={{ color: C.coral, fontSize: 14 }}>IMAGE: {images[img].label}</span>}
             {(["‹", "›"] as const).map((a, k) => (
@@ -115,16 +115,16 @@ export default function PdpV3() {
                 style={{ background: "#fff", color: C.dark, border: `1px solid ${C.line}` }}>{a}</button>
             ))}
           </div>
-          <div className="flex gap-3 mt-4 overflow-x-auto">
+          <div className="flex gap-2 md:gap-3 mt-3 md:mt-4 overflow-x-auto">
             {images.map((im, i) => (
-              <button key={i} onClick={() => setImg(i)} className="shrink-0 w-20 h-20 md:w-24 md:h-24 rounded-lg overflow-hidden flex items-center justify-center text-xs p-0"
+              <button key={i} onClick={() => setImg(i)} className="shrink-0 w-16 h-16 md:w-24 md:h-24 rounded-lg overflow-hidden flex items-center justify-center text-xs p-0"
                 style={{ background: C.blush, border: `2px solid ${i === img ? C.coral : "transparent"}`, color: C.coral }}>
                 {im.src ? <img src={im.src} alt={im.label} className="w-full h-full object-cover" /> : im.label}
               </button>
             ))}
           </div>
           </div>
-          <div className="mt-5 rounded-xl p-5 bg-card border-4 border-[hsl(var(--surface-alt))]">
+          <div className="hidden lg:block mt-5 rounded-xl p-5 bg-card border-4 border-[hsl(var(--surface-alt))]">
             <div className="flex justify-between items-center text-[17px]">
               <span style={{ color: C.dark, fontWeight: 600 }}>Michelle T. <span style={{ color: "#2E8B2E", fontWeight: 400 }}>✓ Verified</span></span><Stars />
             </div>
@@ -134,12 +134,12 @@ export default function PdpV3() {
 
         <div className="pdp-v3-purchase min-w-0">
           <a href="#reviews" className="inline-flex flex-wrap items-center gap-2 rounded-full bg-[hsl(var(--surface-alt))] px-4 py-1.5 text-sm font-semibold text-foreground"><Stars /><span>4.9/5 (2,847 Reviews)</span></a>
-          <h1 className="mt-4 pb-4 border-b border-border whitespace-nowrap text-[17px] min-[375px]:text-[19px] sm:text-[28px] md:text-[26px] xl:text-[32px]" style={{ fontFamily: serif, color: C.dark, lineHeight: 1.1, fontWeight: 500, letterSpacing: 0 }}>D-Mannose Powder 2,000mg</h1>
+          <h1 className="mt-3 md:mt-4 pb-4 border-b border-border whitespace-nowrap text-[clamp(20px,6.4vw,30px)] md:text-[26px] xl:text-[32px]" style={{ fontFamily: serif, color: C.dark, lineHeight: 1.1, fontWeight: 500, letterSpacing: 0 }}>D-Mannose Powder 2,000mg</h1>
           <p className="mt-4 text-[17px] leading-7 font-semibold text-[hsl(var(--product-body))]">Pure Bladder & Urinary Tract Support</p>
-          <ul aria-label="Powder benefits" className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 text-[17px] leading-snug">
+          <ul aria-label="Powder benefits" className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5 sm:gap-y-3 text-[17px] leading-snug">
             {bullets.map((b) => <li key={b} className="min-w-0 flex items-start gap-2"><span aria-hidden className="mt-1 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-primary text-[10px] text-primary-foreground">✓</span><span>{b}</span></li>)}
           </ul>
-          <div className="mt-6 py-5 flex items-baseline gap-3 border-y border-border">
+          <div className="mt-5 md:mt-6 py-4 md:py-5 flex items-baseline gap-3 border-y border-border">
             <span className="text-[22px] text-primary font-semibold" style={{ fontFamily: serif }}>${p.total.toFixed(2)}</span>
             <span className="line-through text-sm text-muted-foreground">${p.compare.toFixed(2)}</span>
           </div>
