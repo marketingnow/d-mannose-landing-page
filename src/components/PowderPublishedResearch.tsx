@@ -38,7 +38,7 @@ export default function PowderPublishedResearch() {
         </header>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-12">
-          {stats.map((stat) => <div key={stat.value} data-testid="research-stat-card" className="flex flex-col rounded-lg border border-border border-l-4 border-l-primary bg-[hsl(var(--surface-alt))] p-6">
+          {stats.map((stat) => <div key={stat.value} data-testid="research-stat-card" className="flex flex-col rounded-lg border border-border bg-[hsl(var(--surface-alt))] p-6">
             <p className="flex flex-wrap items-baseline gap-x-2 text-primary">
               <span className="research-number text-[48px] md:text-[54px] font-semibold leading-none">{stat.value}</span>
               <span className="text-[20px] font-bold">{stat.unit}</span>
@@ -52,7 +52,7 @@ export default function PowderPublishedResearch() {
           <h3 className="text-[28px] md:text-[32px] font-medium">Explore the Research</h3>
         </div>
         <div className="grid md:grid-cols-3 gap-5">
-          {studies.map((study) => <article key={study.url} className="research-study-card bg-card border border-border border-t-[3px] border-t-primary rounded-lg p-6 md:p-7 flex flex-col min-w-0">
+          {studies.map((study) => <article key={study.url} className="research-study-card bg-card border border-border rounded-lg p-6 md:p-7 flex flex-col min-w-0">
             <span className="self-start inline-flex gap-1.5 items-center rounded-full bg-[hsl(var(--surface-alt))] text-primary px-3 py-1 text-[15px] font-bold"><BookOpen size={16} aria-hidden />{study.badge}</span>
             <p className="mt-5 text-[15px] font-bold leading-snug">{study.journal} · {study.year}</p>
             <h4 className="mt-3 text-[22px] font-medium leading-snug">{study.title}</h4>

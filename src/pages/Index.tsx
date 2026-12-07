@@ -820,7 +820,7 @@ const Index = () => {
                 const Icon = item.icon;
                 return (
                   <Reveal key={item.step} delay={index * 70}>
-                    <div className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] border-t-[3px] border-t-[#C8564E] bg-[#FAF8F6] p-8 text-left">
+                    <div className="hover-lift h-full rounded-[12px] border border-[#E8E4E0] bg-[#FAF8F6] p-8 text-left">
                       <IconCircle className="mb-4">
                         <Icon />
                       </IconCircle>
