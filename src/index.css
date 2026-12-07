@@ -97,6 +97,12 @@ All colors MUST be HSL.
     --muted-foreground: 26 7% 40%;
   }
 
+  @media (max-width: 767px) {
+    .pdp-v3-purchase {
+      --muted-foreground: var(--product-body);
+    }
+  }
+
   .powder-benefits-variation {
     --primary: var(--brand-green);
     --ring: var(--brand-green);

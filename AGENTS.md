@@ -13,3 +13,4 @@
 - V3's single-ingredient showcase is isolated above Benefits and uses an ingredient-only photograph so product photos and other page versions remain unchanged.
 - V3 section transitions are styled under its page scope with thin straight borders and alternating surfaces so shared components do not change other versions.
 - V3's published research section scopes its own theme tokens and inherits the page's fonts, so its palette and type follow the v3 page while its styling stays isolated.
+- PDP v3's phone-only buy-box elements (benefit tiles, dots, short bullets, savings pill, in-button guarantee, moved review) are separate md:hidden copies beside the desktop ones, so the under-768px layout can change without altering desktop.

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import uriRoseLogo from "@/assets/uri-rose-logo.png.asset.json";
 import pouch from "@/assets/urirose-powder-offer-pouch.png.asset.json";
@@ -12,6 +12,7 @@ import PowderBenefitsLayouts from "@/components/PowderBenefitsLayouts";
 import PowderIngredientSection from "@/components/PowderIngredientSection";
 import PowderPublishedResearch from "@/components/PowderPublishedResearch";
 import { Button } from "@/components/ui/button";
+import { GlassWater, Scale, ShieldCheck } from "lucide-react";
 
 const C = { coral: "#A33440", coralHover: "#8C2B36", deep: "#7A2730", off: "#FAF8F6", blush: "#FBF0EE", text: "hsl(var(--product-body))", muted: "#6E655E", dark: "#1C1C1C", line: "#E8E4E0" };
 const serif = "'Clash Grotesk', 'Satoshi', sans-serif";
@@ -35,6 +36,21 @@ const bullets = [
   "Helps flush unwanted bacteria naturally",
   "2,000mg pure D-Mannose per scoop, no fillers",
   "Quick-dissolve powder, vegan, non-GMO, gluten-free",
+];
+
+const mobileTiles = [
+  { Icon: ShieldCheck, lines: ["Urinary Tract", "Support"] },
+  { Icon: Scale, lines: ["2,000 mg", "Per Scoop"] },
+  { Icon: GlassWater, lines: ["Quick-Dissolve", "Powder"] },
+];
+
+const mobileBullets = [
+  "Urinary tract support",
+  "Helps flush bacteria",
+  "2,000 mg pure D-mannose",
+  "Quick-dissolve powder",
+  "Vegan & non-GMO",
+  "Gluten-free, no fillers",
 ];
 
 const tabs = {
@@ -73,6 +89,17 @@ function CoralBtn({ children, className = "" }: { children: React.ReactNode; cla
   );
 }
 
+function FeaturedReview({ className }: { className: string }) {
+  return (
+    <div className={`rounded-xl p-5 bg-card border-4 border-[hsl(var(--surface-alt))] ${className}`}>
+      <div className="flex justify-between items-center text-[17px]">
+        <span style={{ color: C.dark, fontWeight: 600 }}>Michelle T. <span style={{ color: "#2E8B2E", fontWeight: 400 }}>✓ Verified</span></span><Stars />
+      </div>
+      <p className="italic mt-2 text-[17px] leading-7">"After years of recurring UTIs and rounds of antibiotics, this is the only thing that's kept me feeling normal. I won't go without it."</p>
+    </div>
+  );
+}
+
 export default function PdpV3() {
   useEffect(() => {
     const fontLink = document.createElement("link");
@@ -87,6 +114,8 @@ export default function PdpV3() {
   const [detail, setDetail] = useState<keyof typeof tabs | null>(null);
   const [faq, setFaq] = useState<number | null>(null);
   const p = packages[pkg];
+  const touchX = useRef<number | null>(null);
+  const step = (dir: 1 | -1) => setImg((cur) => (cur + dir + images.length) % images.length);
 
   return (
     <div className="pdp-v3-page" style={{ background: C.off, color: C.text, fontFamily: "'Satoshi', 'Plus Jakarta Sans', sans-serif", fontSize: 17 }}>
@@ -103,56 +132,81 @@ export default function PdpV3() {
 
       {/* 3 Buy box */}
       <div className="bg-card">
-      <section className="max-w-[1500px] mx-auto px-4 md:px-8 lg:px-10 pt-0 pb-8 md:py-12 grid lg:grid-cols-2 gap-5 md:gap-8 lg:gap-10 items-start">
+      <section className="max-w-[1500px] mx-auto px-4 md:px-8 lg:px-10 pt-3 pb-8 md:py-12 grid lg:grid-cols-2 gap-3 md:gap-8 lg:gap-10 items-start">
         <div className="min-w-0 lg:sticky lg:top-24 lg:self-start">
           <div>
-          <div className="relative -mx-4 md:mx-0 aspect-square overflow-hidden flex items-center justify-center bg-card">
-            {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain" />
-              : <span style={{ color: C.coral, fontSize: 14 }}>IMAGE: {images[img].label}</span>}
-            {(["‹", "›"] as const).map((a, k) => (
-              <button key={a} aria-label={k ? "Next image" : "Previous image"} onClick={() => setImg((img + (k ? 1 : images.length - 1)) % images.length)}
-                className={`absolute top-1/2 -translate-y-1/2 ${k ? "right-3" : "left-3"} w-10 h-10 rounded-full text-2xl flex items-center justify-center`}
-                style={{ background: "#fff", color: C.dark, border: `1px solid ${C.line}` }}>{a}</button>
+          <div className="flex gap-2 md:block">
+            <div
+              className="relative w-[68%] md:w-auto shrink-0 aspect-square overflow-hidden rounded-xl md:rounded-none flex items-center justify-center bg-card touch-pan-y"
+              onTouchStart={(e) => { touchX.current = e.touches[0].clientX; }}
+              onTouchEnd={(e) => {
+                if (touchX.current === null) return;
+                const dx = e.changedTouches[0].clientX - touchX.current;
+                touchX.current = null;
+                if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
+              }}
+            >
+              {images[img].src ? <img src={images[img].src} alt={images[img].label} className="w-full h-full object-contain" draggable={false} />
+                : <span className="px-2 text-center" style={{ color: C.coral, fontSize: 14 }}>IMAGE: {images[img].label}</span>}
+              {(["‹", "›"] as const).map((a, k) => (
+                <button key={a} aria-label={k ? "Next image" : "Previous image"} onClick={() => step(k ? 1 : -1)}
+                  className={`hidden md:flex absolute top-1/2 -translate-y-1/2 ${k ? "right-3" : "left-3"} w-10 h-10 rounded-full text-2xl items-center justify-center`}
+                  style={{ background: "#fff", color: C.dark, border: `1px solid ${C.line}` }}>{a}</button>
+              ))}
+            </div>
+            <ul aria-label="Product highlights" className="md:hidden flex-1 min-w-0 flex flex-col gap-2">
+              {mobileTiles.map(({ Icon, lines }) => (
+                <li key={lines[0]} className="flex-1 min-h-0 rounded-xl flex flex-col items-center justify-center gap-1.5 px-1 text-center" style={{ background: C.blush, color: C.dark }}>
+                  <Icon aria-hidden size={22} strokeWidth={1.5} style={{ color: C.coral }} />
+                  <span className="text-[clamp(10px,3vw,13px)] font-semibold leading-tight">{lines[0]}<br />{lines[1]}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="md:hidden w-[68%] mt-2 flex justify-center gap-2">
+            {images.map((im, i) => (
+              <button key={i} aria-label={`Show image ${i + 1}: ${im.label}`} aria-current={i === img} onClick={() => setImg(i)}
+                className="w-2 h-2 rounded-full p-0" style={{ background: i === img ? C.coral : "#D9D2CC" }} />
             ))}
           </div>
-          <div className="flex gap-2 md:gap-3 mt-3 md:mt-4 overflow-x-auto">
+          <div className="hidden md:flex gap-3 mt-4 overflow-x-auto">
             {images.map((im, i) => (
-              <button key={i} onClick={() => setImg(i)} className="shrink-0 w-16 h-16 md:w-24 md:h-24 rounded-lg overflow-hidden flex items-center justify-center text-xs p-0"
+              <button key={i} onClick={() => setImg(i)} className="shrink-0 w-24 h-24 rounded-lg overflow-hidden flex items-center justify-center text-xs p-0"
                 style={{ background: C.blush, border: `2px solid ${i === img ? C.coral : "transparent"}`, color: C.coral }}>
                 {im.src ? <img src={im.src} alt={im.label} className="w-full h-full object-cover" /> : im.label}
               </button>
             ))}
           </div>
           </div>
-          <div className="hidden lg:block mt-5 rounded-xl p-5 bg-card border-4 border-[hsl(var(--surface-alt))]">
-            <div className="flex justify-between items-center text-[17px]">
-              <span style={{ color: C.dark, fontWeight: 600 }}>Michelle T. <span style={{ color: "#2E8B2E", fontWeight: 400 }}>✓ Verified</span></span><Stars />
-            </div>
-            <p className="italic mt-2 text-[17px] leading-7">"After years of recurring UTIs and rounds of antibiotics, this is the only thing that's kept me feeling normal. I won't go without it."</p>
-          </div>
+          <FeaturedReview className="hidden lg:block mt-5" />
         </div>
 
         <div className="pdp-v3-purchase min-w-0">
-          <a href="#reviews" className="inline-flex flex-wrap items-center gap-2 rounded-full bg-[hsl(var(--surface-alt))] px-4 py-1.5 text-sm font-semibold text-foreground"><Stars /><span>4.9/5 (2,847 Reviews)</span></a>
-          <h1 className="mt-3 md:mt-4 pb-4 border-b border-border whitespace-nowrap text-[clamp(20px,6.4vw,30px)] md:text-[26px] xl:text-[32px]" style={{ fontFamily: serif, color: C.dark, lineHeight: 1.1, fontWeight: 500, letterSpacing: 0 }}>D-Mannose Powder 2,000mg</h1>
-          <p className="mt-4 text-[17px] leading-7 font-semibold text-[hsl(var(--product-body))]">Pure Bladder & Urinary Tract Support</p>
-          <ul aria-label="Powder benefits" className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5 sm:gap-y-3 text-[17px] leading-snug">
+          <a href="#reviews" className="inline-flex items-center gap-2 whitespace-nowrap md:flex-wrap md:rounded-full md:bg-[hsl(var(--surface-alt))] md:px-4 md:py-1.5 text-sm font-semibold text-foreground"><Stars /><span className="md:hidden">Rated 4.9 • 2,847 Reviews</span><span className="hidden md:inline">4.9/5 (2,847 Reviews)</span></a>
+          <h1 className="mt-2 md:mt-4 md:pb-4 md:border-b border-border whitespace-nowrap font-bold md:font-medium text-[clamp(19px,6.2vw,24px)] md:text-[26px] xl:text-[32px]" style={{ fontFamily: serif, color: C.dark, lineHeight: 1.1, letterSpacing: 0 }}>D-Mannose Powder 2,000mg</h1>
+          <p className="md:hidden mt-2 text-[17px] leading-snug text-[hsl(var(--product-body))]">Pure bladder and urinary tract support, one scoop a day.</p>
+          <ul aria-label="Powder highlights" className="md:hidden mt-3 grid grid-cols-[auto_auto] justify-between gap-x-2 gap-y-2 text-[clamp(10px,3.2vw,14px)] leading-tight">
+            {mobileBullets.map((b) => <li key={b} className="min-w-0 flex items-center gap-1.5 whitespace-nowrap"><span aria-hidden className="flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full bg-primary text-[9px] text-primary-foreground">✓</span><span>{b}</span></li>)}
+          </ul>
+          <p className="hidden md:block mt-4 text-[17px] leading-7 font-semibold text-[hsl(var(--product-body))]">Pure Bladder & Urinary Tract Support</p>
+          <ul aria-label="Powder benefits" className="hidden md:grid mt-4 grid-cols-2 gap-x-4 gap-y-3 text-[17px] leading-snug">
             {bullets.map((b) => <li key={b} className="min-w-0 flex items-start gap-2"><span aria-hidden className="mt-1 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-primary text-[10px] text-primary-foreground">✓</span><span>{b}</span></li>)}
           </ul>
-          <div className="mt-5 md:mt-6 py-4 md:py-5 flex items-baseline gap-3 border-y border-border">
-            <span className="text-[22px] text-primary font-semibold" style={{ fontFamily: serif }}>${p.total.toFixed(2)}</span>
+          <div className="mt-3 md:mt-6 py-3 md:py-5 flex items-center md:items-baseline gap-3 border-y border-border">
+            <span className="text-[28px] md:text-[22px] leading-none text-primary font-semibold" style={{ fontFamily: serif }}>${p.total.toFixed(2)}</span>
             <span className="line-through text-sm text-muted-foreground">${p.compare.toFixed(2)}</span>
+            <span className="md:hidden rounded-full bg-primary text-primary-foreground text-xs font-semibold px-2.5 py-1">Save ${Math.floor(p.compare - p.total)}</span>
           </div>
-          <div id="packages" aria-label="Pouch packages" className="mt-5 scroll-mt-24 flex flex-col gap-3">
+          <div id="packages" aria-label="Pouch packages" className="mt-4 md:mt-5 scroll-mt-24 flex flex-col gap-3">
             <span id="deal" className="block h-0 scroll-mt-24" aria-hidden />
             {packages.map((x, i) => {
               const savings = (x.compare - x.total).toFixed(2);
               const on = i === pkg;
               return (
                 <Button key={x.name} variant="ghost" aria-label={x.name} aria-pressed={on} onClick={() => setPkg(i)}
-                  className={`relative w-full h-auto min-h-28 text-left whitespace-normal rounded-lg px-3 sm:px-5 py-4 flex items-center gap-3 sm:gap-4 border hover:bg-[hsl(var(--surface-alt))] hover:text-foreground ${x.tag ? "mt-2" : ""} ${on ? "bg-[hsl(var(--surface-alt))] border-primary" : "bg-card border-border"}`}>
+                  className={`relative w-full h-auto min-h-28 text-left whitespace-normal rounded-lg px-3 sm:px-5 py-4 flex flex-wrap items-center gap-x-3 gap-y-3 sm:gap-x-4 border hover:bg-[hsl(var(--surface-alt))] hover:text-foreground ${x.tag ? "mt-2" : ""} ${on ? "bg-[hsl(var(--surface-alt))] border-primary" : "bg-card border-border"}`}>
                   {x.tag && <span className={`absolute -top-3 right-4 whitespace-nowrap text-sm font-semibold px-3 py-0.5 rounded-full border border-primary ${i === 1 ? "bg-primary text-primary-foreground" : "bg-[hsl(var(--surface-alt))] text-primary"}`}>{x.tag}</span>}
-                  <span className="w-16 h-16 sm:w-20 sm:h-20 rounded-lg shrink-0 flex items-center justify-center overflow-hidden bg-card">
+                  <span className="w-14 h-14 md:w-20 md:h-20 rounded-lg shrink-0 flex items-center justify-center overflow-hidden bg-card">
                     <img src={x.image} alt={`${x.count} ${x.count === 1 ? "pouch" : "pouches"} of UriRose D-Mannose Powder`} width={80} height={80} className="w-full h-full object-contain" />
                   </span>
                   <span className="flex-1 min-w-0">
@@ -164,21 +218,23 @@ export default function PdpV3() {
                     <span className="block text-primary font-semibold text-[20px]" style={{ fontFamily: serif }}>${x.total.toFixed(2)}</span>
                     <span className="block text-muted-foreground text-[17px] line-through mt-1">${x.compare.toFixed(2)}</span>
                   </span>
+                  {i === 1 && <span className="md:hidden basis-full border-t border-border pt-2.5 flex items-center gap-2 text-sm font-semibold text-foreground"><span aria-hidden className="flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] text-primary-foreground">✓</span>FREE Gift Included</span>}
                 </Button>
               );
             })}
           </div>
-          <div className="mt-5 rounded-lg py-2.5 px-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[15px] bg-[hsl(var(--surface-warm))]">
+          <div className="mt-4 md:mt-5 rounded-lg py-2.5 px-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[15px] bg-[hsl(var(--surface-warm))]">
             <span className="inline-flex items-center gap-2" style={{ color: C.coral, fontWeight: 700 }}>
               <span aria-hidden className="w-2 h-2 rounded-full" style={{ background: C.coral }} />
               Only 7 left in stock
             </span>
             <span className="text-foreground font-semibold">Ships within 2 days</span>
           </div>
-          <CoralBtn className="w-full mt-3 tracking-wide">ADD TO CART · ${p.total.toFixed(2)}</CoralBtn>
-          <p className="text-center text-sm mt-2">🛡️ Try it risk-free for 180 days, love it or get your money back</p>
-          <img src={paymentIcons.url} alt="Accepted payments: American Express, Apple Pay, Diners Club, Discover, Mastercard, Maestro, Shop Pay and Visa" className="mt-4 mx-auto block w-full max-w-[520px] h-auto" width={1026} height={72} />
-          <div id="details" className="mt-6 space-y-3">
+          <CoralBtn className="w-full mt-3 tracking-wide">ADD TO CART · ${p.total.toFixed(2)}<span className="md:hidden block mt-0.5 text-xs font-normal tracking-normal">180-Day Money-Back Guarantee</span></CoralBtn>
+          <p className="hidden md:block text-center text-sm mt-2">🛡️ Try it risk-free for 180 days, love it or get your money back</p>
+          <img src={paymentIcons.url} alt="Accepted payments: American Express, Apple Pay, Diners Club, Discover, Mastercard, Maestro, Shop Pay and Visa" className="mt-3 md:mt-4 mx-auto block w-full max-w-[280px] md:max-w-[520px] h-auto" width={1026} height={72} />
+          <FeaturedReview className="md:hidden mt-4" />
+          <div id="details" className="mt-4 md:mt-6 space-y-3">
             {(Object.keys(tabs) as (keyof typeof tabs)[]).map((t) => (
               <div key={t} className="rounded-lg bg-card border border-border">
                 <Button variant="ghost" aria-expanded={detail === t} aria-controls={`powder-detail-${t.replace(/ /g, "-")}`}

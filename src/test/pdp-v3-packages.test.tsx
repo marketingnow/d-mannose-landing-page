@@ -16,7 +16,7 @@ it.each([
   expect(within(bundle).getByText(`$${compare}`)).toBeInTheDocument();
   expect(within(bundle).getByText(`You save $${savings}`)).toBeInTheDocument();
   fireEvent.click(bundle);
-  expect(screen.getByRole("button", { name: `ADD TO CART · $${total}` })).toBeInTheDocument();
+  expect(screen.getByRole("button", { name: new RegExp(`^ADD TO CART · \\$${total.replace(".", "\\.")}`) })).toBeInTheDocument();
 });
 
 it.each([
@@ -27,4 +27,14 @@ it.each([
   render(<MemoryRouter><PdpV3 /></MemoryRouter>);
   const bundle = screen.getByRole("button", { name });
   expect(within(bundle).queryByText("Free Shipping") !== null).toBe(freeShipping);
+});
+
+it.each([
+  { name: "Buy 1", badge: "Save $10" },
+  { name: "Buy 2 + Free Gift", badge: "Save $30" },
+  { name: "Buy 3 + Free Gift", badge: "Save $60" },
+])("shows the whole-dollar savings badge for $name", ({ name, badge }) => {
+  render(<MemoryRouter><PdpV3 /></MemoryRouter>);
+  fireEvent.click(screen.getByRole("button", { name }));
+  expect(screen.getByText(badge)).toBeInTheDocument();
 });
