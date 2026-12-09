@@ -11,6 +11,7 @@ import ComparisonAlternate from "@/components/ComparisonAlternate";
 import PowderBenefitsLayouts from "@/components/PowderBenefitsLayouts";
 import PowderIngredientSection from "@/components/PowderIngredientSection";
 import PowderPublishedResearch from "@/components/PowderPublishedResearch";
+import PowderTimeline from "@/components/PowderTimeline";
 import { Button } from "@/components/ui/button";
 import { GlassWater, Scale, ShieldCheck } from "lucide-react";
 
@@ -274,6 +275,7 @@ export default function PdpV3() {
       {/* 5 Benefits */}
       <PowderIngredientSection />
       <PowderBenefitsLayouts layout="editorial-center" pouchUrl={pouch} photoUrl={mainPhoto} />
+      <PowderTimeline />
       <PowderPublishedResearch />
 
       {/* 6 Reviews */}

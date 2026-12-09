@@ -15,3 +15,4 @@
 - V3's published research section scopes its own theme tokens and inherits the page's fonts, so its palette and type follow the v3 page while its styling stays isolated.
 - PDP v3's phone-only buy-box elements (benefit tiles, dots, short bullets, savings pill, in-button guarantee, moved review) are separate md:hidden copies beside the desktop ones, so the under-768px layout can change without altering desktop.
 - Site images are real files in src/assets imported directly by Vite (no .asset.json pointers), so a clone of the repo contains every image the pages use.
+- V3's timeline is an isolated component with milestone content separate from markup and the existing powder section theme, so copy can change without affecting other sections or page versions.
