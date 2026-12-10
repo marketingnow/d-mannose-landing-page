@@ -226,6 +226,11 @@ All colors MUST be HSL.
     letter-spacing: 0;
   }
 
+  .powder-timeline {
+    --surface-alt: 9 62% 96%;
+    --timeline-card-shadow: 0 10px 30px hsl(var(--primary) / 0.07);
+  }
+
   .powder-published-research {
     --primary: 353.5 51.6% 42.2%;
     --primary-foreground: 0 0% 100%;

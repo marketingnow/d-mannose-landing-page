@@ -1,59 +1,77 @@
-import { CalendarCheck, CalendarDays, Check, ClipboardCheck, GlassWater } from "lucide-react";
+import { CalendarDays, Check, Clock3, GlassWater, RefreshCw, ShieldCheck, Sparkles } from "lucide-react";
+
+const powderTimelineSources = [
+  { id: 1, label: "Absorption and the one-hour timing", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939087/" },
+  { id: 2, label: "Absorption, E. coli hooks (FimH) and the rinse-out", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7982833/" },
+  { id: 3, label: "Bacteria hiding in the bladder lining · Rosen 2007", url: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040329" },
+  { id: 4, label: "Daily 2 g for 6 months · Kranjčec 2014", url: "https://pubmed.ncbi.nlm.nih.gov/23633128/" },
+];
 
 export const powderTimelineMilestones = [
-  { unit: "Weeks", start: 1, end: 2, title: "Getting started", text: "Set aside a moment each day for your D-Mannose routine.", Icon: GlassWater },
-  { unit: "Weeks", start: 3, end: 4, title: "Building consistency", text: "Check in on your routine and keep track of how you feel.", Icon: CalendarCheck },
-  { unit: "Month", start: 2, end: 2, title: "Checking in", text: "Reflect on your experience and what works for your daily routine.", Icon: ClipboardCheck },
-  { unit: "Month", start: 3, end: 3, title: "Your ongoing routine", text: "Keep making time for your daily routine.", Icon: CalendarCheck },
+  { unit: "Hour", start: 1, end: 1, period: "First hour", title: "It reaches your bladder", text: "D-mannose is a natural sugar that your body doesn't burn for energy. Within about an hour, much of it passes into your urine, which is right where it's needed.", sourceIds: [1, 2], Icon: GlassWater },
+  { unit: "Week", start: 1, end: 1, period: "Week 1", title: "Bacteria lose their grip", text: "Most UTIs start with E. coli, which use tiny hooks to cling to the bladder wall. D-mannose latches onto those hooks, so the bacteria get rinsed out when you pee instead of settling in.", sourceIds: [2], Icon: ShieldCheck },
+  { unit: "Month", start: 1, end: 1, period: "Month 1", title: "The risky moments are covered", text: "Sex, travel and not drinking enough are common triggers. With one scoop a day, D-mannose is already there when those moments happen, not after.", sourceIds: [], Icon: CalendarDays },
+  { unit: "Months", start: 2, end: 3, period: "Months 2–3", title: "Working on why UTIs come back", text: "UTIs often return because bacteria hide in the bladder lining or travel back from the gut. Taking it daily helps stop each new wave from taking hold.", sourceIds: [3], Icon: RefreshCw },
+  { unit: "Months", start: 4, end: 6, period: "Months 4–6", title: "Time for your bladder to reset", text: "The bladder lining renews slowly, over many months. That's why the research used a daily 6-month routine, and the 6 Month Supply is built to match it.", sourceIds: [4], Icon: Sparkles },
 ];
 
 export default function PowderTimeline() {
   return (
-    <section id="powder-timeline" aria-labelledby="powder-timeline-title" className="powder-benefits-options relative overflow-hidden bg-card text-foreground">
-      <div aria-hidden="true" className="pointer-events-none absolute -left-40 top-1/3 h-96 w-96 rounded-full bg-primary/5 blur-3xl" />
-      <div aria-hidden="true" className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-primary/5 blur-3xl" />
-
-      <div className="relative mx-auto max-w-[1100px] px-6 py-16 md:px-10 md:py-[100px]">
-        <header className="mx-auto max-w-[720px] text-center">
-          <h2 id="powder-timeline-title" className="text-[32px] font-medium leading-[1.12] md:text-[44px]">
-            Your daily routine, <span className="font-display italic text-primary">over time.</span>
+    <section id="powder-timeline" aria-labelledby="powder-timeline-title" className="powder-benefits-options powder-timeline bg-surface-alt text-foreground">
+      <div className="mx-auto max-w-[1100px] px-6 py-16 md:px-10 md:py-[100px]">
+        <header className="mx-auto max-w-[800px] text-center">
+          <p className="text-sm font-bold uppercase text-primary">What to expect</p>
+          <h2 id="powder-timeline-title" className="mt-4 text-[34px] font-semibold leading-[1.12] md:text-[48px]">
+            Your daily routine, <span className="text-primary">over time.</span>
           </h2>
+          <p className="mx-auto mt-5 max-w-[670px] text-[18px] leading-relaxed md:text-[20px]">Recurring UTIs follow a pattern, and breaking a pattern takes time. Here's how the 6 months add up.</p>
         </header>
 
-        <ol className="relative mx-auto mt-12 max-w-[940px] space-y-8 md:mt-16 md:space-y-6">
-          <div aria-hidden="true" className="absolute bottom-5 left-7 top-5 w-0.5 -translate-x-1/2 rounded-full bg-primary/20 md:left-1/2" />
-
-          {powderTimelineMilestones.map(({ unit, start, end, title, text, Icon }, index) => {
+        <ol className="relative mx-auto mt-12 max-w-[1000px] space-y-8 before:absolute before:bottom-10 before:left-4 before:top-6 before:w-0.5 before:-translate-x-1/2 before:bg-primary/40 before:content-[''] md:mt-16 md:space-y-10 md:before:bottom-[140px] md:before:left-1/2 md:before:top-[140px]">
+          {powderTimelineMilestones.map(({ unit, start, period, title, text, sourceIds, Icon }, index) => {
             const cardOnLeft = index % 2 === 1;
 
             return (
-              <li key={`${unit}-${start}`} className="relative pl-[72px] md:grid md:min-h-[190px] md:grid-cols-[minmax(0,1fr)_88px_minmax(0,1fr)] md:items-center md:pl-0">
-                <span className="absolute left-0 top-1 z-10 flex h-14 w-14 items-center justify-center rounded-full border border-primary/20 bg-card shadow-[0_0_0_7px_hsl(var(--card))] md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-[0_5px_16px_hsl(var(--primary)/0.24)]">
-                    <Check size={19} strokeWidth={2.5} aria-hidden="true" />
-                  </span>
+              <li key={`${unit}-${start}`} className="relative pl-11 md:grid md:min-h-[280px] md:grid-cols-[minmax(0,1fr)_80px_minmax(0,1fr)] md:items-center md:pl-0">
+                <span className="absolute left-0 top-1 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground ring-[6px] ring-surface-alt md:left-1/2 md:top-1/2 md:h-12 md:w-12 md:-translate-x-1/2 md:-translate-y-1/2">
+                  <Check className="h-4 w-4 md:h-6 md:w-6" strokeWidth={2.5} aria-hidden="true" />
                 </span>
 
-                <div className={`${cardOnLeft ? "md:col-start-3 md:justify-self-start" : "md:col-start-1 md:row-start-1 md:justify-self-end"} md:px-2`}>
-                  <p className="inline-flex items-center gap-2.5 whitespace-nowrap rounded-full border border-primary/15 bg-card px-5 py-2.5 text-[17px] font-bold uppercase tracking-[0.08em] text-foreground shadow-soft">
-                    <CalendarDays size={19} strokeWidth={1.8} className="text-primary" aria-hidden="true" />
-                    {unit} {start}{end !== start ? `–${end}` : ""}
+                <div className={`${cardOnLeft ? "md:col-start-3 md:justify-self-start" : "md:col-start-1 md:row-start-1 md:justify-self-end"}`}>
+                  <p className="inline-flex items-center gap-2 whitespace-nowrap py-1 text-[20px] font-semibold text-primary md:gap-3 md:px-3 md:text-[28px]">
+                    {index === 0 ? <Clock3 size={24} strokeWidth={1.8} aria-hidden="true" /> : <CalendarDays size={24} strokeWidth={1.8} aria-hidden="true" />}
+                    {period}
                   </p>
                 </div>
 
-                <article className={`group relative mt-3 rounded-2xl border border-primary/15 bg-gradient-to-br from-card to-[hsl(var(--surface-alt))] p-6 shadow-[var(--shadow-lift)] md:mt-0 md:p-7 ${cardOnLeft ? "md:col-start-1 md:row-start-1 md:text-right" : "md:col-start-3"}`}>
-                  <div className={`flex items-center gap-3 ${cardOnLeft ? "md:flex-row-reverse" : ""}`}>
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-primary/15 bg-card text-primary">
-                      <Icon size={22} strokeWidth={1.6} aria-hidden="true" />
-                    </span>
-                    <h3 className="text-[22px] font-semibold leading-tight md:text-[24px]">{title}</h3>
-                  </div>
-                  <p className="mt-3 text-[16px] leading-relaxed text-muted-foreground md:text-[17px]">{text}</p>
+                <article className={`relative mt-4 rounded-lg border border-primary/10 bg-card p-5 shadow-[var(--timeline-card-shadow)] md:mt-0 md:p-8 ${cardOnLeft ? "md:col-start-1 md:row-start-1" : "md:col-start-3"}`}>
+                  <span className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-surface-alt text-primary">
+                    <Icon size={26} strokeWidth={1.6} aria-hidden="true" />
+                  </span>
+                  <h3 className="text-[23px] font-semibold leading-tight text-primary md:text-[27px]">{title}</h3>
+                  <p className="mt-4 text-[17px] leading-[1.65] md:text-[19px]">{text}</p>
+                  {sourceIds.length > 0 && <p className="mt-4 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
+                    Sources:
+                    {sourceIds.map((id) => {
+                      const source = powderTimelineSources.find((item) => item.id === id);
+                      if (!source) return null;
+                      return <a key={id} href={source.url} target="_blank" rel="noopener noreferrer" aria-label={source.label} className="text-primary underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">[{id}]</a>;
+                    })}
+                  </p>}
                 </article>
               </li>
             );
           })}
         </ol>
+        <footer className="mx-auto mt-12 max-w-[800px] border-t border-primary/15 pt-7 md:mt-16">
+          <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">Helps reduce the risk of recurrent UTIs in women. Results vary.</p>
+          <details className="mt-6">
+            <summary className="cursor-pointer text-base font-semibold text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">Sources behind each step</summary>
+            <ol className="mt-4 space-y-3 text-sm leading-relaxed md:text-base">
+              {powderTimelineSources.map(({ id, label, url }) => <li key={id}><a href={url} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">[{id}] {label}</a></li>)}
+            </ol>
+          </details>
+        </footer>
       </div>
     </section>
   );

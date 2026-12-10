@@ -1,5 +1,6 @@
 # Tasks
 
+- [x] Replace v3's temporary timeline with the supplied five-step six-month copy, larger white cards on blush, and linked sources; verify desktop and phones.
 - [x] Add a 7-, 30-, and 90-day timeline to v3 with temporary, non-promissory routine wording and verify desktop/mobile layout.
 
 - [x] Replace v2's bottom lifestyle placeholder with the supplied, unchanged photo within the existing margins.
