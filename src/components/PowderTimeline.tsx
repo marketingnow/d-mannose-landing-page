@@ -17,12 +17,12 @@ export const powderTimelineMilestones = [
 
 export default function PowderTimeline() {
   return (
-    <section id="powder-timeline" aria-labelledby="powder-timeline-title" className="powder-benefits-options powder-timeline bg-surface-alt text-foreground">
+    <section id="powder-timeline" aria-labelledby="powder-timeline-title" className="powder-benefits-options powder-timeline bg-card text-foreground">
       <div className="mx-auto max-w-[1100px] px-6 py-16 md:px-10 md:py-[100px]">
         <header className="mx-auto max-w-[800px] text-center">
-          <p className="text-sm font-bold uppercase text-primary">What to expect</p>
+          <p className="text-sm font-bold uppercase text-foreground">What to expect</p>
           <h2 id="powder-timeline-title" className="mt-4 text-[34px] font-semibold leading-[1.12] md:text-[48px]">
-            Your daily routine, <span className="text-primary">over time.</span>
+            Your daily routine, <span>over time.</span>
           </h2>
           <p className="mx-auto mt-5 max-w-[670px] text-[18px] leading-relaxed md:text-[20px]">Recurring UTIs follow a pattern, and breaking a pattern takes time. Here's how the 6 months add up.</p>
         </header>
@@ -33,22 +33,22 @@ export default function PowderTimeline() {
 
             return (
               <li key={`${unit}-${start}`} className="relative pl-11 md:grid md:min-h-[280px] md:grid-cols-[minmax(0,1fr)_80px_minmax(0,1fr)] md:items-center md:pl-0">
-                <span className="absolute left-0 top-1 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground ring-[6px] ring-surface-alt md:left-1/2 md:top-1/2 md:h-12 md:w-12 md:-translate-x-1/2 md:-translate-y-1/2">
+                <span className="absolute left-0 top-1 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground ring-[6px] ring-card md:left-1/2 md:top-1/2 md:h-12 md:w-12 md:-translate-x-1/2 md:-translate-y-1/2">
                   <Check className="h-4 w-4 md:h-6 md:w-6" strokeWidth={2.5} aria-hidden="true" />
                 </span>
 
                 <div className={`${cardOnLeft ? "md:col-start-3 md:justify-self-start" : "md:col-start-1 md:row-start-1 md:justify-self-end"}`}>
-                  <p className="inline-flex items-center gap-2 whitespace-nowrap py-1 text-[20px] font-semibold text-primary md:gap-3 md:px-3 md:text-[28px]">
+                  <p className="inline-flex items-center gap-2 whitespace-nowrap py-1 text-[20px] font-semibold text-foreground md:gap-3 md:px-3 md:text-[28px]">
                     {index === 0 ? <Clock3 size={24} strokeWidth={1.8} aria-hidden="true" /> : <CalendarDays size={24} strokeWidth={1.8} aria-hidden="true" />}
                     {period}
                   </p>
                 </div>
 
-                <article className={`relative mt-4 rounded-lg border border-primary/10 bg-card p-5 shadow-[var(--timeline-card-shadow)] md:mt-0 md:p-8 ${cardOnLeft ? "md:col-start-1 md:row-start-1" : "md:col-start-3"}`}>
-                  <span className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-surface-alt text-primary">
+                <article className={`relative mt-4 rounded-lg border border-primary/10 bg-surface-alt p-5 shadow-[var(--timeline-card-shadow)] md:mt-0 md:p-8 ${cardOnLeft ? "md:col-start-1 md:row-start-1" : "md:col-start-3"}`}>
+                  <span className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-card text-primary">
                     <Icon size={26} strokeWidth={1.6} aria-hidden="true" />
                   </span>
-                  <h3 className="text-[23px] font-semibold leading-tight text-primary md:text-[27px]">{title}</h3>
+                  <h3 className="text-[23px] font-semibold leading-tight text-foreground md:text-[27px]">{title}</h3>
                   <p className="mt-4 text-[17px] leading-[1.65] md:text-[19px]">{text}</p>
                 </article>
               </li>
@@ -57,9 +57,9 @@ export default function PowderTimeline() {
         </ol>
         <footer className="mx-auto mt-12 max-w-[800px] border-t border-primary/15 pt-7 md:mt-16">
           <details className="text-center">
-            <summary className="mx-auto w-fit cursor-pointer text-base font-semibold text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">Sources behind each step</summary>
+            <summary className="mx-auto w-fit cursor-pointer text-base font-semibold text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">Sources behind each step</summary>
             <ol className="mt-4 space-y-3 text-sm leading-relaxed md:text-base">
-              {powderTimelineSources.map(({ id, label, url }) => <li key={id}><a href={url} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">[{id}] {label}</a></li>)}
+              {powderTimelineSources.map(({ id, label, url }) => <li key={id}><a href={url} target="_blank" rel="noopener noreferrer" className="text-foreground underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">[{id}] {label}</a></li>)}
             </ol>
           </details>
         </footer>
