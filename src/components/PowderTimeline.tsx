@@ -1,9 +1,10 @@
 import { CalendarCheck, CalendarDays, Check, ClipboardCheck, GlassWater } from "lucide-react";
 
 export const powderTimelineMilestones = [
-  { days: 7, title: "Getting started", text: "Set aside a moment each day for your D-Mannose routine.", Icon: GlassWater },
-  { days: 30, title: "Building consistency", text: "Check in on your routine and keep track of how you feel.", Icon: CalendarCheck },
-  { days: 90, title: "Checking in", text: "Reflect on your experience and what works for your daily routine.", Icon: ClipboardCheck },
+  { unit: "Weeks", start: 1, end: 2, title: "Getting started", text: "Set aside a moment each day for your D-Mannose routine.", Icon: GlassWater },
+  { unit: "Weeks", start: 3, end: 4, title: "Building consistency", text: "Check in on your routine and keep track of how you feel.", Icon: CalendarCheck },
+  { unit: "Month", start: 2, end: 2, title: "Checking in", text: "Reflect on your experience and what works for your daily routine.", Icon: ClipboardCheck },
+  { unit: "Month", start: 3, end: 3, title: "Your ongoing routine", text: "Keep making time for your daily routine.", Icon: CalendarCheck },
 ];
 
 export default function PowderTimeline() {
@@ -22,11 +23,11 @@ export default function PowderTimeline() {
         <ol className="relative mx-auto mt-12 max-w-[940px] space-y-8 md:mt-16 md:space-y-6">
           <div aria-hidden="true" className="absolute bottom-5 left-7 top-5 w-0.5 -translate-x-1/2 rounded-full bg-primary/20 md:left-1/2" />
 
-          {powderTimelineMilestones.map(({ days, title, text, Icon }, index) => {
+          {powderTimelineMilestones.map(({ unit, start, end, title, text, Icon }, index) => {
             const cardOnLeft = index % 2 === 1;
 
             return (
-              <li key={days} className="relative pl-[72px] md:grid md:min-h-[190px] md:grid-cols-[minmax(0,1fr)_88px_minmax(0,1fr)] md:items-center md:pl-0">
+              <li key={`${unit}-${start}`} className="relative pl-[72px] md:grid md:min-h-[190px] md:grid-cols-[minmax(0,1fr)_88px_minmax(0,1fr)] md:items-center md:pl-0">
                 <span className="absolute left-0 top-1 z-10 flex h-14 w-14 items-center justify-center rounded-full border border-primary/20 bg-card shadow-[0_0_0_7px_hsl(var(--card))] md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2">
                   <span className="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-[0_5px_16px_hsl(var(--primary)/0.24)]">
                     <Check size={19} strokeWidth={2.5} aria-hidden="true" />
@@ -36,7 +37,7 @@ export default function PowderTimeline() {
                 <div className={`${cardOnLeft ? "md:col-start-3 md:justify-self-start" : "md:col-start-1 md:row-start-1 md:justify-self-end"} md:px-2`}>
                   <p className="inline-flex items-center gap-2.5 whitespace-nowrap rounded-full border border-primary/15 bg-card px-5 py-2.5 text-[17px] font-bold uppercase tracking-[0.08em] text-foreground shadow-soft">
                     <CalendarDays size={19} strokeWidth={1.8} className="text-primary" aria-hidden="true" />
-                    {days} Days
+                    {unit} {start}{end !== start ? `–${end}` : ""}
                   </p>
                 </div>
 
