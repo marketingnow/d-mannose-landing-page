@@ -28,7 +28,7 @@ export default function PowderTimeline() {
         </header>
 
         <ol className="relative mx-auto mt-12 max-w-[1000px] space-y-8 before:absolute before:bottom-10 before:left-4 before:top-6 before:w-0.5 before:-translate-x-1/2 before:bg-primary/40 before:content-[''] md:mt-16 md:space-y-10 md:before:bottom-[140px] md:before:left-1/2 md:before:top-[140px]">
-          {powderTimelineMilestones.map(({ unit, start, period, title, text, sourceIds, Icon }, index) => {
+          {powderTimelineMilestones.map(({ unit, start, period, title, text, Icon }, index) => {
             const cardOnLeft = index % 2 === 1;
 
             return (
@@ -50,23 +50,14 @@ export default function PowderTimeline() {
                   </span>
                   <h3 className="text-[23px] font-semibold leading-tight text-primary md:text-[27px]">{title}</h3>
                   <p className="mt-4 text-[17px] leading-[1.65] md:text-[19px]">{text}</p>
-                  {sourceIds.length > 0 && <p className="mt-4 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
-                    Sources:
-                    {sourceIds.map((id) => {
-                      const source = powderTimelineSources.find((item) => item.id === id);
-                      if (!source) return null;
-                      return <a key={id} href={source.url} target="_blank" rel="noopener noreferrer" aria-label={source.label} className="text-primary underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">[{id}]</a>;
-                    })}
-                  </p>}
                 </article>
               </li>
             );
           })}
         </ol>
         <footer className="mx-auto mt-12 max-w-[800px] border-t border-primary/15 pt-7 md:mt-16">
-          <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">Helps reduce the risk of recurrent UTIs in women. Results vary.</p>
-          <details className="mt-6">
-            <summary className="cursor-pointer text-base font-semibold text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">Sources behind each step</summary>
+          <details className="text-center">
+            <summary className="mx-auto w-fit cursor-pointer text-base font-semibold text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">Sources behind each step</summary>
             <ol className="mt-4 space-y-3 text-sm leading-relaxed md:text-base">
               {powderTimelineSources.map(({ id, label, url }) => <li key={id}><a href={url} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">[{id}] {label}</a></li>)}
             </ol>
