@@ -1,4 +1,7 @@
 import { CalendarDays, Check, Clock3, GlassWater, RefreshCw, ShieldCheck, Sparkles } from "lucide-react";
+import backdropPhoto from "@/assets/timeline-cranberry-powder-backdrop.jpg";
+import cornerPhoto from "@/assets/timeline-cranberry-corner.jpg";
+import editorialPhoto from "@/assets/timeline-cranberry-powder-editorial.jpg";
 
 const powderTimelineSources = [
   { id: 1, label: "Absorption and the one-hour timing", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939087/" },
@@ -15,17 +18,48 @@ export const powderTimelineMilestones = [
   { unit: "Months", start: 4, end: 6, period: "Months 4–6", title: "Time for your bladder to reset", text: "The bladder lining renews slowly, over many months. That's why the research used a daily 6-month routine, and the 6 Month Supply is built to match it.", sourceIds: [4], Icon: Sparkles },
 ];
 
-export default function PowderTimeline() {
+export type PowderTimelineBackground = "wash" | "corners" | "photo";
+
+const backgroundStyles: Record<PowderTimelineBackground, { section: string; card: string; iconChip: string; ring: string }> = {
+  wash: { section: "bg-surface-alt", card: "bg-card", iconChip: "bg-surface-alt", ring: "ring-card" },
+  corners: { section: "bg-surface-alt", card: "bg-card", iconChip: "bg-surface-alt", ring: "ring-surface-alt" },
+  photo: { section: "bg-card", card: "bg-surface-alt", iconChip: "bg-card", ring: "ring-card" },
+};
+
+export default function PowderTimeline({ background = "photo", optionLabel }: { background?: PowderTimelineBackground; optionLabel?: string }) {
+  const look = backgroundStyles[background];
+  const titleId = `powder-timeline-title-${background}`;
+
   return (
-    <section id="powder-timeline" aria-labelledby="powder-timeline-title" className="powder-benefits-options powder-timeline bg-card text-foreground">
-      <div className="mx-auto max-w-[1100px] px-6 py-16 md:px-10 md:py-[100px]">
+    <section id={`powder-timeline-${background}`} aria-labelledby={titleId} className={`powder-benefits-options powder-timeline relative overflow-hidden text-foreground ${look.section}`}>
+      {background === "wash" && (
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+          <div className="absolute left-1/2 top-0 w-[130%] -translate-x-1/2 md:w-full">
+            {[0, 1, 2, 3, 4, 5].map((tile) => <img key={tile} src={backdropPhoto} alt="" className={`block w-full ${tile % 2 ? "-scale-y-100" : ""}`} />)}
+          </div>
+          <div className="absolute inset-0 bg-card/30" />
+        </div>
+      )}
+      {background === "corners" && (
+        <>
+          <img src={cornerPhoto} alt="" aria-hidden="true" className="pointer-events-none absolute right-0 top-0 w-[150px] mix-blend-multiply md:w-[440px]" />
+          <img src={cornerPhoto} alt="" aria-hidden="true" className="pointer-events-none absolute bottom-0 left-0 w-[150px] rotate-180 mix-blend-multiply md:w-[440px]" />
+        </>
+      )}
+
+      <div className="relative mx-auto max-w-[1100px] px-6 py-16 md:px-10 md:py-[100px]">
+        {optionLabel && <p className="mx-auto mb-8 w-fit rounded-full border border-border bg-card px-4 py-1 text-xs font-semibold uppercase text-foreground">{optionLabel}</p>}
         <header className="mx-auto max-w-[800px] text-center">
           <p className="text-sm font-bold uppercase text-foreground">What to expect</p>
-          <h2 id="powder-timeline-title" className="mt-4 text-[34px] font-semibold leading-[1.12] md:text-[48px]">
+          <h2 id={titleId} className="mt-4 text-[34px] font-semibold leading-[1.12] md:text-[48px]">
             Your daily routine, <span>over time.</span>
           </h2>
           <p className="mx-auto mt-5 max-w-[670px] text-[18px] leading-relaxed md:text-[20px]">Recurring UTIs follow a pattern, and breaking a pattern takes time. Here's how the 6 months add up.</p>
         </header>
+
+        {background === "photo" && (
+          <img src={editorialPhoto} alt="D-Mannose powder with fresh cranberries and a glass of water" loading="lazy" className="mx-auto mt-10 aspect-[4/3] w-full max-w-[1000px] rounded-lg object-cover md:mt-12 md:aspect-[21/9]" />
+        )}
 
         <ol className="relative mx-auto mt-12 max-w-[1000px] space-y-8 before:absolute before:bottom-10 before:left-4 before:top-6 before:w-0.5 before:-translate-x-1/2 before:bg-primary/40 before:content-[''] md:mt-16 md:space-y-10 md:before:bottom-[140px] md:before:left-1/2 md:before:top-[140px]">
           {powderTimelineMilestones.map(({ unit, start, period, title, text, Icon }, index) => {
@@ -33,7 +67,7 @@ export default function PowderTimeline() {
 
             return (
               <li key={`${unit}-${start}`} className="relative pl-11 md:grid md:min-h-[280px] md:grid-cols-[minmax(0,1fr)_80px_minmax(0,1fr)] md:items-center md:pl-0">
-                <span className="absolute left-0 top-1 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground ring-[6px] ring-card md:left-1/2 md:top-1/2 md:h-12 md:w-12 md:-translate-x-1/2 md:-translate-y-1/2">
+                <span className={`absolute left-0 top-1 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground ring-[6px] md:left-1/2 md:top-1/2 md:h-12 md:w-12 md:-translate-x-1/2 md:-translate-y-1/2 ${look.ring}`}>
                   <Check className="h-4 w-4 md:h-6 md:w-6" strokeWidth={2.5} aria-hidden="true" />
                 </span>
 
@@ -44,8 +78,8 @@ export default function PowderTimeline() {
                   </p>
                 </div>
 
-                <article className={`relative mt-4 rounded-lg border border-primary/10 bg-surface-alt p-5 shadow-[var(--timeline-card-shadow)] md:mt-0 md:p-8 ${cardOnLeft ? "md:col-start-1 md:row-start-1" : "md:col-start-3"}`}>
-                  <span className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-card text-primary">
+                <article className={`relative mt-4 rounded-lg border border-primary/10 p-5 shadow-[var(--timeline-card-shadow)] md:mt-0 md:p-8 ${look.card} ${cardOnLeft ? "md:col-start-1 md:row-start-1" : "md:col-start-3"}`}>
+                  <span className={`mb-4 flex h-12 w-12 items-center justify-center rounded-full text-primary ${look.iconChip}`}>
                     <Icon size={26} strokeWidth={1.6} aria-hidden="true" />
                   </span>
                   <h3 className="text-[23px] font-semibold leading-tight text-foreground md:text-[27px]">{title}</h3>
