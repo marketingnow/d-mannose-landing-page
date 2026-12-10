@@ -275,9 +275,7 @@ export default function PdpV3() {
       {/* 5 Benefits */}
       <PowderIngredientSection />
       <PowderBenefitsLayouts layout="editorial-center" pouchUrl={pouch} photoUrl={mainPhoto} />
-      <PowderTimeline background="wash" optionLabel="Option 1 · Soft backdrop" />
-      <PowderTimeline background="corners" optionLabel="Option 2 · Corner accents" />
-      <PowderTimeline background="photo" optionLabel="Option 3 · Photo header" />
+      <PowderTimeline />
       <PowderPublishedResearch />
 
       {/* 6 Reviews */}
