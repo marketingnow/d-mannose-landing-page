@@ -12,6 +12,7 @@ import PowderBenefitsLayouts from "@/components/PowderBenefitsLayouts";
 import PowderIngredientSection from "@/components/PowderIngredientSection";
 import PowderPublishedResearch from "@/components/PowderPublishedResearch";
 import PowderTimeline from "@/components/PowderTimeline";
+import PowderGuarantee from "@/components/PowderGuarantee";
 import { Button } from "@/components/ui/button";
 import { GlassWater, Scale, ShieldCheck } from "lucide-react";
 
@@ -316,6 +317,10 @@ export default function PdpV3() {
           <div className="text-center mt-8"><CoralBtn className="rounded-full">GET YOUR D-MANNOSE POWDER</CoralBtn></div>
         </div>
       </section>
+
+      <PowderGuarantee design="routine" />
+      <PowderGuarantee design="pillars" />
+      <PowderGuarantee design="pledge" />
 
       {/* 10 Split promo */}
       <section aria-labelledby="powder-offer-title" className="pdp-v2-offer py-16 md:py-20 px-5 bg-card text-[hsl(var(--product-body))]">

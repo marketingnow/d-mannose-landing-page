@@ -17,3 +17,4 @@
 - Site images are real files in src/assets imported directly by Vite (no .asset.json pointers), so a clone of the repo contains every image the pages use.
 - V3's timeline is an isolated component with milestone content separate from markup and the existing powder section theme, so copy can change without affecting other sections or page versions.
 - V3's timeline owns its decorative photo backdrop separately from milestone content, so background styling does not change the approved copy.
+- V3 guarantee design trials share one scoped component with a design prop and package-scroll action, so selecting a look cannot change purchase behavior or other pages.
