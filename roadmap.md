@@ -1,7 +1,7 @@
 # Tasks
 
 - [x] Add three distinct 180-day guarantee designs below v3 FAQs for comparison and verify all shopping buttons.
-- [x] Combine guarantee Option 1 with Option 2’s right-side text, retain the original CTA and wording, and remove the other trials.
+- [ ] Keep the guarantee design the user selects and remove the other trials (awaiting selection).
 
 - [x] Show three cranberry and powder background options for v3's timeline (soft backdrop, corner accents, photo header) stacked for comparison.
 - [x] Keep only the selected soft-backdrop timeline and remove the other two and the option labels.
