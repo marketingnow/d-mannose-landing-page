@@ -9,7 +9,6 @@ export default function PowderGuarantee() {
       <div className="min-w-0 text-left">
         <p className="text-2xl font-semibold leading-tight text-primary md:text-3xl">Get Your Limited Time Offer!</p>
         <h2 id="guarantee-title" className="mt-3 text-[32px] font-semibold leading-tight md:text-[44px]">6 Full Months.<br />180-Day Money-Back Promise.</h2>
-        <p className="mt-5 text-lg leading-7">Try it risk-free for {powderGuaranteeDays} days, love it or get your money back.</p>
         <Button
           className="mt-7 h-auto min-h-14 w-full whitespace-normal rounded-[6px] px-4 py-4 text-base font-semibold leading-relaxed md:text-lg"
           onClick={() => document.getElementById("packages")?.scrollIntoView({
@@ -17,6 +16,7 @@ export default function PowderGuarantee() {
             block: "start",
           })}
         >BUY NOW AND SAVE UP TO 60%</Button>
+        <p className="mt-5 text-lg leading-7">Try it risk-free for {powderGuaranteeDays} days, love it or get your money back.</p>
       </div>
       <img src={lifestyle} alt="Woman holding UriRose D-Mannose Powder in her kitchen" loading="lazy" className="block h-auto w-full rounded-lg" />
     </div>
