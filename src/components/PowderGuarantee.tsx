@@ -7,7 +7,7 @@ export default function PowderGuarantee() {
   return <section id="powder-guarantee" aria-labelledby="guarantee-title" className="powder-benefits-options border-y border-border bg-card px-6 py-16 md:px-10 md:py-24">
     <div className="mx-auto grid max-w-[1100px] items-center gap-10 md:grid-cols-2 md:gap-12">
       <div className="min-w-0 text-left">
-        <p className="text-sm font-semibold text-primary">YOUR PURCHASE, PROTECTED</p>
+        <p className="text-2xl font-semibold leading-tight text-primary md:text-3xl">Get Your Limited Time Offer!</p>
         <h2 id="guarantee-title" className="mt-3 text-[32px] font-semibold leading-tight md:text-[44px]">6 Full Months.<br />180-Day Money-Back Promise.</h2>
         <p className="mt-5 text-lg leading-7">Try it risk-free for {powderGuaranteeDays} days, love it or get your money back.</p>
         <Button
