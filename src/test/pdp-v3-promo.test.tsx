@@ -19,6 +19,11 @@ it.each([
   if (!packages) throw new Error("Package selector is missing");
   const scroll = vi.fn();
   packages.scrollIntoView = scroll;
-  fireEvent.click(screen.getByRole("button", { name: "BUY NOW AND SAVE UP TO 60%" }));
-  expect(scroll).toHaveBeenCalledWith({ behavior, block: "start" });
+  const buttons = screen.getAllByRole("button", { name: "BUY NOW AND SAVE UP TO 60%" });
+  expect(buttons).toHaveLength(2);
+  for (const button of buttons) {
+    scroll.mockClear();
+    fireEvent.click(button);
+    expect(scroll).toHaveBeenCalledWith({ behavior, block: "start" });
+  }
 });

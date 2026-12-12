@@ -8,13 +8,13 @@ it("keeps the guarantee at 180 days", () => {
   expect(powderGuaranteeDays).toBe(180);
 });
 
-it.each(["routine", "pillars", "pledge"] as const)("%s returns shoppers to their package choice", (design) => {
-  vi.stubGlobal("matchMedia", vi.fn(() => ({ matches: true })));
-  render(<><div id="packages" /><PowderGuarantee design={design} /></>);
+it.each([true, false])("returns shoppers to their package choice with reduced motion %s", (reducedMotion) => {
+  vi.stubGlobal("matchMedia", vi.fn(() => ({ matches: reducedMotion })));
+  render(<><div id="packages" /><PowderGuarantee /></>);
   const packages = document.getElementById("packages");
   if (!packages) throw new Error("Missing package selector");
   const scroll = vi.fn();
   packages.scrollIntoView = scroll;
-  fireEvent.click(screen.getByRole("button", { name: /Choose Your Risk-Free Package/ }));
-  expect(scroll).toHaveBeenCalledWith({ behavior: "instant", block: "start" });
+  fireEvent.click(screen.getByRole("button", { name: /BUY NOW AND SAVE UP TO 60%/ }));
+  expect(scroll).toHaveBeenCalledWith({ behavior: reducedMotion ? "instant" : "smooth", block: "start" });
 });

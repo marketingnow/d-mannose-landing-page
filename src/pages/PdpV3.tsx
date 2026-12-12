@@ -318,9 +318,7 @@ export default function PdpV3() {
         </div>
       </section>
 
-      <PowderGuarantee design="routine" />
-      <PowderGuarantee design="pillars" />
-      <PowderGuarantee design="pledge" />
+      <PowderGuarantee />
 
       {/* 10 Split promo */}
       <section aria-labelledby="powder-offer-title" className="pdp-v2-offer py-16 md:py-20 px-5 bg-card text-[hsl(var(--product-body))]">
