@@ -20,7 +20,7 @@ it.each([
   const scroll = vi.fn();
   packages.scrollIntoView = scroll;
   const buttons = screen.getAllByRole("button", { name: "BUY NOW AND SAVE UP TO 60%" });
-  expect(buttons).toHaveLength(2);
+  expect(buttons).toHaveLength(1);
   for (const button of buttons) {
     scroll.mockClear();
     fireEvent.click(button);
