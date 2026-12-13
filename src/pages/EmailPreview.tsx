@@ -78,8 +78,65 @@ export default function EmailPreview() {
             </footer>
           </article>
         </section>
+        <div className="mb-6 mt-16 flex items-center justify-between gap-3 text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+          <span>Variation 02 · Bold reminder</span><span>Reference-inspired</span>
+        </div>
+        <section aria-label="Bold email variation" className={`mx-auto w-full overflow-hidden rounded-xl border border-border bg-card shadow-lift ${mobile ? "max-w-[375px]" : "max-w-[600px]"}`}>
+          <BoldEmailVariation />
+        </section>
         <p className="mx-auto mt-6 max-w-[540px] text-center text-xs leading-5 text-muted-foreground">Visual draft with an example two-pouch order. The button opens the powder page, not a saved checkout. Email sending and footer links aren't connected.</p>
       </div>
     </main>
   );
+}
+
+function BoldEmailVariation() {
+  return (
+    <article aria-label="UriRose bold email" className="bg-card text-foreground">
+      <Link to="/pdp-v3#packages" className="flex items-center justify-center gap-3 bg-primary px-5 py-4 text-xs font-bold uppercase tracking-[0.08em] text-primary-foreground">Return to your order <ArrowRight size={16} /></Link>
+      <div className="px-6 pb-8 pt-8 text-center">
+        <img src={logo} alt="UriRose" className="mx-auto h-10 w-[150px] object-contain" />
+        <h2 className="mb-5 mt-7 font-display text-[48px] font-semibold leading-[1.08]">A little reminder.<br /><span className="mt-2 inline-block bg-surface-alt px-4 pb-2 italic text-primary">Just for you.</span></h2>
+        <p className="mx-auto max-w-[390px] text-sm leading-6">Life gets busy. If you stepped away from checkout, here's a little reminder of what caught your eye.</p>
+      </div>
+      <div className="bg-surface-alt px-6 pb-8 pt-4 text-center">
+        <img src={pouches} alt="Two UriRose D-Mannose Powder pouches" className="mx-auto h-[280px] w-full max-w-[380px] object-contain" />
+        <h3 className="mt-2 font-body text-lg font-bold">D-Mannose Powder</h3>
+        <p className="mt-1 text-xs">Buy 2 + Free Gift</p>
+        <p className="mb-5 mt-3 text-2xl font-bold">$89.00 <span className="text-xs font-normal text-muted-foreground">/ 1 bundle</span></p>
+        <OrderPreviewButton />
+      </div>
+      <div className="px-5 py-8 text-center">
+        <h3 className="mb-6 font-display text-[30px] font-semibold">A little peace of mind.</h3>
+        <div className="grid grid-cols-3 gap-3">
+          {[{ Icon: Sparkles, text: "One Pure Ingredient" }, { Icon: ShieldCheck, text: "180-Day Money-Back Guarantee" }, { Icon: Package, text: "Free Gift With 2+ Pouches" }].map(({ Icon, text }) => (
+            <div key={text}>
+              <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-surface-alt text-primary"><Icon size={23} strokeWidth={1.6} /></div>
+              <p className="mx-auto max-w-[135px] text-[11px] font-semibold leading-[1.5]">{text}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div className="bg-primary px-6 py-8 text-center text-primary-foreground">
+        <ShieldCheck className="mx-auto mb-3" size={28} strokeWidth={1.4} />
+        <h3 className="font-display text-[30px] font-semibold">180 days to try it.</h3>
+        <p className="mx-auto mt-3 max-w-[370px] text-sm leading-6">Try it risk-free for 180 days, love it or get your money back.</p>
+      </div>
+      <div className="px-6 py-8 text-center">
+        <h3 className="font-display text-[28px] font-semibold">Still thinking it over?</h3>
+        <p className="mx-auto mb-6 mt-2 max-w-[330px] text-xs leading-5">Have a question before you decide? Reply to this email. We're here to help.</p>
+        <OrderPreviewButton />
+        <p className="mt-5 text-xs">Warmly,<br /><span className="font-semibold">The UriRose Team</span></p>
+      </div>
+      <footer className="bg-background px-6 py-7 text-center text-[10px] leading-5 text-muted-foreground">
+        <p className="font-semibold tracking-[0.14em]">URIROSE</p>
+        <p className="mt-2">A little care. Every day.</p>
+        <p className="mt-3 underline underline-offset-4">Unsubscribe · Privacy policy</p>
+      </footer>
+    </article>
+  );
+}
+
+function OrderPreviewButton() {
+  return <Link to="/pdp-v3#packages" className="mx-auto flex w-full max-w-[400px] items-center justify-center gap-3 rounded-[6px] bg-primary px-4 py-4 text-xs font-bold uppercase tracking-[0.07em] text-primary-foreground">Return to your order <ArrowRight size={16} /></Link>;
 }
