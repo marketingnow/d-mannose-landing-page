@@ -2,6 +2,7 @@
 
 - Email designs live on a standalone preview route with URL-based device selection and scoped theme tokens; preview links never imply a real saved checkout or email sending.
 - Email comparison variations are separate renderers beneath the original and share its device-width selection, so experiments preserve the initial design.
+- Email variations share reassurance cards and a preview-only structured footer, so confirmed review and guarantee wording stays consistent across designs.
 
 - PDP v2's bottom promotional CTA scrolls to the existing package selector rather than starting checkout, so shoppers can choose their bundle first.
 - V4's comparison receives its feature list from the page as props so comparison content remains separate from presentation.

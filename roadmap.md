@@ -1,5 +1,8 @@
 # Tasks
 
+- [x] Update email Variation 02 with reference reassurance cards and add Variation 03; verify both sizes and shopping links.
+- [x] Use confirmed free shipping on all bundles in both new email reassurance cards.
+
 - [x] Add and verify a reference-inspired email variation below the unchanged original for desktop and mobile comparison.
 
 - [x] Create and verify a standalone abandoned-checkout email design preview on desktop and mobile without altering product pages.
