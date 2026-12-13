@@ -147,7 +147,7 @@ function ReviewStarsPreview() {
   return (
     <div className="mt-4 flex flex-wrap items-center justify-center gap-x-2 gap-y-1" role="group" aria-label="Rated 4.8 out of 5 · 100,000+ Happy Customers">
       <div className="flex gap-[3px]" aria-hidden="true">
-        {[1, 2, 3, 4, 5].map(star => <span key={star} className="flex h-[21px] w-[21px] items-center justify-center bg-sage text-primary-foreground"><Star size={16} fill="currentColor" strokeWidth={0} /></span>)}
+        {[1, 2, 3, 4, 5].map(star => <Star key={star} className="text-primary" size={21} fill="currentColor" strokeWidth={0} />)}
       </div>
       <span className="text-xs font-semibold">4.8/5</span>
       <span className="w-full text-[11px] text-muted-foreground">100,000+ Happy Customers</span>
