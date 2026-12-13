@@ -97,7 +97,7 @@ function BoldEmailVariation() {
       <Link to="/pdp-v3#packages" className="flex items-center justify-center gap-3 bg-primary px-5 py-4 text-xs font-bold uppercase tracking-[0.08em] text-primary-foreground">Return to your order <ArrowRight size={16} /></Link>
       <div className="px-6 pb-8 pt-8 text-center">
         <img src={logo} alt="UriRose" className="mx-auto h-10 w-[150px] object-contain" />
-        <h2 className="mb-5 mt-7 font-display text-[48px] font-semibold leading-[1.08]">A little reminder.<br /><span className="mt-2 inline-block bg-surface-alt px-4 pb-2 italic text-primary">Just for you.</span></h2>
+        <h2 className="mb-5 mt-7 font-display text-[48px] font-semibold leading-[1.08]">Your items are waiting.<br /><span className="mt-2 inline-block bg-surface-alt px-4 pb-2 italic text-primary">Just for you.</span></h2>
         <p className="mx-auto max-w-[390px] text-sm leading-6">Life gets busy. If you stepped away from checkout, here's a little reminder of what caught your eye.</p>
       </div>
       <div className="mx-6 mb-5 rounded-xl bg-surface-alt px-6 pb-8 pt-4 text-center">
