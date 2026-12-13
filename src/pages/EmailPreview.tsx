@@ -145,11 +145,12 @@ function OrderPreviewButton() {
 
 function ReviewStarsPreview() {
   return (
-    <div className="mt-4 flex flex-wrap items-center justify-center gap-2" role="group" aria-label="Review stars design preview">
+    <div className="mt-4 flex flex-wrap items-center justify-center gap-x-2 gap-y-1" role="group" aria-label="Rated 4.8 out of 5 · 100,000+ Happy Customers">
       <div className="flex gap-[3px]" aria-hidden="true">
         {[1, 2, 3, 4, 5].map(star => <span key={star} className="flex h-[21px] w-[21px] items-center justify-center bg-sage text-primary-foreground"><Star size={16} fill="currentColor" strokeWidth={0} /></span>)}
       </div>
-      <span className="text-[10px] text-muted-foreground">Review design preview</span>
+      <span className="text-xs font-semibold">4.8/5</span>
+      <span className="w-full text-[11px] text-muted-foreground">100,000+ Happy Customers</span>
     </div>
   );
 }
