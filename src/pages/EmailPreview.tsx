@@ -1,5 +1,5 @@
 import { Link, useSearchParams } from "react-router-dom";
-import { ArrowLeft, ArrowRight, Monitor, Smartphone, ShieldCheck, Sparkles, Package } from "lucide-react";
+import { ArrowLeft, ArrowRight, Monitor, Smartphone, ShieldCheck, Sparkles, Package, Star } from "lucide-react";
 import logo from "@/assets/uri-rose-logo.png";
 import pouches from "@/assets/urirose-2-pouches.png";
 
@@ -105,6 +105,7 @@ function BoldEmailVariation() {
         <p className="mt-1 text-xs">Buy 2 + Free Gift</p>
         <p className="mb-5 mt-3 text-2xl font-bold">$89.00 <span className="text-xs font-normal text-muted-foreground">/ 1 bundle</span></p>
         <OrderPreviewButton />
+        <ReviewStarsPreview />
       </div>
       <div className="px-5 py-8 text-center">
         <h3 className="mb-6 font-display text-[30px] font-semibold">A little peace of mind.</h3>
@@ -126,6 +127,7 @@ function BoldEmailVariation() {
         <h3 className="font-display text-[28px] font-semibold">Still thinking it over?</h3>
         <p className="mx-auto mb-6 mt-2 max-w-[330px] text-xs leading-5">Have a question before you decide? Reply to this email. We're here to help.</p>
         <OrderPreviewButton />
+        <ReviewStarsPreview />
         <p className="mt-5 text-xs">Warmly,<br /><span className="font-semibold">The UriRose Team</span></p>
       </div>
       <footer className="bg-background px-6 py-7 text-center text-[10px] leading-5 text-muted-foreground">
@@ -139,4 +141,15 @@ function BoldEmailVariation() {
 
 function OrderPreviewButton() {
   return <Link to="/pdp-v3#packages" className="mx-auto flex w-full max-w-[400px] items-center justify-center gap-3 rounded-[6px] bg-primary px-4 py-4 text-xs font-bold uppercase tracking-[0.07em] text-primary-foreground">Return to your order <ArrowRight size={16} /></Link>;
+}
+
+function ReviewStarsPreview() {
+  return (
+    <div className="mt-4 flex flex-wrap items-center justify-center gap-2" role="group" aria-label="Review stars design preview">
+      <div className="flex gap-[3px]" aria-hidden="true">
+        {[1, 2, 3, 4, 5].map(star => <span key={star} className="flex h-[21px] w-[21px] items-center justify-center bg-sage text-primary-foreground"><Star size={16} fill="currentColor" strokeWidth={0} /></span>)}
+      </div>
+      <span className="text-[10px] text-muted-foreground">Review design preview</span>
+    </div>
+  );
 }
