@@ -100,7 +100,7 @@ function BoldEmailVariation() {
         <h2 className="mb-5 mt-7 font-display text-[48px] font-semibold leading-[1.08]">A little reminder.<br /><span className="mt-2 inline-block bg-surface-alt px-4 pb-2 italic text-primary">Just for you.</span></h2>
         <p className="mx-auto max-w-[390px] text-sm leading-6">Life gets busy. If you stepped away from checkout, here's a little reminder of what caught your eye.</p>
       </div>
-      <div className="bg-surface-alt px-6 pb-8 pt-4 text-center">
+      <div className="mx-6 mb-5 rounded-xl bg-surface-alt px-6 pb-8 pt-4 text-center">
         <img src={pouches} alt="Two UriRose D-Mannose Powder pouches" className="mx-auto h-[280px] w-full max-w-[380px] object-contain" />
         <h3 className="mt-2 font-body text-lg font-bold">D-Mannose Powder</h3>
         <p className="mt-1 text-xs">Buy 2 + Free Gift</p>
