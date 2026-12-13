@@ -115,25 +115,13 @@ function BoldEmailVariation() {
         <OrderPreviewButton />
         <ReviewStarsPreview />
       </div>
-      <div className="bg-primary px-6 py-9 text-center text-primary-foreground" aria-label="Combined peace of mind and guarantee">
-        <h3 className="mb-6 font-display text-[30px] font-semibold">A little peace of mind.</h3>
-        <div className="grid grid-cols-3 gap-3">
-          {[{ Icon: Sparkles, text: "One Pure Ingredient" }, { Icon: ShieldCheck, text: "180-Day Money-Back Guarantee" }, { Icon: Package, text: "Free Gift With 2+ Pouches" }].map(({ Icon, text }) => (
-            <div key={text}>
-              <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-primary-foreground/10 text-primary-foreground"><Icon size={23} strokeWidth={1.6} /></div>
-              <p className="mx-auto max-w-[135px] text-[11px] font-semibold leading-[1.5]">{text}</p>
-            </div>
-          ))}
-        </div>
-        <p className="mx-auto mt-6 max-w-[370px] text-sm leading-6">Try it risk-free for 180 days, love it or get your money back.</p>
-      </div>
+      <EmailReassurance refined />
       <div className="px-6 py-8 text-center">
         <h3 className="font-display text-[28px] font-semibold">Still thinking it over?</h3>
         <p className="mx-auto mb-6 mt-2 max-w-[330px] text-xs leading-5">Have a question before you decide? Reply to this email. We're here to help.</p>
         <OrderPreviewButton />
         <ReviewStarsPreview />
       </div>
-      <EmailReassurance refined />
       <StructuredEmailFooter />
     </article>
   );
