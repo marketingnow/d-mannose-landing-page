@@ -83,11 +83,14 @@ All colors MUST be HSL.
   }
 
   .email-preview {
-    --primary: 353.5 51.6% 42.2%;
-    --ring: 353.5 51.6% 42.2%;
+    --primary: 353.5 51.6% 36%;
+    --ring: 353.5 51.6% 36%;
     --background: 30 33% 97%;
-    --foreground: 30 6% 27%;
-    --surface-alt: 9 58% 96%;
+    --foreground: 30 6% 17%;
+    --muted-foreground: 30 6% 35%;
+    --secondary: 25 16% 91%;
+    --border: 15 22% 79%;
+    --surface-alt: 9 48% 91%;
   }
 
   .pdp-v2-offer {

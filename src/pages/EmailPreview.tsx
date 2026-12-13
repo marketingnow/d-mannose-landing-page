@@ -37,7 +37,7 @@ export default function EmailPreview() {
             <p className="mt-1 text-muted-foreground">A little reminder, and a little peace of mind.</p>
           </div>
 
-          <article aria-label="UriRose email" className="email-message bg-background text-card-foreground">
+          <article aria-label="UriRose email" className="email-message bg-card text-card-foreground">
             <div className="flex justify-center px-6 pb-8 pt-9"><img src={logo} alt="UriRose" className="h-10 w-[150px] object-contain" /></div>
             <div className="px-[clamp(24px,6vw,48px)] text-center">
               <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-primary">A moment for your daily routine</p>
@@ -66,12 +66,12 @@ export default function EmailPreview() {
                 <div className="flex gap-3"><Package className="mt-1 shrink-0 text-primary" size={20} /><div><h4 className="text-[13px] font-semibold">A little extra in your package</h4><p className="mt-1 text-[12px] leading-5 text-foreground">A free gift is included with your two-pouch bundle.</p></div></div>
               </div>
             </div>
-            <div className="bg-surface-alt px-6 py-7 text-center">
+            <div className="bg-primary px-6 py-7 text-center text-primary-foreground">
               <h3 className="font-display text-[26px] font-semibold">Still thinking it over?</h3>
               <p className="mx-auto mt-2 max-w-[330px] text-xs leading-5">Have a question before you decide? Reply to this email. We're here to help.</p>
               <p className="mt-4 text-xs">Warmly,<br /><span className="font-semibold">The UriRose Team</span></p>
             </div>
-            <footer className="px-6 py-7 text-center text-[10px] leading-5 text-muted-foreground">
+            <footer className="bg-background px-6 py-7 text-center text-[10px] leading-5 text-muted-foreground">
               <p className="font-semibold tracking-[0.14em]">URIROSE</p>
               <p className="mt-2">A little care. Every day.</p>
               <p className="mt-3 underline underline-offset-4">Unsubscribe · Privacy policy</p>
