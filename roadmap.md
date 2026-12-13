@@ -1,5 +1,7 @@
 # Tasks
 
+- [x] Merge Variation 02 reassurance and guarantee into one red section and refine its natural-ingredients card; check desktop and phones.
+
 - [x] Update email Variation 02 with reference reassurance cards and add Variation 03; verify both sizes and shopping links.
 - [x] Use confirmed free shipping on all bundles in both new email reassurance cards.
 

@@ -115,21 +115,17 @@ function BoldEmailVariation() {
         <OrderPreviewButton />
         <ReviewStarsPreview />
       </div>
-      <div className="px-5 py-8 text-center">
+      <div className="bg-primary px-6 py-9 text-center text-primary-foreground" aria-label="Combined peace of mind and guarantee">
         <h3 className="mb-6 font-display text-[30px] font-semibold">A little peace of mind.</h3>
         <div className="grid grid-cols-3 gap-3">
           {[{ Icon: Sparkles, text: "One Pure Ingredient" }, { Icon: ShieldCheck, text: "180-Day Money-Back Guarantee" }, { Icon: Package, text: "Free Gift With 2+ Pouches" }].map(({ Icon, text }) => (
             <div key={text}>
-              <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-surface-alt text-primary"><Icon size={23} strokeWidth={1.6} /></div>
+              <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-primary-foreground/10 text-primary-foreground"><Icon size={23} strokeWidth={1.6} /></div>
               <p className="mx-auto max-w-[135px] text-[11px] font-semibold leading-[1.5]">{text}</p>
             </div>
           ))}
         </div>
-      </div>
-      <div className="bg-primary px-6 py-8 text-center text-primary-foreground">
-        <ShieldCheck className="mx-auto mb-3" size={28} strokeWidth={1.4} />
-        <h3 className="font-display text-[30px] font-semibold">180 days to try it.</h3>
-        <p className="mx-auto mt-3 max-w-[370px] text-sm leading-6">Try it risk-free for 180 days, love it or get your money back.</p>
+        <p className="mx-auto mt-6 max-w-[370px] text-sm leading-6">Try it risk-free for 180 days, love it or get your money back.</p>
       </div>
       <div className="px-6 py-8 text-center">
         <h3 className="font-display text-[28px] font-semibold">Still thinking it over?</h3>
@@ -137,7 +133,7 @@ function BoldEmailVariation() {
         <OrderPreviewButton />
         <ReviewStarsPreview />
       </div>
-      <EmailReassurance />
+      <EmailReassurance refined />
       <StructuredEmailFooter />
     </article>
   );
@@ -147,12 +143,12 @@ function OrderPreviewButton({ label = "Return to your order", dark = false }: { 
   return <Link to="/pdp-v3#packages" className={`mx-auto flex w-full max-w-[400px] items-center justify-center gap-3 rounded-[6px] px-4 py-4 text-xs font-bold uppercase tracking-[0.07em] ${dark ? "bg-foreground text-card" : "bg-primary text-primary-foreground"}`}>{label} <ArrowRight size={16} /></Link>;
 }
 
-function EmailReassurance() {
+function EmailReassurance({ refined = false }: { refined?: boolean }) {
   return (
     <section aria-label="Purchase reassurance" className="space-y-5 px-6 pb-8 pt-2">
-      <div className="flex items-center gap-4 rounded-xl bg-secondary px-5 py-6">
-        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-foreground"><Check size={22} strokeWidth={1.5} /></div>
-        <div><h3 className="text-base font-bold leading-tight">100% Natural Ingredients</h3><p className="mt-2 text-xs leading-5">Our D-Mannose Powder is 100% pure, with nothing else added.</p></div>
+      <div className={`flex items-center gap-4 rounded-xl px-5 py-6 ${refined ? "border border-border bg-card shadow-sm" : "bg-secondary"}`}>
+        <div className={`flex shrink-0 items-center justify-center rounded-full border ${refined ? "h-10 w-10 border-primary text-primary" : "h-11 w-11 border-foreground"}`}><Check size={22} strokeWidth={refined ? 2 : 1.5} /></div>
+        <div><h3 className={refined ? "font-display text-[24px] font-semibold leading-[1.1]" : "text-base font-bold leading-tight"}>100% Natural Ingredients</h3><p className={`mt-2 leading-5 ${refined ? "text-[13px]" : "text-xs"}`}>Our D-Mannose Powder is 100% pure, with nothing else added.</p></div>
       </div>
       <div className="rounded-xl bg-surface-alt px-3 py-6 text-center">
         <div className="grid grid-cols-3 gap-2">
