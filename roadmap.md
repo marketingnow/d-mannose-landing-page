@@ -1,5 +1,7 @@
 # Tasks
 
+- [x] Create and verify a standalone abandoned-checkout email design preview on desktop and mobile without altering product pages.
+
 - [x] Add three distinct 180-day guarantee designs below v3 FAQs for comparison and verify all shopping buttons.
 - [x] Keep the screenshot-selected guarantee text on the left and woman on the right, use the original savings CTA, and remove the other trials.
 

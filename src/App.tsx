@@ -9,6 +9,7 @@ import PdpV2 from "./pages/PdpV2.tsx";
 import PdpV3 from "./pages/PdpV3.tsx";
 import PdpV4 from "./pages/PdpV4.tsx";
 import NotFound from "./pages/NotFound.tsx";
+import EmailPreview from "./pages/EmailPreview.tsx";
 
 const queryClient = new QueryClient();
 
@@ -24,6 +25,7 @@ const App = () => (
           <Route path="/pdp-v2" element={<PdpV2 />} />
           <Route path="/pdp-v3" element={<PdpV3 />} />
           <Route path="/v4-hln-capsules-var" element={<PdpV4 />} />
+          <Route path="/email-preview" element={<EmailPreview />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

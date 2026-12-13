@@ -82,6 +82,14 @@ All colors MUST be HSL.
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
+  .email-preview {
+    --primary: 353.5 51.6% 42.2%;
+    --ring: 353.5 51.6% 42.2%;
+    --background: 30 33% 97%;
+    --foreground: 30 6% 27%;
+    --surface-alt: 9 58% 96%;
+  }
+
   .pdp-v2-offer {
     --primary: 353.5 51.6% 42.2%;
     --ring: 353.5 51.6% 42.2%;

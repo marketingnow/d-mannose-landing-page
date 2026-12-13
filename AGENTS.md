@@ -1,5 +1,7 @@
 # Architecture rules
 
+- Email designs live on a standalone preview route with URL-based device selection and scoped theme tokens; preview links never imply a real saved checkout or email sending.
+
 - PDP v2's bottom promotional CTA scrolls to the existing package selector rather than starting checkout, so shoppers can choose their bundle first.
 - V4's comparison receives its feature list from the page as props so comparison content remains separate from presentation.
 - Shared comparison image placement is selected by page props so powder-specific sizing does not alter capsule pages.
