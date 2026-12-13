@@ -3,7 +3,6 @@ import { ArrowLeft, ArrowRight, Monitor, Smartphone, ShieldCheck, Sparkles, Pack
 import logo from "@/assets/uri-rose-logo.png";
 import pouches from "@/assets/urirose-2-pouches.png";
 import healthLabsLogo from "@/assets/logo.png";
-import pouch from "@/assets/urirose-dmannose-pouch-cutout-v2.webp";
 
 export default function EmailPreview() {
   const [params, setParams] = useSearchParams();
@@ -86,12 +85,6 @@ export default function EmailPreview() {
         <section aria-label="Bold email variation" className={`mx-auto w-full overflow-hidden rounded-xl border border-border bg-card shadow-lift ${mobile ? "max-w-[375px]" : "max-w-[600px]"}`}>
           <BoldEmailVariation />
         </section>
-        <div className="mb-6 mt-16 flex items-center justify-between gap-3 text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-          <span>Variation 03 · Reference layout</span><span>Design preview</span>
-        </div>
-        <section aria-label="Reference email variation" className={`mx-auto w-full overflow-hidden rounded-xl border border-border bg-card shadow-lift ${mobile ? "max-w-[375px]" : "max-w-[600px]"}`}>
-          <ReferenceEmailVariation />
-        </section>
         <p className="mx-auto mt-6 max-w-[540px] text-center text-xs leading-5 text-muted-foreground">Visual draft with an example two-pouch order. The button opens the powder page, not a saved checkout. Email sending and footer links aren't connected.</p>
       </div>
     </main>
@@ -162,30 +155,6 @@ function StructuredEmailFooter() {
       <p className="mt-3">© 2026 Health Labs Nutra. All prices in CAD.</p>
       <p className="mt-1 underline underline-offset-4">Unsubscribe · Privacy policy</p>
     </footer>
-  );
-}
-
-function ReferenceEmailVariation() {
-  return (
-    <article aria-label="HealthLabs reference email" className="bg-card text-foreground">
-      <div className="bg-background px-6 pb-9 pt-9 text-center">
-        <img src={healthLabsLogo} alt="HealthLabs Nutra" className="mx-auto h-12 w-[145px] object-contain" />
-        <h2 className="mt-7 text-[clamp(30px,6vw,42px)] font-bold leading-[1.05] tracking-tight">YOUR DAILY SCOOP<br /><span className="text-primary">IS WAITING</span></h2>
-        <p className="mt-4 text-[10px] uppercase tracking-[0.3em]">A little reminder</p>
-      </div>
-      <div className="px-6 py-8 text-center">
-        <p className="mx-auto max-w-[390px] text-sm leading-6">Life gets busy. If you stepped away from checkout, here's a little reminder of what caught your eye.</p>
-        <div className="mx-auto my-7 flex h-[270px] w-[230px] max-w-full items-center justify-center bg-secondary p-5"><img src={pouch} alt="UriRose D-Mannose Powder pouch" className="h-full w-full object-contain" /></div>
-        <OrderPreviewButton label="Back to my cart" dark />
-        <ReviewStarsPreview />
-        <p className="mx-auto mb-3 mt-7 max-w-[390px] text-sm leading-6">Try it risk-free for 180 days, love it or get your money back.</p>
-        <p className="mx-auto mb-6 max-w-[390px] text-sm leading-6">Have a question before you decide? Reply to this email. We're here to help.</p>
-        <OrderPreviewButton label="View my cart" dark />
-        <ReviewStarsPreview />
-      </div>
-      <EmailReassurance />
-      <StructuredEmailFooter />
-    </article>
   );
 }
 
