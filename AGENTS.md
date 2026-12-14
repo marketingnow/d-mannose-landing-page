@@ -24,3 +24,4 @@
 - V3's timeline owns its decorative photo backdrop separately from milestone content, so background styling does not change the approved copy.
 - V3's selected guarantee pairs left-side promise text with the existing lifestyle photo and a package-scroll CTA in one scoped component, so its layout stays isolated from other sections and pages.
 - The powder advertorial is one standalone route whose two styles are separate renderers chosen by a URL parameter and fed by one shared item list, so wording changes once and a rejected style can be removed cleanly.
+- The powder advertorial's buy buttons are plain links to one shop URL constant rather than in-app routes, so the destination changes in one place.

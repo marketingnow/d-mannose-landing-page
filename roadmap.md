@@ -1,7 +1,8 @@
 # Tasks
 
 - [x] Build the 7-item powder advertorial in two switchable styles (7 Mistakes, 7 Things To Know) from the supplied headings.
-- [ ] Replace the advertorial's draft paragraph wording and keep only the chosen style once the user decides.
+- [x] Apply the supplied word-for-word advertorial copy, 12px corners, black text and shop links to both styles, with the checklist, comparison table and closing section.
+- [ ] Add the #6 photo and the three [Result] lines to the advertorial when the user supplies them; keep only the chosen style once decided.
 
 - [x] Merge Variation 02 reassurance and guarantee into one red section and refine its natural-ingredients card; check desktop and phones.
 
