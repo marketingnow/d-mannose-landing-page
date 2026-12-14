@@ -1,7 +1,7 @@
 import { Link, useSearchParams } from "react-router-dom";
 import { ArrowRight, Check, ShieldCheck, Star } from "lucide-react";
 import logo from "@/assets/uri-rose-logo.png";
-import heroPhoto from "@/assets/urirose-powder-cranberries-main.png";
+import heroPhoto from "@/assets/urirose-pouch-kitchen-water.png";
 import cranberryPhoto from "@/assets/timeline-cranberry-powder-editorial.jpg";
 import ingredientPhoto from "@/assets/dmannose-pure-ingredient.png";
 import twoPouches from "@/assets/urirose-2-pouches.png";
@@ -270,7 +270,7 @@ function MistakesVersion() {
         <h1 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] md:text-[60px]">{listicleTitle}</h1>
         <Intro className="mt-5 text-[19px] leading-8 md:text-[21px]" />
         <Rating className="mt-5" />
-        <img src={heroPhoto} alt="D-Mannose Powder with cranberries" className={`mt-8 block h-auto w-full ${radius} border border-border`} />
+        <img src={heroPhoto} alt="D-Mannose Powder pouch beside a glass of water and cranberries" className={`mt-8 block h-auto w-full ${radius} border border-border`} />
 
         {listicleItems.map(({ title, body, photo }, index) => (
           <div key={title}>
@@ -313,7 +313,7 @@ function ThingsVersion() {
             <Rating className="mt-5 justify-center md:justify-start" />
             <ShopLink className="mt-7 w-full sm:w-auto">Choose your package</ShopLink>
           </div>
-          <img src={heroPhoto} alt="D-Mannose Powder with cranberries" className={`mx-auto block aspect-square w-full max-w-[460px] ${radius} border border-border object-cover`} />
+          <img src={heroPhoto} alt="D-Mannose Powder pouch beside a glass of water and cranberries" className={`mx-auto block h-auto w-full ${radius} border border-border`} />
         </div>
       </header>
 
