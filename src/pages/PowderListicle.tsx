@@ -275,7 +275,7 @@ function MistakesVersion() {
         {listicleItems.map(({ title, body, photo }, index) => (
           <div key={title}>
             <section className={divided}>
-              <p className={`inline-block ${radius} bg-primary px-4 py-1.5 text-xs font-bold uppercase tracking-[0.14em] text-primary-foreground`}>Mistake #{index + 1}</p>
+              <p className="text-sm font-bold uppercase tracking-[0.14em] text-primary">Mistake #{index + 1}</p>
               <h2 className={`mt-4 ${sectionHeading}`}>{title}</h2>
               <Blocks blocks={body} className="mt-5 text-[18px] leading-8" />
               {photo && <ItemPhoto photo={photo} className={`mt-7 block aspect-[16/10] w-full ${radius} border border-border`} />}
