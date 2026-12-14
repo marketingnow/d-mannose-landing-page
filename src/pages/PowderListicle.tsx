@@ -2,12 +2,14 @@ import { useSearchParams } from "react-router-dom";
 import { ArrowRight, Check, ShieldCheck } from "lucide-react";
 import heroPhoto from "@/assets/urirose-pouch-kitchen-water.png";
 import cranberryPhoto from "@/assets/timeline-cranberry-powder-editorial.jpg";
+import juicePhoto from "@/assets/cranberry-juice-glass.png";
 import ingredientPhoto from "@/assets/dmannose-pure-ingredient.png";
 import twoPouches from "@/assets/urirose-2-pouches.png";
 
 export const shopUrl = "https://ca.healthlabsnutra.com/product/d-mannose-powder/";
 
-type Photo = { src: string; alt: string; contain?: boolean } | "placeholder";
+type Picture = { src: string; alt: string; contain?: boolean };
+type Photo = Picture | { pair: [Picture, Picture] } | "placeholder";
 type Block = string | { list: string[] } | { box: { title: string; blocks: Block[] } };
 
 export const listicleTitle = "7 Things To Know Before Trying D-Mannose Powder";
@@ -24,7 +26,7 @@ export const listicleItems: { title: string; body: Block[]; photo?: Photo }[] = 
       "D-mannose is a simple natural sugar. Your body sends it to your bladder and passes it out in your urine.",
       "You don't need a chemistry degree to spot the difference. Flip the pouch over and look for one thing: 100% D-mannose.",
     ],
-    photo: { src: cranberryPhoto, alt: "Cranberries beside a small bowl of white powder" },
+    photo: { pair: [{ src: juicePhoto, alt: "A glass of cranberry juice with cranberries" }, { src: cranberryPhoto, alt: "Cranberries beside a small bowl of white powder" }] },
   },
   {
     title: "Buying The Cheapest D-Mannose Capsule And Calling It \"Close Enough\"",
@@ -165,7 +167,12 @@ function Blocks({ blocks, className }: { blocks: Block[]; className: string }) {
   );
 }
 
-function ItemPhoto({ photo, className }: { photo: Photo; className: string }) {
+function ItemPhoto({ photo, className, pairClassName }: { photo: Photo; className: string; pairClassName: string }) {
+  if (typeof photo === "object" && "pair" in photo) return (
+    <div className={`grid grid-cols-2 gap-3 md:gap-4 ${pairClassName}`}>
+      {photo.pair.map(({ src, alt }) => <img key={src} src={src} alt={alt} loading="lazy" className={`block aspect-[4/5] w-full ${radius} border border-border object-cover`} />)}
+    </div>
+  );
   if (photo === "placeholder") return <div role="img" aria-label="Image placeholder" className={`bg-surface-alt ${className}`} />;
   return <img src={photo.src} alt={photo.alt} loading="lazy" className={`${photo.contain ? "bg-surface-alt object-contain p-6" : "object-cover object-top"} ${className}`} />;
 }
@@ -267,7 +274,7 @@ function MistakesVersion() {
               <p className="text-sm font-bold uppercase tracking-[0.14em] text-primary">Mistake #{index + 1}</p>
               <h2 className={`mt-4 ${sectionHeading}`}>{title}</h2>
               <Blocks blocks={body} className="mt-5 text-[18px] leading-8" />
-              {photo && <ItemPhoto photo={photo} className={`mt-7 block aspect-[16/10] w-full ${radius} border border-border`} />}
+              {photo && <ItemPhoto photo={photo} pairClassName="mt-7" className={`mt-7 block aspect-[16/10] w-full ${radius} border border-border`} />}
             </section>
             {index === 3 && <div className="mt-12"><MidCallout /></div>}
           </div>
@@ -306,21 +313,26 @@ function ThingsVersion() {
 
       <div className="mx-auto max-w-[1100px] px-5 py-12 md:px-10 md:py-20">
         <ol className="space-y-6 md:space-y-8">
-          {listicleItems.map(({ title, body, photo }, index) => (
+          {listicleItems.map(({ title, body, photo }, index) => {
+            const pair = typeof photo === "object" && "pair" in photo;
+            const side = photo && !pair;
+            return (
             <li key={title}>
-              <article className={`grid overflow-hidden ${radius} border border-border bg-card shadow-soft ${photo ? "md:grid-cols-2" : ""}`}>
-                {photo && <ItemPhoto photo={photo} className={`block aspect-[4/3] h-full w-full md:aspect-auto md:min-h-[340px] ${index % 4 === 2 ? "md:order-2" : ""}`} />}
-                <div className={`min-w-0 p-6 md:p-10 ${photo ? "self-center" : "md:grid md:grid-cols-[120px_minmax(0,1fr)] md:gap-8"}`}>
+              <article className={`grid overflow-hidden ${radius} border border-border bg-card shadow-soft ${side ? "md:grid-cols-2" : ""}`}>
+                {side && <ItemPhoto photo={photo} pairClassName="" className={`block aspect-[4/3] h-full w-full md:aspect-auto md:min-h-[340px] ${index % 4 === 2 ? "md:order-2" : ""}`} />}
+                <div className={`min-w-0 p-6 md:p-10 ${side ? "self-center" : "md:grid md:grid-cols-[120px_minmax(0,1fr)] md:gap-8"}`}>
                   <p aria-hidden="true" className="font-display text-[56px] font-medium italic leading-none text-primary md:text-[76px]">{String(index + 1).padStart(2, "0")}</p>
                   <div className="min-w-0">
-                    <h2 className={`mt-4 font-inter text-[28px] font-semibold leading-[1.15] ${photo ? "md:mt-5" : "md:mt-0"}`}>{title}</h2>
+                    <h2 className={`mt-4 font-inter text-[28px] font-semibold leading-[1.15] ${side ? "md:mt-5" : "md:mt-0"}`}>{title}</h2>
                     <Blocks blocks={body} className="mt-4 text-[18px] leading-8" />
+                    {pair && <ItemPhoto photo={photo} pairClassName="mt-7" className="" />}
                   </div>
                 </div>
               </article>
               {index === 3 && <div className="mt-6 md:mt-8"><MidCallout /></div>}
             </li>
-          ))}
+            );
+          })}
         </ol>
         <div className="mt-6 space-y-6 md:mt-8 md:space-y-8">
           <div className={card}><Checklist /></div>
