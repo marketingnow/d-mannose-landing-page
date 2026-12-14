@@ -93,6 +93,16 @@ All colors MUST be HSL.
     --surface-alt: 9 48% 91%;
   }
 
+  .powder-listicle {
+    --primary: 353.5 51.6% 42.2%;
+    --ring: 353.5 51.6% 42.2%;
+    --foreground: 30 6% 15%;
+    --muted-foreground: 30 6% 35%;
+    --secondary: 25 16% 93%;
+    --border: 15 22% 84%;
+    --surface-alt: 9 55% 94%;
+  }
+
   .pdp-v2-offer {
     --primary: 353.5 51.6% 42.2%;
     --ring: 353.5 51.6% 42.2%;
