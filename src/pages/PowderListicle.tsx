@@ -146,20 +146,27 @@ function Intro({ className }: { className: string }) {
   );
 }
 
-function Blocks({ blocks, className }: { blocks: Block[]; className: string }) {
+function Blocks({ blocks, className, corrected = false }: { blocks: Block[]; className: string; corrected?: boolean }) {
   return (
     <>
       {blocks.map((block, index) => {
-        if (typeof block === "string") return <p key={index} className={className}>{block}</p>;
+        if (typeof block === "string") return <div key={index}>
+          <p className={className}>{block}</p>
+          {corrected && block.endsWith("Drugstores. Discount shelves.") && <ImageSlot label="Capsule bottles image placeholder" overlay={["⚠ 500 mg per capsule"]} caption="3 bottles. 500 mg each. You'd need 4 a day." />}
+          {corrected && block.endsWith("It was not.") && <ImageSlot label="Supplement label image placeholder" caption="The front sells you. The back tells you. Most people never turn it over." />}
+          {corrected && block.endsWith("And it was given a few days.") && <ImageSlot label="Single capsule image placeholder" caption="One 500 mg capsule was never a dose." />}
+          {corrected && block.endsWith("But it was enough for me to keep going.") && <ShopLink className="mt-6 w-full">Start Your 180-Day Test</ShopLink>}
+          {corrected && block.endsWith("Bad idea.") && <ImageSlot label="Fruit and serving image placeholder" overlay={["A bowl of fruit: trace amounts", "One serving: 2,000 mg"]} caption="A whole bowl of fruit. Still only trace amounts." />}
+        </div>;
         if ("list" in block) return (
-          <ul key={index} className={`${className} space-y-2`}>
+          <div key={index}><ul className={`${className} space-y-2`}>
             {block.list.map(item => <li key={item} className="flex gap-3"><Check size={20} strokeWidth={2.4} className="mt-1.5 shrink-0 text-primary" aria-hidden="true" /><span>{item}</span></li>)}
-          </ul>
+          </ul>{corrected && block.list.includes("Taste") && <ShopLink className="mt-6 w-full">Visit The Official Health Labs Nutra Shop</ShopLink>}</div>
         );
         return (
           <div key={index} className={`mt-7 ${radius} border border-border bg-surface-alt p-6 md:p-8`}>
             <h3 className="font-inter text-[22px] font-semibold leading-tight">{block.box.title}</h3>
-            <Blocks blocks={block.box.blocks} className={className} />
+            <Blocks blocks={block.box.blocks} className={className} corrected={corrected} />
           </div>
         );
       })}
@@ -178,6 +185,48 @@ function ItemPhoto({ photo, className, pairClassName }: { photo: Photo; classNam
 }
 
 const sectionHeading = "font-inter text-[28px] font-semibold leading-[1.15]";
+
+function ImageSlot({ label, caption, overlay = [], pair = false }: { label: string; caption?: string; overlay?: string[]; pair?: boolean }) {
+  return (
+    <figure className="mt-7">
+      <div className={pair ? "grid grid-cols-2 gap-2 bg-card" : ""}>
+        {(pair ? ["Left", "Right"] : [""]).map(side => (
+          <div key={side} role="img" aria-label={`${side ? `${side} ` : ""}${label}`} className={`relative w-full ${pair ? "aspect-[4/5]" : "aspect-[16/10]"} ${radius} border border-border bg-surface-alt`}>
+            {overlay.length > 0 && <div className="absolute inset-x-3 top-3 flex items-start justify-between gap-2">
+              {overlay.map(text => <span key={text} className={`${radius} bg-card px-3 py-2 text-xs font-semibold text-foreground sm:text-sm`}>{text}</span>)}
+            </div>}
+          </div>
+        ))}
+      </div>
+      {caption && <figcaption className="mt-3 text-center text-[16px] leading-6 text-foreground">{caption}</figcaption>}
+    </figure>
+  );
+}
+
+function BladderDiagram() {
+  const panels = ["Bacteria stick to the bladder wall", "D-mannose: bacteria stick to it and get washed out"];
+  return <figure className="mt-7">
+    <div className="grid grid-cols-2 gap-2">
+      {panels.map((text, index) => <div key={text} className={`${radius} border border-border bg-surface-alt p-3 sm:p-5`}>
+        <svg viewBox="0 0 240 160" className="w-full text-primary" aria-hidden="true">
+          <path d="M25 25 V85 Q25 140 120 140 Q215 140 215 85 V25" fill="none" stroke="currentColor" strokeWidth="8" />
+          {[65, 120, 175].map((x, i) => <g key={x}>
+            <rect x={x - 12} y={index ? 48 + i * 8 : 100 - Math.abs(i - 1) * 12} width="24" height="12" rx="6" fill="currentColor" transform={`rotate(${i * 25}, ${x}, 100)`} />
+            {index === 1 && <><circle cx={x} cy={80 + i * 8} r="12" fill="none" stroke="currentColor" strokeWidth="3" /><path d={`M${x} ${100 + i * 6} v18 m-5 -5 l5 5 l5 -5`} fill="none" stroke="currentColor" strokeWidth="2" /></>}
+          </g>)}
+        </svg>
+        <p className="text-center text-[18px] font-semibold leading-6">{text}</p>
+      </div>)}
+    </div>
+    <figcaption className="mt-3 text-center text-[16px] leading-6">Illustration only.</figcaption>
+  </figure>;
+}
+
+function CaptionedPouches({ className, caption }: { className: string; caption?: string }) {
+  return <figure><img src={twoPouches} alt="Two D-Mannose Powder pouches" loading="lazy" className={className} />
+    {caption && <figcaption className="mt-3 text-center text-[16px] leading-6">{caption}</figcaption>}
+  </figure>;
+}
 
 function Checklist() {
   return (
@@ -222,19 +271,21 @@ function Comparison() {
   );
 }
 
-function ForMe() {
+function ForMe({ corrected = false }: { corrected?: boolean }) {
   return (
     <section aria-labelledby="listicle-for-me-title">
       <h2 id="listicle-for-me-title" className={sectionHeading}>Is It For Someone Like Me?</h2>
+      {corrected && <ImageSlot label="Reader lifestyle image placeholder" />}
       {forMeParagraphs.map(paragraph => <p key={paragraph} className="mt-5 text-[18px] leading-8">{paragraph}</p>)}
+      {corrected && <ShopLink className="mt-6 w-full">Check Stock</ShopLink>}
     </section>
   );
 }
 
-function OfferBlock() {
+function OfferBlock({ corrected = false }: { corrected?: boolean }) {
   return (
     <section aria-labelledby="listicle-offer-title" className={`grid items-center gap-8 ${radius} border border-border bg-surface-alt p-6 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-10 md:p-10`}>
-      <img src={twoPouches} alt="Two D-Mannose Powder pouches" loading="lazy" className="mx-auto block h-auto w-full max-w-[340px]" />
+      {corrected ? <CaptionedPouches className="mx-auto block h-auto w-full max-w-[340px]" /> : <img src={twoPouches} alt="Two D-Mannose Powder pouches" loading="lazy" className="mx-auto block h-auto w-full max-w-[340px]" />}
       <div className="min-w-0">
         <p className="text-sm font-bold uppercase tracking-[0.14em] text-primary">D-Mannose Powder</p>
         <h2 id="listicle-offer-title" className="mt-3 font-inter text-[28px] font-semibold leading-[1.15]">6 Full Months.<br />180-Day Money-Back Promise.</h2>
@@ -245,10 +296,10 @@ function OfferBlock() {
   );
 }
 
-function MidCallout() {
+function MidCallout({ corrected = false }: { corrected?: boolean }) {
   return (
     <aside aria-label="D-Mannose Powder" className={`grid items-center gap-5 ${radius} border border-border bg-surface-alt p-6 sm:grid-cols-[150px_minmax(0,1fr)] md:p-8`}>
-      <img src={twoPouches} alt="Two D-Mannose Powder pouches" loading="lazy" className="mx-auto block h-auto w-[150px]" />
+      {corrected ? <CaptionedPouches className="mx-auto block h-auto w-[150px]" /> : <img src={twoPouches} alt="Two D-Mannose Powder pouches" loading="lazy" className="mx-auto block h-auto w-[150px]" />}
       <div className="min-w-0">
         <h2 className="font-inter text-[28px] font-semibold leading-tight">One pure ingredient. One serving a day.</h2>
         <p className="mt-2 flex items-center gap-2 text-[18px]"><ShieldCheck size={18} className="shrink-0 text-primary" aria-hidden="true" /> 180-Day Money-Back Guarantee</p>
@@ -258,7 +309,7 @@ function MidCallout() {
   );
 }
 
-function MistakesVersion() {
+function MistakesVersion({ corrected = false }: { corrected?: boolean }) {
   const divided = "mt-12 border-t border-border pt-10 md:mt-14 md:pt-12";
   return (
     <div className="bg-card pb-28">
@@ -266,24 +317,29 @@ function MistakesVersion() {
         <p className="text-xs font-semibold uppercase tracking-[0.18em]">Bladder health · Sponsored content</p>
         <h1 className="mt-4 font-inter text-[36px] font-semibold leading-[1.1]">{listicleTitle}</h1>
         <Intro className="mt-5 text-[18px] leading-8" />
-        <img src={heroPhoto} alt="D-Mannose Powder pouch beside a glass of water and cranberries" className={`mt-8 block h-auto w-full ${radius} border border-border`} />
+        {corrected ? <ImageSlot label="Hero image placeholder" pair /> : <img src={heroPhoto} alt="D-Mannose Powder pouch beside a glass of water and cranberries" className={`mt-8 block h-auto w-full ${radius} border border-border`} />}
 
         {listicleItems.map(({ title, body, photo }, index) => (
           <div key={title}>
             <section className={divided}>
               <p className="text-sm font-bold uppercase tracking-[0.14em] text-primary">Mistake #{index + 1}</p>
               <h2 className={`mt-4 ${sectionHeading}`}>{title}</h2>
-              <Blocks blocks={body} className="mt-5 text-[18px] leading-8" />
-              {photo && <ItemPhoto photo={photo} pairClassName="mt-7" className={`mt-7 block aspect-[16/10] w-full ${radius} border border-border`} />}
+              <Blocks blocks={body} className="mt-5 text-[18px] leading-8" corrected={corrected} />
+              {corrected ? <>
+                {index === 0 && <ImageSlot label="Cranberry juice and D-mannose image placeholder" pair caption="Left: cranberry juice, about 22 g of sugar per 100 ml. Right: pure D-mannose powder." />}
+                {index === 2 && <BladderDiagram />}
+                {index === 4 && <div className="mt-7"><CaptionedPouches className={`block aspect-[16/10] w-full ${radius} border border-border bg-surface-alt object-contain p-6`} caption="Two pouches. Six months. One serving a day." /></div>}
+                {index === 5 && <ImageSlot label="Image placeholder" />}
+              </> : photo && <ItemPhoto photo={photo} pairClassName="mt-7" className={`mt-7 block aspect-[16/10] w-full ${radius} border border-border`} />}
             </section>
-            {index === 3 && <div className="mt-12"><MidCallout /></div>}
+            {index === 3 && <div className="mt-12"><MidCallout corrected={corrected} /></div>}
           </div>
         ))}
 
         <div className={divided}><Checklist /></div>
         <div className="mt-10"><Comparison /></div>
-        <div className={divided}><ForMe /></div>
-        <div className="mt-14"><OfferBlock /></div>
+        <div className={divided}><ForMe corrected={corrected} /></div>
+        <div className="mt-14"><OfferBlock corrected={corrected} /></div>
       </article>
 
       <div className="fixed inset-x-0 bottom-0 z-30 border-t border-border bg-card px-4 py-3 shadow-nav">
@@ -348,6 +404,7 @@ function ThingsVersion() {
 export default function PowderListicle() {
   const [params, setParams] = useSearchParams();
   const things = params.get("style") === "things";
+  const corrected = params.get("style") === "mistakes-corrected";
   const setStyle = (style: string) => setParams(previous => {
     previous.set("style", style);
     return previous;
@@ -356,18 +413,20 @@ export default function PowderListicle() {
 
   return (
     <main className="powder-listicle min-h-screen bg-background font-body text-foreground">
+      {corrected && <a href={shopUrl} className="block bg-primary px-5 py-4 text-center text-[18px] font-semibold text-primary-foreground underline underline-offset-4">See Today's Price At The Official Health Labs Nutra Shop</a>}
       <div className="border-b border-border bg-secondary px-5 py-3 md:px-10">
         <div className="mx-auto flex max-w-[1100px] flex-wrap items-center justify-between gap-3">
           <p className="text-xs uppercase tracking-[0.14em]">Design preview</p>
-          <div className={`flex gap-1 ${radius} border border-border bg-secondary p-1`} aria-label="Page style">
-            <button onClick={() => setStyle("mistakes")} aria-pressed={!things} className={tab(!things)}>Option A · 7 Mistakes</button>
+          <div className={`flex flex-wrap gap-1 ${radius} border border-border bg-secondary p-1`} aria-label="Page style">
+            <button onClick={() => setStyle("mistakes")} aria-pressed={!things && !corrected} className={tab(!things && !corrected)}>Option A · 7 Mistakes</button>
             <button onClick={() => setStyle("things")} aria-pressed={things} className={tab(things)}>Option B · 7 Things To Know</button>
+            <button onClick={() => setStyle("mistakes-corrected")} aria-pressed={corrected} className={tab(corrected)}>Option C · 7 Mistakes Updated</button>
           </div>
         </div>
       </div>
-      {things ? <ThingsVersion /> : <MistakesVersion />}
+      {things ? <ThingsVersion /> : <MistakesVersion corrected={corrected} />}
       <footer className="border-t border-border bg-background px-5 py-8 pb-28 text-center text-xs">
-        <p>Sponsored content.</p>
+        <p>{corrected ? "This article is sponsored content. Individual results vary. Images are illustrative." : "Sponsored content."}</p>
       </footer>
     </main>
   );

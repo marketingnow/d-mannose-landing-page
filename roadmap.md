@@ -1,5 +1,8 @@
 # Tasks
 
+- [x] Add the supplied corrected Mistakes variation as Option C without replacing A or B.
+- [ ] Supply the new variation's image slots and missing hero/mid/final image captions; waiting on the owner.
+
 - [x] Build the 7-item powder advertorial in two switchable styles (7 Mistakes, 7 Things To Know) from the supplied headings.
 - [x] Apply the supplied word-for-word advertorial copy, 12px corners, black text and shop links to both styles, with the checklist, comparison table and closing section.
 - [ ] Add the #6 photo and the three [Result] lines to the advertorial when the user supplies them; keep only the chosen style once decided.
