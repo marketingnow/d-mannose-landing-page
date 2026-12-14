@@ -74,6 +74,7 @@ export default {
       fontFamily: {
         display: ['"Cormorant Garamond"', "serif"],
         body: ['"DM Sans"', "sans-serif"],
+        inter: ["Inter", "sans-serif"],
       },
       borderRadius: {
         lg: "var(--radius)",

@@ -156,7 +156,7 @@ function Blocks({ blocks, className }: { blocks: Block[]; className: string }) {
         );
         return (
           <div key={index} className={`mt-7 ${radius} border border-border bg-surface-alt p-6 md:p-8`}>
-            <h3 className="font-display text-[22px] font-semibold leading-tight">{block.box.title}</h3>
+            <h3 className="font-inter text-[22px] font-semibold leading-tight">{block.box.title}</h3>
             <Blocks blocks={block.box.blocks} className={className} />
           </div>
         );
@@ -170,7 +170,7 @@ function ItemPhoto({ photo, className }: { photo: Photo; className: string }) {
   return <img src={photo.src} alt={photo.alt} loading="lazy" className={`${photo.contain ? "bg-surface-alt object-contain p-6" : "object-cover object-top"} ${className}`} />;
 }
 
-const sectionHeading = "font-display text-[28px] font-semibold leading-[1.15]";
+const sectionHeading = "font-inter text-[28px] font-semibold leading-[1.15]";
 
 function Checklist() {
   return (
@@ -194,7 +194,7 @@ function Comparison() {
       <div className={`overflow-hidden ${radius} border border-border bg-card`}>
         <table className="w-full table-fixed border-collapse text-left text-[14px] leading-6 md:text-[18px] md:leading-8">
           <thead>
-            <tr className="font-display text-[18px] md:text-[24px]">
+            <tr className="font-inter">
               <th scope="col" className="p-3 font-semibold md:p-5">What to check</th>
               <th scope="col" className="border-l border-border p-3 font-semibold md:p-5">Most capsules</th>
               <th scope="col" className="border-l border-border bg-primary p-3 font-semibold text-primary-foreground md:p-5">Ours</th>
@@ -230,7 +230,7 @@ function OfferBlock() {
       <img src={twoPouches} alt="Two D-Mannose Powder pouches" loading="lazy" className="mx-auto block h-auto w-full max-w-[340px]" />
       <div className="min-w-0">
         <p className="text-sm font-bold uppercase tracking-[0.14em] text-primary">D-Mannose Powder</p>
-        <h2 id="listicle-offer-title" className="mt-3 font-display text-[28px] font-semibold leading-[1.15]">6 Full Months.<br />180-Day Money-Back Promise.</h2>
+        <h2 id="listicle-offer-title" className="mt-3 font-inter text-[28px] font-semibold leading-[1.15]">6 Full Months.<br />180-Day Money-Back Promise.</h2>
         <p className="mt-4 text-lg leading-7">Try it risk-free for 180 days, love it or get your money back.</p>
         <ShopLink className="mt-6 w-full">Choose your package</ShopLink>
       </div>
@@ -243,7 +243,7 @@ function MidCallout() {
     <aside aria-label="D-Mannose Powder" className={`grid items-center gap-5 ${radius} border border-border bg-surface-alt p-6 sm:grid-cols-[150px_minmax(0,1fr)] md:p-8`}>
       <img src={twoPouches} alt="Two D-Mannose Powder pouches" loading="lazy" className="mx-auto block h-auto w-[150px]" />
       <div className="min-w-0">
-        <h2 className="font-display text-[28px] font-semibold leading-tight">One pure ingredient. One serving a day.</h2>
+        <h2 className="font-inter text-[28px] font-semibold leading-tight">One pure ingredient. One serving a day.</h2>
         <p className="mt-2 flex items-center gap-2 text-[18px]"><ShieldCheck size={18} className="shrink-0 text-primary" aria-hidden="true" /> 180-Day Money-Back Guarantee</p>
         <ShopLink className="mt-5 w-full sm:w-auto">See the packages</ShopLink>
       </div>
@@ -257,7 +257,7 @@ function MistakesVersion() {
     <div className="bg-card pb-28">
       <article className="mx-auto max-w-[760px] px-5 pt-10 md:px-10 md:pt-14">
         <p className="text-xs font-semibold uppercase tracking-[0.18em]">Bladder health · Sponsored content</p>
-        <h1 className="mt-4 font-display text-[36px] font-semibold leading-[1.1]">{listicleTitle}</h1>
+        <h1 className="mt-4 font-inter text-[36px] font-semibold leading-[1.1]">{listicleTitle}</h1>
         <Intro className="mt-5 text-[18px] leading-8" />
         <img src={heroPhoto} alt="D-Mannose Powder pouch beside a glass of water and cranberries" className={`mt-8 block h-auto w-full ${radius} border border-border`} />
 
@@ -297,7 +297,7 @@ function ThingsVersion() {
         <div className="mx-auto grid max-w-[1100px] items-center gap-8 px-5 py-12 md:grid-cols-2 md:gap-12 md:px-10 md:py-20">
           <div className="min-w-0 text-center md:text-left">
             <p className="text-sm font-bold uppercase tracking-[0.16em] text-primary">Read this first</p>
-            <h1 className="mt-4 font-display text-[36px] font-semibold leading-[1.1]">7 Things To Know Before Trying <span className="italic text-primary"><span className="whitespace-nowrap">D-Mannose</span> Powder</span></h1>
+            <h1 className="mt-4 font-inter text-[36px] font-semibold leading-[1.1]">7 Things To Know Before Trying <span className="italic text-primary"><span className="whitespace-nowrap">D-Mannose</span> Powder</span></h1>
             <Intro className="mx-auto mt-5 max-w-[520px] text-[18px] leading-8 md:mx-0" />
           </div>
           <img src={heroPhoto} alt="D-Mannose Powder pouch beside a glass of water and cranberries" className={`mx-auto block h-auto w-full ${radius} border border-border`} />
@@ -313,7 +313,7 @@ function ThingsVersion() {
                 <div className={`min-w-0 p-6 md:p-10 ${photo ? "self-center" : "md:grid md:grid-cols-[120px_minmax(0,1fr)] md:gap-8"}`}>
                   <p aria-hidden="true" className="font-display text-[56px] font-medium italic leading-none text-primary md:text-[76px]">{String(index + 1).padStart(2, "0")}</p>
                   <div className="min-w-0">
-                    <h2 className={`mt-4 font-display text-[28px] font-semibold leading-[1.15] ${photo ? "md:mt-5" : "md:mt-0"}`}>{title}</h2>
+                    <h2 className={`mt-4 font-inter text-[28px] font-semibold leading-[1.15] ${photo ? "md:mt-5" : "md:mt-0"}`}>{title}</h2>
                     <Blocks blocks={body} className="mt-4 text-[18px] leading-8" />
                   </div>
                 </div>
