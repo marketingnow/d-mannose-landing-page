@@ -1,6 +1,5 @@
-import { Link, useSearchParams } from "react-router-dom";
-import { ArrowRight, Check, ShieldCheck, Star } from "lucide-react";
-import logo from "@/assets/uri-rose-logo.png";
+import { useSearchParams } from "react-router-dom";
+import { ArrowRight, Check, ShieldCheck } from "lucide-react";
 import heroPhoto from "@/assets/urirose-pouch-kitchen-water.png";
 import cranberryPhoto from "@/assets/timeline-cranberry-powder-editorial.jpg";
 import ingredientPhoto from "@/assets/dmannose-pure-ingredient.png";
@@ -137,8 +136,9 @@ function ShopLink({ children, className = "" }: { children: React.ReactNode; cla
 function Intro({ className }: { className: string }) {
   return (
     <>
-      <p className={className}>Since the video went live, I keep getting the same private messages. So I'll answer the most common questions below. But before you read anything else, check if the current batch is still available at the <a href={shopUrl} className="font-semibold text-primary underline underline-offset-4">Official Health Labs Nutra Shop</a>.</p>
-      <p className="mt-4 text-sm font-semibold">{listicleUpdated}</p>
+      <p className={className}>Since the video went live, I keep getting the same private messages. So I'll answer the most common questions below. But before you read anything else, check if the current batch is still available at the Official Health Labs Nutra Shop.</p>
+      <ShopLink className="mt-6 w-full py-5 text-base md:text-lg">Choose your package</ShopLink>
+      <p className="mt-6 text-sm font-semibold">{listicleUpdated}</p>
       <p className={className}>{introClosing}</p>
     </>
   );
@@ -168,15 +168,6 @@ function Blocks({ blocks, className }: { blocks: Block[]; className: string }) {
 function ItemPhoto({ photo, className }: { photo: Photo; className: string }) {
   if (photo === "placeholder") return <div role="img" aria-label="Image placeholder" className={`bg-surface-alt ${className}`} />;
   return <img src={photo.src} alt={photo.alt} loading="lazy" className={`${photo.contain ? "bg-surface-alt object-contain p-6" : "object-cover object-top"} ${className}`} />;
-}
-
-function Rating({ className = "" }: { className?: string }) {
-  return (
-    <p role="group" aria-label="Rated 4.8 out of 5 · 100,000+ Happy Customers" className={`flex flex-wrap items-center gap-x-3 gap-y-1 text-sm ${className}`}>
-      <span className="flex gap-0.5" aria-hidden="true">{[0, 1, 2, 3, 4].map(star => <Star key={star} size={18} className="text-primary" fill="currentColor" strokeWidth={0} />)}</span>
-      <span><strong>4.8/5</strong> · 100,000+ Happy Customers</span>
-    </p>
-  );
 }
 
 const sectionHeading = "font-display text-[32px] font-semibold leading-[1.1] md:text-[42px]";
@@ -242,7 +233,6 @@ function OfferBlock() {
         <h2 id="listicle-offer-title" className="mt-3 font-display text-[34px] font-semibold leading-[1.08] md:text-[44px]">6 Full Months.<br />180-Day Money-Back Promise.</h2>
         <p className="mt-4 text-lg leading-7">Try it risk-free for 180 days, love it or get your money back.</p>
         <ShopLink className="mt-6 w-full">Choose your package</ShopLink>
-        <Rating className="mt-5" />
       </div>
     </section>
   );
@@ -269,7 +259,6 @@ function MistakesVersion() {
         <p className="text-xs font-semibold uppercase tracking-[0.18em]">Bladder health · Sponsored content</p>
         <h1 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] md:text-[60px]">{listicleTitle}</h1>
         <Intro className="mt-5 text-[19px] leading-8 md:text-[21px]" />
-        <Rating className="mt-5" />
         <img src={heroPhoto} alt="D-Mannose Powder pouch beside a glass of water and cranberries" className={`mt-8 block h-auto w-full ${radius} border border-border`} />
 
         {listicleItems.map(({ title, body, photo }, index) => (
@@ -310,8 +299,6 @@ function ThingsVersion() {
             <p className="text-sm font-bold uppercase tracking-[0.16em] text-primary">Read this first</p>
             <h1 className="mt-4 font-display text-[40px] font-semibold leading-[1.05] md:text-[58px]">7 Things To Know Before Trying <span className="italic text-primary"><span className="whitespace-nowrap">D-Mannose</span> Powder</span></h1>
             <Intro className="mx-auto mt-5 max-w-[520px] text-[18px] leading-8 md:mx-0" />
-            <Rating className="mt-5 justify-center md:justify-start" />
-            <ShopLink className="mt-7 w-full sm:w-auto">Choose your package</ShopLink>
           </div>
           <img src={heroPhoto} alt="D-Mannose Powder pouch beside a glass of water and cranberries" className={`mx-auto block h-auto w-full ${radius} border border-border`} />
         </div>
@@ -365,9 +352,6 @@ export default function PowderListicle() {
             <button onClick={() => setStyle("things")} aria-pressed={things} className={tab(things)}>Option B · 7 Things To Know</button>
           </div>
         </div>
-      </div>
-      <div className="border-b border-border bg-card px-5 py-4">
-        <Link to="/pdp-v3" className="mx-auto block w-fit"><img src={logo} alt="UriRose" className="h-9 w-[136px] object-contain" /></Link>
       </div>
       {things ? <ThingsVersion /> : <MistakesVersion />}
       <footer className="border-t border-border bg-background px-5 py-8 pb-28 text-center text-xs">
