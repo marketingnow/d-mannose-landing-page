@@ -36,12 +36,12 @@ const packages = canadaPackages;
 const bullets = [
   "Supports a clean, healthy urinary tract",
   "Helps flush unwanted bacteria naturally",
-  "1,000 mg pure D-Mannose, no fillers",
+  "1,000 mg pure D-Mannose per serving, no fillers",
   "Gentle on your gut, no antibiotics",
 ];
 
 const specs = [
-  { q: "Supplement Facts & Ingredients", a: "Each serving (2 capsules) provides 2,000 mg pure D-Mannose. Vegetable cellulose capsule. No fillers, sweeteners, gluten, dairy or artificial additives. Vegan and non-GMO." },
+  { q: "Supplement Facts & Ingredients", a: "Each serving (2 capsules) provides 1,000 mg pure D-Mannose. Vegetable cellulose capsule. No fillers, sweeteners, gluten, dairy or artificial additives. Vegan and non-GMO." },
   { q: "How to Take", a: "Daily support: 2 capsules daily with a full glass of water. Acute support: up to 2 capsules 2 to 3 times daily for a few days. Consult a health care practitioner prior to use if you are pregnant or breastfeeding, or if you are taking medication." },
   { q: "Purity & Testing", a: "Third-party lab tested for purity, potency and heavy metals. Manufactured in a GMP-compliant facility in Canada." },
   { q: "Shipping & 180-Day Guarantee", a: "Orders ship from Canada in discreet packaging. Delivery takes 4 to 10 days. No duties or customs fees. Try it for a full 180 days. If you're not satisfied, return it for a full refund, even if the bottle is empty." },
@@ -150,7 +150,7 @@ export default function PdpV4Canada() {
             <Stars /><span className="text-sm" style={{ color: C.dark, fontWeight: 600 }}>4.9/5 · 2,847 Reviews</span>
           </a>
           <h1 className="mt-4 pb-3 whitespace-nowrap text-[17px] min-[375px]:text-[19px] sm:text-[28px] md:text-[19px] lg:text-[26px] xl:text-[32px]" style={{ fontFamily: serif, color: C.dark, lineHeight: 1.1, fontWeight: 500, letterSpacing: "-0.01em", borderBottom: `1px solid ${C.line}` }}>Extra Strength D-Mannose 1,000 mg</h1>
-          <p className="mt-4 text-[17px] leading-7"><strong style={{ color: C.dark }}>Pure Bladder & Urinary Tract Support</strong> with 1,000 mg of pure D-Mannose per capsule.</p>
+          <p className="mt-4 text-[17px] leading-7"><strong style={{ color: C.dark }}>Pure Bladder & Urinary Tract Support</strong> with 1,000 mg of pure D-Mannose per serving.</p>
           <p className="mt-3 text-[17px] italic">Just 2 daily capsules for clean, everyday urinary tract defence.</p>
           <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 text-[17px] leading-snug">
             {bullets.map((b) => (
@@ -160,8 +160,8 @@ export default function PdpV4Canada() {
             ))}
           </ul>
           <div className="mt-6 py-5 flex items-baseline gap-3" style={{ borderTop: `1px solid ${C.line}`, borderBottom: `1px solid ${C.line}` }}>
-            <span style={{ fontFamily: serif, fontSize: 22, color: C.coral, fontWeight: 600 }}>${p.total}</span>
-            <span className="line-through text-sm" style={{ color: C.muted }}>${p.compare.toFixed(2)}</span>
+            <span style={{ fontFamily: serif, fontSize: 22, color: C.coral, fontWeight: 600 }}>${p.total} CAD</span>
+            <span className="line-through text-sm" style={{ color: C.muted }}>${p.compare.toFixed(2)} CAD</span>
           </div>
           <div id="packages" className="mt-5 flex flex-col gap-3 scroll-mt-24">
             {packages.map((x, i) => {
@@ -178,10 +178,10 @@ export default function PdpV4Canada() {
                   </span>
                   <span className="flex-1 min-w-0">
                     <span className="block" style={{ color: C.dark, fontWeight: 600, fontSize: 18 }}>{x.name}</span>
-                    <span className="block text-[15px] mt-0.5">${perBottle.toFixed(2)} / bottle{x.freeShip ? " + Free Shipping" : " + shipping"}</span>
+                    <span className="block text-[15px] mt-0.5">${perBottle.toFixed(2)} CAD / bottle{x.freeShip ? " + Free Shipping" : " + shipping"}</span>
                   </span>
                   <span className="text-right flex-shrink-0 leading-tight">
-                    <span className="block" style={{ fontFamily: serif, fontWeight: 600, fontSize: 20, color: C.coral }}>${x.total}</span>
+                    <span className="block" style={{ fontFamily: serif, fontWeight: 600, fontSize: 20, color: C.coral }}>${x.total} CAD</span>
                     {x.save && <span className="block text-xs font-semibold mt-1" style={{ color: C.muted }}>{x.save}</span>}
                   </span>
                 </button>
