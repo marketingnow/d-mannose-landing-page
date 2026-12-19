@@ -25,3 +25,4 @@
 - V3's selected guarantee pairs left-side promise text with the existing lifestyle photo and a package-scroll CTA in one scoped component, so its layout stays isolated from other sections and pages.
 - The powder advertorial uses URL-selected styles and one shared item list; corrected Mistakes content is opt-in through an explicit prop so original comparisons remain unchanged.
 - The powder advertorial's buy buttons are plain links to one shop URL constant rather than in-app routes, so the destination changes in one place.
+- The Canada capsule page is its own page file beside v4, with numeric bottle counts in its package table, so Canadian prices and copy never alter the original page; shared sections take regional wording and corner style through props.
