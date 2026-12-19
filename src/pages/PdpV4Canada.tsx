@@ -288,30 +288,22 @@ export default function PdpV4Canada() {
       </section>
 
       <Wave from={C.blush} to={C.off} />
-      {/* 10 Split promo */}
-      <section className="pdp-v2-offer py-16 md:py-20 px-5 bg-card text-card-foreground">
-        <div className="max-w-[1100px] mx-auto grid md:grid-cols-2 gap-8 md:gap-12 items-center">
-          <div className="min-w-0 flex flex-col justify-center">
-            <h3 className="text-center text-primary text-[30px] md:text-[36px] leading-tight font-medium tracking-normal" style={{ fontFamily: serif }}>Special Offer On Now!</h3>
-            <p className="mt-5 text-center text-[18px] leading-7">Feel like yourself again with HealthLabs Nutra D-Mannose, backed by our 180-day money-back guarantee.</p>
-            <p className="mt-8 text-[18px] font-semibold">Choose your package and get:</p>
-            <ul className="mt-4 pl-6 list-disc space-y-2 text-[18px] leading-7">
-              <li>Pure D-Mannose for bladder and urinary tract support</li>
-              <li>Bundle savings on 3 and 6 bottles</li>
-              <li>Free shipping from Canada on 3 or more bottles</li>
-              <li>A 180-day money-back guarantee</li>
-            </ul>
+      {/* 10 Bottom guarantee offer */}
+      <section aria-labelledby="canada-guarantee-title" className="border-y border-border bg-card px-6 py-16 md:px-10 md:py-24">
+        <div className="mx-auto grid max-w-[1100px] items-center gap-10 md:grid-cols-2 md:gap-12">
+          <div className="min-w-0 text-left">
+            <p className="text-2xl font-semibold leading-tight md:text-3xl" style={{ color: C.coral }}>Get Your Limited Time Offer!</p>
+            <h2 id="canada-guarantee-title" className="mt-3 text-[32px] font-semibold leading-tight md:text-[44px]" style={{ fontFamily: serif, color: C.dark }}>6 Full Months.<br />180-Day Money-Back Promise.</h2>
             <Button
-              className="mt-6 w-full h-auto min-h-14 py-4 px-4 text-[18px] font-semibold rounded-[12px]"
+              className="mt-7 h-auto min-h-14 w-full whitespace-normal rounded-[12px] px-4 py-4 text-base font-semibold leading-relaxed md:text-lg"
               onClick={() => document.getElementById("packages")?.scrollIntoView({
                 behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
                 block: "start",
               })}
             >BUY NOW AND SAVE</Button>
+            <p className="mt-5 text-lg leading-7">Try it risk-free for 180 days, love it or get your money back.</p>
           </div>
-          <div className="min-w-0 rounded-lg overflow-hidden">
-            <img src={lifestylePhoto} alt="Woman holding a bottle of D-Mannose" className="block w-full h-auto" loading="lazy" />
-          </div>
+          <img src={lifestylePhoto} alt="Woman holding a bottle of D-Mannose" className="block h-auto w-full rounded-[12px]" loading="lazy" />
         </div>
       </section>
 

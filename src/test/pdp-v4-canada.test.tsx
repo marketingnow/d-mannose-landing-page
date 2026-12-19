@@ -1,9 +1,18 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
-import { afterEach, expect, it } from "vitest";
+import { afterEach, expect, it, vi } from "vitest";
 import PdpV4Canada from "@/pages/PdpV4Canada";
 
 afterEach(cleanup);
+
+it("returns shoppers to the Canada packages from the bottom guarantee offer", () => {
+  const { container } = render(<MemoryRouter><PdpV4Canada /></MemoryRouter>);
+  const scroll = vi.fn();
+  const packages = container.querySelector("#packages")!;
+  Object.defineProperty(packages, "scrollIntoView", { value: scroll });
+  fireEvent.click(screen.getByRole("button", { name: "BUY NOW AND SAVE" }));
+  expect(scroll).toHaveBeenCalledWith({ behavior: "smooth", block: "start" });
+});
 
 it("shows the Canadian whole-dollar prices, per-bottle lines and CAD button", () => {
   const { container } = render(<MemoryRouter><PdpV4Canada /></MemoryRouter>);
