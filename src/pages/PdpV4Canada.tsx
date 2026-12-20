@@ -161,7 +161,7 @@ export default function PdpV4Canada() {
             ))}
           </ul>
           <div className="mt-6 py-5 flex items-baseline gap-3" style={{ borderTop: `1px solid ${C.line}`, borderBottom: `1px solid ${C.line}` }}>
-            <span style={{ fontFamily: serif, fontSize: 22, color: C.coral, fontWeight: 600 }}>${p.total} CAD</span>
+            <span style={{ fontFamily: serif, fontSize: 22, color: C.coral, fontWeight: 600 }}>${p.total.toFixed(2)} CAD</span>
             <span className="line-through text-sm" style={{ color: C.muted }}>${p.compare.toFixed(2)} CAD</span>
           </div>
           <div id="packages" className="mt-5 flex flex-col gap-3 scroll-mt-24">
@@ -182,7 +182,7 @@ export default function PdpV4Canada() {
                     <span className="block text-[15px] mt-0.5">${perBottle.toFixed(2)} CAD / bottle{x.freeShip ? " + Free Shipping" : " + shipping"}</span>
                   </span>
                   <span className="text-right flex-shrink-0 leading-tight">
-                    <span className="block" style={{ fontFamily: serif, fontWeight: 600, fontSize: 20, color: C.coral }}>${x.total} CAD</span>
+                    <span className="block" style={{ fontFamily: serif, fontWeight: 600, fontSize: 20, color: C.coral }}>${x.total.toFixed(2)} CAD</span>
                     {x.save && <span className="block text-xs font-semibold mt-1" style={{ color: C.muted }}>{x.save}</span>}
                   </span>
                 </button>
@@ -195,7 +195,7 @@ export default function PdpV4Canada() {
             </span>
             <span style={{ color: C.dark, fontWeight: 600 }}>Ships from Canada</span>
           </div>
-          <CoralBtn className="w-full mt-3 tracking-wide">ADD TO CART | ${p.total} CAD</CoralBtn>
+          <CoralBtn className="w-full mt-3 tracking-wide">ADD TO CART | ${p.total.toFixed(2)} CAD</CoralBtn>
           <p className="text-center text-sm mt-2">Try it risk-free for 180 days, love it or get your money back</p>
           <img
             src={paymentIcons}
