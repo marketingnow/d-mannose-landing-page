@@ -11,6 +11,7 @@ import pressHealthline from "@/assets/press-healthline.png";
 import pressPrevention from "@/assets/press-prevention.png";
 import pressShape from "@/assets/press-shape.png";
 import packageBottle from "@/assets/hln-dmannose-bottle-60caps.png";
+import comparisonBottle from "@/assets/hln-dmannose-comparison-transparent.png";
 import package3Pack from "@/assets/hln-dmannose-3-pack.png";
 import package6Pack from "@/assets/hln-dmannose-6-pack.png";
 import { Button } from "@/components/ui/button";
@@ -266,7 +267,7 @@ export default function PdpV4Canada() {
       </section>
 
       {/* 8 Comparison */}
-      <ComparisonAlternate features={compare} pouchUrl={packageBottle} imageAlt="HealthLabs Nutra D-Mannose capsule bottle" canadian />
+      <ComparisonAlternate features={compare} pouchUrl={comparisonBottle} imageAlt="HealthLabs Nutra D-Mannose capsule bottle" canadian />
 
       <Wave from={C.off} to={C.blush} flip />
       {/* 9 FAQ */}

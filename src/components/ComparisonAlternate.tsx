@@ -21,7 +21,7 @@ export default function ComparisonAlternate({ features, pouchUrl = pouchPhoto, o
           <div role="row" className="contents">
             <div role="columnheader" className="px-3 sm:px-4 py-6 flex items-center text-[16px] sm:text-[20px] font-bold uppercase">Feature</div>
             <div role="columnheader" className="relative z-10 flex flex-col items-center justify-center gap-2 bg-primary text-primary-foreground border-x-[3px] border-foreground px-2 py-4 before:absolute before:-top-6 before:-left-[3px] before:-right-[3px] before:h-6 before:rounded-t-lg before:border-[3px] before:border-b-0 before:border-foreground before:bg-primary">
-              <img src={pouchUrl} alt={imageAlt} width={overlapPouch ? 120 : 80} height={overlapPouch ? 144 : 96} loading="lazy" className={`absolute z-10 left-1/2 -translate-x-1/2 object-contain ${overlapPouch ? "top-[-24px] -translate-y-1/2 h-36 w-[120px] max-w-[90%]" : "bottom-full mb-1 h-24 w-20"}`} />
+              <img src={pouchUrl} alt={imageAlt} width={overlapPouch ? 120 : canadian ? 96 : 80} height={overlapPouch ? 144 : canadian ? 112 : 96} loading="lazy" className={`absolute z-10 left-1/2 -translate-x-1/2 object-contain ${overlapPouch ? "top-[-24px] -translate-y-1/2 h-36 w-[120px] max-w-[90%]" : canadian ? "bottom-full mb-1 h-28 w-24" : "bottom-full mb-1 h-24 w-20"}`} />
               <span className={`text-[14px] sm:text-[18px] leading-tight font-bold text-center ${overlapPouch ? "mt-10" : ""}`}>D-MANNOSE</span>
             </div>
             <div role="columnheader" className="flex items-center justify-center px-2 py-6 text-[16px] sm:text-[20px] font-bold uppercase text-center">Others</div>
